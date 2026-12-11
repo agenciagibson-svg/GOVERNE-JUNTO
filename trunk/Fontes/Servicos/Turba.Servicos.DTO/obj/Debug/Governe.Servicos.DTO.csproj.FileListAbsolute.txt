@@ -1,0 +1,5 @@
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DTO\bin\Debug\Turba.Servicos.DTO.dll
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DTO\bin\Debug\Turba.Servicos.DTO.pdb
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DTO\obj\Debug\Governe.Servicos.DTO.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DTO\obj\Debug\Turba.Servicos.DTO.dll
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DTO\obj\Debug\Turba.Servicos.DTO.pdb

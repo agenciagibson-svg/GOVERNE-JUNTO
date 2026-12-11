@@ -1,0 +1,39 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="GoverneJuntoService.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="TickGeral" Type="System.Int64" Scope="Application">
+      <Value Profile="(Default)">60000</Value>
+    </Setting>
+    <Setting Name="TickFinalizarSolicitacao" Type="System.Int64" Scope="Application">
+      <Value Profile="(Default)">1440000</Value>
+    </Setting>
+    <Setting Name="TempoCurtirSolicitacao" Type="System.Double" Scope="Application">
+      <Value Profile="(Default)">14000</Value>
+    </Setting>
+    <Setting Name="MetodoFinalizaSolicitacao" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">FinalizaSolicitacaoTimeOut?Periodo=</Value>
+    </Setting>
+    <Setting Name="MetodoVerificaErroFinalizarSolicitacao" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">VerificaErroFinalizarSolicitacaoTimeOut</Value>
+    </Setting>
+    <Setting Name="TempoLimiteFinalizarSolicitacao" Type="System.Double" Scope="Application">
+      <Value Profile="(Default)">14000</Value>
+    </Setting>
+    <Setting Name="MetodoEnviarEmailPrefeitura" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">enviaremailprefeitura</Value>
+    </Setting>
+    <Setting Name="PathServicoSolicitacao" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://localhost:51074/correios.svc/</Value>
+    </Setting>
+    <Setting Name="TickReenviarVideosYoutube" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">60000</Value>
+    </Setting>
+    <Setting Name="MetodoReenviarVideosYoutube" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">ReenvioVideosYoutube</Value>
+    </Setting>
+    <Setting Name="MetodoReenviarEmailPolitico" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">EnviarEmailPolitico</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

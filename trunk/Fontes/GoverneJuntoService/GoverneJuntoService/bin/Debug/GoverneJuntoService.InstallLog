@@ -1,0 +1,295 @@
+﻿Installing assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Installing service GoverneJuntoService...
+Service GoverneJuntoService has been successfully installed.
+Creating EventLog source GoverneJuntoService in log Application...
+Committing assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Installing assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+   logtoconsole = 
+Installing service GoverneJuntoServiceDev...
+Service GoverneJuntoServiceDev has been successfully installed.
+Creating EventLog source GoverneJuntoServiceDev in log Application...
+Committing assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+   logtoconsole = 
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Service GoverneJuntoServiceDev is being removed from the system...
+Service GoverneJuntoServiceDev was successfully removed from the system.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Removing EventLog source GoverneJuntoServiceDev.
+Warning: The source GoverneJuntoServiceDev is not registered on the local machine.
+Service GoverneJuntoServiceDev is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: O serviço especificado não existe como serviço instalado
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Installing assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Installing service GoverneJuntoServiceDev...
+Service GoverneJuntoServiceDev has been successfully installed.
+Creating EventLog source GoverneJuntoServiceDev in log Application...
+Committing assembly 'D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\v19-03-2013\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Installing assembly 'D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Installing service GoverneJuntoServiceDev...
+Creating EventLog source GoverneJuntoServiceDev in log Application...
+Rolling back assembly 'D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Restoring event log to previous state for source GoverneJuntoServiceDev.
+Installing assembly 'D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe
+Installing service GoverneJuntoServiceDev...
+Service GoverneJuntoServiceDev has been successfully installed.
+Creating EventLog source GoverneJuntoServiceDev in log Application...
+Committing assembly 'D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.InstallLog
+   assemblypath = D:\Projetos\Turba\vDesenvolvimento\Fontes\GoverneJuntoService\GoverneJuntoService\bin\Debug\GoverneJuntoService.exe

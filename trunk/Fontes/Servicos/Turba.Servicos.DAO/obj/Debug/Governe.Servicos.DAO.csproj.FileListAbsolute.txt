@@ -1,0 +1,14 @@
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DAO.dll
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DAO.pdb
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DTO.dll
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DTO.pdb
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\obj\Debug\Governe.Servicos.DAO.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\obj\Debug\Turba.Servicos.DAO.dll
+E:\projetos\Policard\governe\trunk\Fontes\Servicos\Turba.Servicos.DAO\obj\Debug\Turba.Servicos.DAO.pdb
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DAO.dll
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DAO.pdb
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DTO.dll
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\bin\Debug\Turba.Servicos.DTO.pdb
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\obj\Debug\Governe.Servicos.DAO.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\obj\Debug\Turba.Servicos.DAO.dll
+E:\projetos\Policard\projetoosuberlandia\trunk\Fontes\Servicos\Turba.Servicos.DAO\obj\Debug\Turba.Servicos.DAO.pdb

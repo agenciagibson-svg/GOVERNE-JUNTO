@@ -1,0 +1,37 @@
+﻿<?xml version="1.0"?>
+<configuration>
+  <system.web>
+    <compilation debug="true" targetFramework="4.0" />
+  </system.web>
+  <system.serviceModel>
+    <client>
+      <endpoint behaviorConfiguration="web" binding="netTcpBinding"
+        bindingConfiguration="" contract="Turba.Servicos.Wscorreios.ICorreios"
+        name="DadosCorreio" />
+    </client>
+    <services>
+      <service name="Turba.Servicos.Wscorreios.Correios">
+        <endpoint address="" behaviorConfiguration="web" binding="webHttpBinding"
+          name="DadosCorreio" contract="Turba.Servicos.Wscorreios.ICorreios" />
+      </service>
+    </services>
+    <behaviors>
+      <serviceBehaviors>
+        <behavior name="JSONBehavior">
+          <serviceMetadata httpGetEnabled="false" />
+          <serviceDebug includeExceptionDetailInFaults="false"/>
+        </behavior>
+      </serviceBehaviors>
+      <endpointBehaviors>
+        <behavior name="web">
+          <webHttp/>
+        </behavior>
+      </endpointBehaviors>
+    </behaviors>
+    <serviceHostingEnvironment multipleSiteBindingsEnabled="true" />
+  </system.serviceModel>
+  <system.webServer>
+    <modules runAllManagedModulesForAllRequests="true"/>
+  </system.webServer>
+
+</configuration>

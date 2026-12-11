@@ -1,0 +1,4 @@
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DTO\bin\Release\Turba.Servicos.DTO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DTO\bin\Release\Turba.Servicos.DTO.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DTO\obj\Release\Turba.Servicos.DTO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DTO\obj\Release\Turba.Servicos.DTO.pdb

@@ -1,0 +1,7 @@
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\bin\Release\Turba.Servicos.DAO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\bin\Release\Turba.Servicos.DAO.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\bin\Release\Turba.Servicos.DTO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\bin\Release\Turba.Servicos.DTO.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\obj\Release\Turba.Servicos.DAO.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\obj\Release\Turba.Servicos.DAO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Servicos\Turba.Servicos.DAO\obj\Release\Turba.Servicos.DAO.pdb
