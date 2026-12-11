@@ -1,0 +1,334 @@
+<!doctype html>
+<html xmlns:fb="http://www.facebook.com/2008/fbml" lang="pt-BR" xmlns:og="http://opengraphprotocol.org/schema/">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+        <link rel="stylesheet" href="css/application.css" title="iPhone" />
+        <link rel="apple-touch-startup-image" href="imagens/splash.png" />
+        <link rel="apple-touch-icon" sizes="57x57" href="imagens/icon.png" />
+        <link rel="apple-touch-icon" sizes="114x114" href="imagens/icon4.png" /> 
+
+        <title>Turba</title>
+
+        <link rel="stylesheet" type="text/css" href="css/application.css" />
+        <link rel="stylesheet" type="text/css" href="css/mobile.css" media="screen and (max-width:480px)" /> <!-- media="screen and (max-width:480px)"  -->
+ 
+        <script type="text/javascript">
+            document.createElement("article");
+            document.createElement("footer");
+            document.createElement("header");
+            document.createElement("hgroup");
+            document.createElement("nav");
+            document.createElement("section");
+        </script>
+
+    </head>
+    <body>
+        <form> <!-- Este form não é necessário, eu utilizei apenas para simular o form gerado pelo .NET :) -->
+            <div class="wrap">
+               <header class="top">
+                    <div class="login">
+                        <p class="button mobileIcon"><a href="/login">Entrar <span>/</span> Cadastrar</a></p>
+
+                        <fieldset>
+                            <span class="arrow"></span>
+
+                            <label for="user">Usuário ou Email:</label>
+                            <input class="txtField" id="user" type="text" />
+
+                            <label for="password">Senha:</label>
+                            <input class="txtField" id="password" type="password" />
+
+                            <span class="checkbox">
+                                <input id="remember" type="checkbox" /> <label for="remember">Relembrar</label>     
+                            </span>
+
+                            <button class="sign orange">Entrar</button>
+
+                            <div class="join">
+                                <h3>Entrar com Sua Conta</h3>
+                                
+                                <ul>
+                                    <li class="gmail"><a href="javascript:;">Gmail</a></li>
+                                    <li class="facebook"><a href="javascript:;">Facebook</a></li>
+                                </ul>
+                            </div>
+
+                            <p class="forgot"><a href="/login">Esqueceu sua Senha?</a></p>
+                            <p class="create orange"><a href="/cadastrar">Crie Sua Conta</a></p>
+                        </fieldset>
+
+                    </div>
+
+                    <hgroup>
+                        <h1><a href="/">Turba</a></h1>
+                        <p class="description">Um Espaço para dar Voz ao Cidadão nas Decisões da Sua Cidade.</p> 
+                    </hgroup> 
+
+                    <nav>
+                        <h2 class="mobileItem mobileIcon"><a href="javascript:;">Navegação</a></h2>
+
+                        <ul>
+                            <li class="home"><a href="/">Início</a></li>
+                            <li class="about"><a href="/quemSomos">Quem somos</a></li>
+                            <li class="howWorks"><a href="/comoFunciona">Como funciona</a></li>
+                            <li class="news"><a href="/noticias">Notícias</a></li>
+                            <li class="compare"><a href="/comparador">Comparador</a></li>
+                            <li class="contact"><a href="/contato">Contato</a></li>
+                        </ul>
+                    </nav>
+
+                    <fieldset class="search">
+                        <label for="primarySearch">Buscar por:</label>
+                        <input type="text" class="txtField" id="primarySearch" value="Buscar por:" />
+                        
+                        <button>Buscar</button>
+                    </fieldset>
+               </header>
+
+               	
+	<div class="contentHeader wrapContent">	
+		<section class="content">
+			<article>
+				<fieldset class="city">
+					<label for="city">Você está em:</label>
+
+					<select class="borderGray" id="city">
+						<option>Uberlândia</option>
+						<option>Uberaba</option>
+						<option>Araguari</option>
+						<option>Goiânia</option>
+						<option>São Paulo</option>
+					</select>
+				</fieldset>				
+
+				<header>
+					<h1>Comparador</h1>
+				</header>
+
+				<p>O proje to tramita em regime de prioridade e será analisado em caráter conclusivo pelas comissões de Ciência e Tecnologia, Comunicação e Informática; de Minas e Energia; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+		
+				<fieldset class="simpleForm comparison">
+					<ul>
+						<li>
+							<label>Comparação por:</label>
+							<select class="txtField">
+								<option>Estado</option>
+								<option>Cidade</option>
+								<option>Bairro</option>
+							</select>	
+						</li>
+						<li>
+							<label>Período:</label>
+							<select class="txtField">
+								<option>Até 17/04/2012</option>
+								<option>Até 17/04/2012</option>
+								<option>Até 17/04/2012</option>
+								<option>Até 17/04/2012</option>
+								<option>Até 17/04/2012</option>
+								<option>Até 17/04/2012</option>
+							</select>	
+						</li>
+						<li class="clear">
+							<label>Estado:</label>
+							<select class="txtField">
+								<option>Minas Gerais</option>
+								<option>Goiânia</option>
+								<option>São Paulo</option>
+							</select>	
+
+							<button class="orange">Inserir</button>
+
+						</li>						
+					</ul>
+				</fieldset>
+
+
+			<div class="blockBox singleLine comparison">
+					<div class="box greyBox">
+						<p class="close"><a href="javascript:;">Fechar</a></p>
+
+						<h2>Minas Gerais</h2>
+
+						<ul class="nav">
+							<li class="active"><a href="javascript:;">Cidades</a></li>
+							<li><a href="javascript:;">Segmentos</a></li>
+						</ul>
+
+						<p class="value first"><span>1º </span> 10.251</p>
+
+						<ul class="classificated">
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">1°</span> <span class="points">5.480</span> <span class="city">Morumbi fdfsdfdsf</span></a></li>
+									<li><a href="#"><span class="pos">2°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">3°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">4°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">5°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">6°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">7°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">8°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+						</ul>
+
+						<ul class="classificated active">
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">1°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">2°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">3°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">4°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">5°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">6°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">7°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">8°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+						</ul>						
+					</div>
+
+					<div class="box middle greyBox">
+						<p class="close"><a href="javascript:;">Fechar</a></p>
+
+						<h2>Minas Gerais</h2>
+
+						<ul class="nav">
+							<li class="active"><a href="javascript:;">Cidades</a></li>
+							<li><a href="javascript:;">Segmentos</a></li>
+						</ul>
+
+						<p class="value"><span>2º </span> 10.251</p>
+
+						<ul class="classificated active">
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">1°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">2°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">3°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">4°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">5°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">6°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">7°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">8°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+						</ul>
+
+						<ul class="classificated">
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">1°</span> <span class="points">5.480</span> <span class="city">Morumbi fdsfsdfds</span></a></li>
+									<li><a href="#"><span class="pos">2°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">3°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">4°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">5°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">6°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">7°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">8°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>	
+
+					<div class="box greyBox">
+						<p class="close"><a href="javascript:;">Fechar</a></p>
+
+						<h2>Minas Gerais</h2>
+
+						<ul class="nav">
+							<li class="active"><a href="javascript:;">Cidades</a></li>
+							<li><a href="javascript:;">Segmentos</a></li>
+						</ul>
+
+						<p class="value"><span>3º </span> 10.251</p>
+
+						<ul class="classificated active">
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">1°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">2°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">3°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">4°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">5°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">6°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">7°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">8°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+						</ul>
+
+						<ul class="classificated">
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">1°</span> <span class="points">5.480</span> <span class="city">Morumbi fdsfsdfds</span></a></li>
+									<li><a href="#"><span class="pos">2°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">3°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">4°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+							<li>
+								<ul>
+									<li><a href="#"><span class="pos">5°</span> <span class="points">5.480</span> <span class="city">Morumbi</span></a></li>
+									<li><a href="#"><span class="pos">6°</span> <span class="points">5.480</span> <span class="city">Santa Mônica</span></a></li>
+									<li><a href="#"><span class="pos">7°</span> <span class="points">5.480</span> <span class="city">Tabajaras</span></a></li>
+									<li><a href="#"><span class="pos">8°</span> <span class="points">5.480</span> <span class="city">Tibery</span></a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>	
+			</article>
+		</section>		
+	</div>
+
+            </div>
+
+           <footer class="bottom">
+                <h1><a href="/">Turba Seu Direito de Agir</a></h1>
+           
+                <nav>
+                    <ul>
+                        <li><a href="#">Quem somos</a></li>
+                        <li><a href="#">Como Funciona</a></li>
+                        <li><a href="#">Política de Trabalho</a></li>
+                        <li><a href="#">Ranking</a></li>
+                        <li><a href="#">Notícias</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">Cadastrar</a></li>
+                        <li><a href="#">Esqueci minha senha</a></li>
+                        <li><a href="#">Logar</a></li>
+                    </ul>
+                </nav>
+
+                <p class="banner"><a href="#"><img src="/images/banner.gif" alt="" /></a></p>
+           </footer>
+        </form>
+
+        <script src="js/jquery.min.js" type="text/javascript"></script>
+        <script src="js/main.js" type="text/javascript"></script>
+
+    </body>
+</html>

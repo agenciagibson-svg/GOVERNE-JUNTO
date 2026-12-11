@@ -1,0 +1,1525 @@
+@import url(http://fonts.googleapis.com/css?family=Ubuntu:300);
+/* RESET _________________________________________________________________________________________________________________________________________*/
+html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, abbr, address, cite, code, del, dfn, em, img, ins, kbd, q, samp, small, strong, sub, sup, var, b, i, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure, footer, header, hgroup, menu, nav, section, summary, time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%;
+  background: transparent; }
+
+body {
+  line-height: 1; }
+
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+  display: block; }
+
+nav ul {
+  list-style: none; }
+
+blockquote, q {
+  quotes: none; }
+
+blockquote:before, blockquote:after, q:before, q:after {
+  content: '';
+  content: none; }
+
+a {
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent; }
+
+ins {
+  background-color: #ff9;
+  color: #000;
+  text-decoration: none; }
+
+mark {
+  background-color: #ff9;
+  color: #000;
+  font-style: italic;
+  font-weight: bold; }
+
+del {
+  text-decoration: line-through; }
+
+abbr[title], dfn[title] {
+  border-bottom: 1px dotted;
+  cursor: help; }
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0; }
+
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #cccccc;
+  margin: 1em 0;
+  padding: 0; }
+
+input, select {
+  vertical-align: middle; }
+
+input, textarea, select {
+  font: normal 1em "Trebuchet Ms", Arial, sans-serif; }
+
+a {
+  text-decoration: none; }
+
+li {
+  list-style: none; }
+
+* {
+  outline: none; }
+
+/*  INCLUDES _________________________________________________________________________________________________________________________________________*/
+/*  STRUCTURE _________________________________________________________________________________________________________________________________________*/
+body, html {
+  min-height: 100%; }
+
+body {
+  background: white url("../images/bg_body.jpg") repeat-x;
+  color: #555252;
+  font: normal 0.9em "Trebuchet Ms", Arial, sans-serif; }
+
+.wrap {
+  margin: 0 4%; }
+
+.mobileItem {
+  display: none; }
+
+button.orange, p.orange a {
+  cursor: pointer;
+  border: none;
+  background-color: #fc7512;
+  font: bold 1em "Trebuchet Ms", Arial, sans-serif;
+  color: #fff;
+  border-radius: 0.4em;
+  padding: 0.5em 0.8em;
+  display: block; }
+
+.btOrange a, .btWhite a {
+  color: #fff;
+  background-color: #fc7512;
+  border-radius: 0.4em;
+  padding: 0.5em 1em;
+  font-size: 0.9em; }
+
+.btWhite a {
+  color: #fc7512;
+  background-color: #fff; }
+
+.btOrange a:hover {
+  color: #fc7512;
+  background-color: #fff; }
+
+.btWhite a:hover {
+  color: #fff;
+  background-color: #fc7512; }
+
+button.orange:hover, p.orange a:hover {
+  background-color: #ff5a00; }
+
+/*  STANDARD BOXXXXXXXXXXXXXX */
+.greyBox {
+  border: 1px solid #bcacac;
+  display: block;
+  float: left;
+  border-bottom-width: 3px;
+  border-right-width: 3px;
+  padding: 0.8em;
+  background-color: #fff;
+  border-radius: 0.7em; }
+
+div.wrapSlider {
+  width: 47%;
+  display: block;
+  margin: 30px 0 40px 0; }
+  div.wrapSlider h2 {
+    padding: 0.5em 0 1em 0.3em;
+    display: block;
+    font-size: 1.5em; }
+  div.wrapSlider ul.featureSlider {
+    display: block;
+    overflow: hidden;
+    width: 93.3%;
+    float: left; }
+    div.wrapSlider ul.featureSlider li a {
+      display: block;
+      width: 31%;
+      float: left;
+      margin: 0 0.6%;
+      border-radius: 0.5em;
+      padding: 2px;
+      border: 1px solid #ff9000; }
+    div.wrapSlider ul.featureSlider li a:hover {
+      border-color: #ee5509; }
+    div.wrapSlider ul.featureSlider li a img {
+      display: block;
+      width: 100%;
+      border-radius: 0.5em; }
+  div.wrapSlider p.nav a {
+    float: left;
+    display: block;
+    padding: 8.76% 0;
+    font-size: 1.1em;
+    border-radius: 0.3em;
+    text-align: center;
+    width: 3%;
+    color: #fff;
+    font-weight: bold;
+    background-color: #ff9000;
+    display: block;
+    min-height: 100%;
+    height: auto; }
+  div.wrapSlider p.nav.prev a {
+    margin-right: 0.4em; }
+  div.wrapSlider p.nav.desactive a {
+    background-color: #ffbc66;
+    cursor: default; }
+  div.wrapSlider p.nav a:hover {
+    background-color: #ff7800; }
+  div.wrapSlider p.nav.desactive a:hover {
+    background-color: #ffbc66;
+    cursor: default; }
+
+div.wrapSlider.right {
+  float: right; }
+
+.newsletterPanel {
+  background-color: #ff9000;
+  width: 100%;
+  padding: 0.8em 0;
+  overflow: hidden;
+  margin: 100px 0 0 0;
+  display: block;
+  border-radius: 0.8em;
+  clear: both; }
+  .newsletterPanel h2 {
+    width: 18.8%;
+    font-size: 1.5em;
+    margin: 1.5% 0 1% 1%;
+    display: block;
+    float: left;
+    color: #fff;
+    padding: 1% 5% 1% 1%; }
+  .newsletterPanel fieldset {
+    border-right: 1px solid #ffac00;
+    display: block;
+    float: left;
+    padding: 1% 4% 1% 2.5%;
+    margin: 1% 0;
+    width: 27%; }
+    .newsletterPanel fieldset label {
+      display: block;
+      color: #fff;
+      font-size: 1.1em;
+      font-weight: bold; }
+    .newsletterPanel fieldset .txtField {
+      font-size: 1.1em;
+      padding: 3%;
+      width: 94%;
+      float: left;
+      border-radius: 0.4em; }
+    .newsletterPanel fieldset button {
+      float: right;
+      margin: 0.4em 0.3em 0 -20em;
+      position: relative;
+      padding: 2.5%; }
+  .newsletterPanel .social {
+    border-left: 1px solid #ff7400;
+    width: 36%;
+    display: block;
+    float: left;
+    margin: 1% 0;
+    padding: 1.8% 1% 1% 3%; }
+    .newsletterPanel .social li a {
+      color: #fff;
+      font-size: 1.5em;
+      display: block;
+      float: left;
+      width: 34%;
+      height: 2.8em;
+      line-height: 1em;
+      background: transparent url("../images/bg_socialNewsletter.gif") no-repeat;
+      padding-left: 3.2em; }
+    .newsletterPanel .social li a span {
+      display: block;
+      font-size: 0.7em; }
+    .newsletterPanel .social li.twitter a {
+      background-position: 0 -53px; }
+
+section {
+  font-size: 0.9em;
+  /* STANDARD SELECTTTTTTTTTTTT */
+  /*  RESUME ARTICLEEEEEEEEEEEEEE & INNER ELEMENTS */
+  /*  BOX RANKINGGGGGGGGGGGGGGGGGGGGGGG */
+  /*  POINTINGGGGGGGGGGGGGGGGGGGGGGGGGG */ }
+  section a {
+    color: #ff6a00;
+    text-decoration: none; }
+  section label {
+    display: none; }
+  section input.txtField, section select, section textarea {
+    border: none;
+    color: #5b5454; }
+  section select.borderGray {
+    border: 1px solid #cecccc;
+    font-size: 1.1em;
+    border-bottom-width: 2px;
+    border-right-width: 2px;
+    width: 200px;
+    padding: 0.8em;
+    background-color: #fff;
+    color: #ff9000;
+    font-weight: bold;
+    border-radius: 0.5em; }
+  section select.borderGray:focus, section select.borderGray:hover {
+    border-color: #ff6c00; }
+  section .resumeArticle {
+    display: block;
+    width: 55%;
+    float: left;
+    overflow: hidden;
+    padding: 1% 1%; }
+    section .resumeArticle h1 a {
+      float: left;
+      width: 69%;
+      margin-top: -0.2em;
+      padding-left: 0.5%;
+      display: block;
+      font-weight: normal;
+      font-size: 1.6em; }
+    section .resumeArticle .thumb a img {
+      border: 1px solid #ff9b19;
+      padding: 1px;
+      margin: 0 1em 1.2em 0;
+      display: block;
+      float: left; }
+    section .resumeArticle p {
+      display: block;
+      clear: both;
+      padding-bottom: 0.5em; }
+  section .sharebar {
+    background-color: #dad1d1;
+    border-radius: 0.5em;
+    margin-top: 1.6em; }
+    section .sharebar .wrapAddThis {
+      margin: 0 auto;
+      width: 465px;
+      height: 28px;
+      padding-top: 0.8em; }
+    section .sharebar p {
+      float: left;
+      padding-right: 1em; }
+  section .boxRanking {
+    width: 39.1%;
+    padding: 0.5% 1%;
+    margin-left: 1%; }
+    section .boxRanking h2 {
+      display: none; }
+  section ul.classificated li {
+    width: 46%;
+    float: left;
+    display: block;
+    overflow: hidden;
+    margin: 2%; }
+  section ul.classificated h3 {
+    font-size: 1.1em; }
+  section ul.classificated li ul li {
+    width: auto;
+    float: none;
+    margin: 0; }
+  section ul.classificated li ul li:last-child a {
+    border-bottom: none; }
+  section ul.classificated li a {
+    display: block;
+    overflow: hidden;
+    overflow: hidden;
+    padding: 0.65em 0;
+    border-bottom: 1px solid #d8d8d8; }
+    section ul.classificated li a .pos {
+      font-size: 1em; }
+    section ul.classificated li a .points {
+      color: #8e8383;
+      font-weight: bold;
+      border: 1px solid #ff8d3c;
+      letter-spacing: -0.1em;
+      padding: 0.2em 0.5em;
+      margin-right: 0.3em;
+      font-size: 0.9em;
+      border-radius: 0.5em; }
+    section ul.classificated li a .city {
+      color: #605d5b;
+      font-size: 1em; }
+  section ul.classificated li a:hover * {
+    color: #FF6A00; }
+  section .miniSearch {
+    width: 247px; }
+    section .miniSearch input.txtField {
+      padding: 0.8em;
+      width: 230px;
+      border-radius: 0.5em;
+      font-weight: bold; }
+    section .miniSearch button {
+      float: right;
+      margin: -38px 0 0 0;
+      position: relative;
+      padding: 0.65em; }
+  section .blockBox {
+    overflow: hidden;
+    display: block;
+    clear: both;
+    width: 100%; }
+    section .blockBox .box.middle {
+      margin: 0 2.15%; }
+    section .blockBox .box {
+      width: 29.85%;
+      float: left;
+      display: block;
+      margin-bottom: 2%;
+      padding: 0.9%; }
+    section .blockBox .box h2 {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #837979;
+      padding: 0 0 0.3em 0.5em; }
+    section .blockBox .box h2 span {
+      display: block;
+      font-size: 0.8em; }
+    section .blockBox .nav {
+      display: block;
+      overflow: hidden;
+      padding: 1em 0 0.1em 0;
+      margin: 0 0 1em 0;
+      border-bottom: 1px solid #cdb29e; }
+      section .blockBox .nav li a {
+        float: left;
+        padding: 0.5em 1em;
+        font-weight: bold;
+        font-size: 0.9em;
+        margin-right: 0.8em;
+        border-radius: 0.5em 0.5em 0 0; }
+      section .blockBox .nav li.active a {
+        background-color: #fc7512;
+        color: #fff !important; }
+  section .blockBox.singleLine .box .classificated {
+    display: none; }
+  section .blockBox.singleLine .box .classificated.active {
+    display: block; }
+  section .blockBox.singleLine .box .classificated li {
+    margin: 0;
+    width: 100%; }
+    section .blockBox.singleLine .box .classificated li ul {
+      border-bottom: 1px solid #D8D8D8; }
+  section .requestFull li {
+    margin: 2.5%;
+    display: block;
+    overflow: hidden;
+    padding: 0 0 0.5em 0;
+    border-bottom: 1px solid #d9d9d9; }
+    section .requestFull li img {
+      width: 67px;
+      height: 50px;
+      float: left;
+      margin-right: 0.8em; }
+    section .requestFull li h2 a {
+      font-size: 0.65em;
+      float: left;
+      display: block;
+      width: 76%;
+      margin-top: -0.2em;
+      padding-bottom: 0.2em; }
+    section .requestFull li .text a {
+      font-size: 0.9em;
+      color: #605d5b;
+      float: left;
+      display: block;
+      width: 76%;
+      line-height: 1.4em; }
+  section .requestFull li:last-child {
+    border: none; }
+
+section.panel header {
+  border-bottom: 1px solid #a89e9e;
+  padding-bottom: 0.7em;
+  margin-bottom: 1em;
+  overflow: hidden; }
+section.panel nav.primary {
+  display: block;
+  overflow: hidden;
+  padding-top: 0.5em; }
+  section.panel nav.primary li a {
+    display: block;
+    float: left;
+    padding: 1.35em 1.15em;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-right: 0.1em; }
+  section.panel nav.primary li a span {
+    font-weight: normal;
+    font-size: 0.8em; }
+  section.panel nav.primary li.active a {
+    padding: 1.1em;
+    background-color: #837979;
+    color: #fff;
+    font-size: 1.3em;
+    border-radius: 0.4em 0.4em 0 0; }
+  section.panel nav.primary li.active a span {
+    display: none; }
+section.panel .wrapContent {
+  background-color: #837979;
+  padding: 1.5em;
+  margin-bottom: 2em;
+  display: block;
+  border-radius: 0 0.7em 0.7em 0.7em; }
+section.panel article {
+  overflow: hidden; }
+  section.panel article .miniSearch {
+    float: left; }
+  section.panel article nav.filter {
+    display: block;
+    float: right;
+    color: #fff;
+    margin-top: 0.4em; }
+    section.panel article nav.filter h2, section.panel article nav.filter ul, section.panel article nav.filter li, section.panel article nav.filter li a {
+      display: block;
+      float: left; }
+    section.panel article nav.filter h2 {
+      line-height: 2.4em;
+      padding-right: 0.7em; }
+    section.panel article nav.filter ul li a {
+      margin: 0 1px; }
+  section.panel article iframe {
+    width: 65%;
+    height: 350px;
+    border-radius: 0.9em;
+    float: left; }
+  section.panel article ul.requests {
+    float: left;
+    width: 35%;
+    height: 350px;
+    display: block; }
+    section.panel article ul.requests li {
+      margin: 0 0 1.6em 1.5em;
+      font-size: 0.9em; }
+      section.panel article ul.requests li a {
+        color: #fff; }
+      section.panel article ul.requests li .category {
+        background-color: #9c9191;
+        display: block;
+        clear: both;
+        padding: 0.4em 0;
+        margin-bottom: 0.7em; }
+      section.panel article ul.requests li .category .pos {
+        padding: 0.4em;
+        margin-right: 0.8em;
+        background-color: #6e636e;
+        color: #fff; }
+      section.panel article ul.requests li .text {
+        font-size: 1.1em;
+        min-height: 50px;
+        line-height: 1.2em;
+        display: block; }
+      section.panel article ul.requests li .thumb a {
+        display: block;
+        float: left;
+        overflow: hidden;
+        border: 1px solid #fff;
+        margin-right: 0.8em; }
+      section.panel article ul.requests li .thumb a img {
+        width: 93px;
+        height: 65px;
+        padding: 1px;
+        float: left; }
+      section.panel article ul.requests li .btOrange a {
+        float: right;
+        background-color: #6e636e; }
+
+p.orange.allRequests a {
+  float: right;
+  color: #fff !important;
+  margin-top: 1em; }
+
+p.orange.allRequests a:hover {
+  text-decoration: none !important; }
+
+/*  HEADER _________________________________________________________________________________________________________________________________________*/
+header.top {
+  display: block;
+  overflow: hidden; }
+  header.top hgroup {
+    width: 100%;
+    display: block;
+    overflow: hidden;
+    margin-bottom: 49px;
+    clear: both; }
+  header.top h1 a {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 250px;
+    height: 101px;
+    overflow: hidden;
+    background: transparent url("../images/sprite.png") no-repeat;
+    display: block;
+    float: left;
+    text-indent: -9999em; }
+  header.top .description {
+    color: #fff;
+    font: 1.7em 'Ubuntu', sans-serif;
+    padding: 35px 0 0 7%;
+    width: 45%;
+    display: block;
+    float: left; }
+  header.top .login {
+    background-color: #fff;
+    display: block; }
+    header.top .login p.button {
+      background: #ff5a00 url("../images/bg_loginHeader.gif") 0 top no-repeat;
+      color: #fff;
+      float: right;
+      display: block;
+      font-size: 0.85em;
+      font-weight: bold;
+      margin-top: 0.4em; }
+    header.top .login p.button a {
+      padding: 0.65em 1.5em;
+      display: block;
+      color: #fff;
+      font-weight: bold;
+      background: url("../images/bg_loginHeader.gif") bottom right no-repeat; }
+    header.top .login p.button a span {
+      color: #ffa05b; }
+    header.top .login fieldset {
+      width: 235px;
+      height: 275px;
+      display: none;
+      padding: 10px 13px 0 13px;
+      position: absolute;
+      border-radius: 0.7em;
+      right: 0;
+      background-color: #fff;
+      margin: 50px 6% 0 0;
+      border: 1px solid #ff5a00;
+      border-right-width: 3px;
+      border-bottom-width: 3px; }
+      header.top .login fieldset .arrow {
+        display: block;
+        width: 11px;
+        height: 7px;
+        background: url("../images/bg_loginArrow.gif") no-repeat;
+        position: absolute;
+        margin: -17px 0 0 200px; }
+      header.top .login fieldset label {
+        color: #555252;
+        display: block;
+        font-size: 0.85em;
+        font-weight: bold; }
+      header.top .login fieldset .txtField {
+        border: 1px solid #ff9000;
+        display: block;
+        color: #555252;
+        margin-bottom: 1em;
+        width: 210px;
+        padding: 0.8em;
+        border-radius: 0.5em;
+        font-size: 0.8em;
+        font-weight: normal; }
+      header.top .login fieldset span.checkbox {
+        padding-top: 3px;
+        display: block; }
+      header.top .login fieldset span.checkbox input {
+        float: left;
+        margin-right: 5px; }
+      header.top .login fieldset span.checkbox label {
+        cursor: pointer; }
+      header.top .login fieldset .join {
+        display: block;
+        clear: both;
+        margin: 10px 0;
+        padding: 5px 0;
+        border: 1px solid #CCC;
+        border-left: none;
+        border-right: none; }
+        header.top .login fieldset .join h3 {
+          font-size: 0.85em;
+          padding: 0 0 1px 0; }
+        header.top .login fieldset .join ul {
+          display: block;
+          overflow: hidden;
+          padding-top: 3px;
+          padding-bottom: 2px; }
+        header.top .login fieldset .join li a {
+          float: left;
+          display: block;
+          font-size: 0.85em;
+          padding: 3px 10px 3px 24px;
+          background: #ff9000 url("../images/bg_socialLogin.gif") 4px 4px no-repeat;
+          margin-right: 3px;
+          border-radius: 0.4em;
+          color: #fff;
+          font-weight: bold; }
+        header.top .login fieldset .join li a:hover {
+          background-color: #ff7200; }
+        header.top .login fieldset .join li.facebook a {
+          background-position: 4px -16px; }
+      header.top .login fieldset button {
+        font-size: 0.85em;
+        padding: 5px 14px;
+        font-weight: bold;
+        float: right;
+        background-color: #ff4a00; }
+      header.top .login fieldset button.sign {
+        margin: -25px 4px 7px 0; }
+    header.top .login .forgot a, header.top .login .create a {
+      font-size: 0.85em;
+      float: right; }
+    header.top .login .forgot a {
+      float: left;
+      color: #ff4a00;
+      font-weight: bold;
+      line-height: 30px; }
+  header.top nav {
+    width: 70%;
+    position: relative;
+    display: block;
+    float: left;
+    overflow: hidden; }
+    header.top nav ul {
+      width: 100%;
+      display: block; }
+      header.top nav ul li a {
+        float: left;
+        display: block;
+        width: 16.6%;
+        padding: 1em 0;
+        background-color: #ff6a00;
+        color: #fff;
+        text-align: center; }
+      header.top nav ul li a:hover {
+        background-color: #ff5a00; }
+      header.top nav ul li.home a {
+        border-radius: 0.5em 0 0 0.5em; }
+      header.top nav ul li.contact a {
+        border-radius: 0 0.5em 0.5em 0; }
+  header.top fieldset.search {
+    float: left;
+    margin-left: -1%;
+    background-color: #ff4a00;
+    width: 30.5%;
+    padding: 0.8em 0.35em 0.8em 0;
+    border-radius: 0 0.5em 0.5em 0; }
+    header.top fieldset.search label {
+      display: none; }
+    header.top fieldset.search input.txtField {
+      display: block;
+      width: 82%;
+      border: none;
+      background-color: transparent;
+      color: #fff;
+      font-weight: bold;
+      padding: 0.1em 7%; }
+    header.top fieldset.search button {
+      display: block;
+      margin: -1.5em 1.5em 0 0;
+      width: 14px;
+      height: 15px;
+      border: none;
+      color: transparent;
+      background: url("../images/sprite.png") -250px 0 no-repeat;
+      float: right; }
+
+/*  CONTENT _________________________________________________________________________________________________________________________________________*/
+.contentHeader {
+  width: 99.6%;
+  margin: 2em 0 3em 0;
+  padding-bottom: 0.8em;
+  display: block;
+  overflow: hidden;
+  background: white url("../images/sprite.png") 0 -101px repeat-x;
+  border: 1px solid #fff;
+  box-shadow: 0 0 1em rgba(0, 0, 0, 0.1);
+  border-radius: 0.5em; }
+  .contentHeader fieldset {
+    padding: 1.1em 1.2em;
+    padding-bottom: 2em;
+    display: block; }
+    .contentHeader fieldset label {
+      padding: 0 0.7em 0 0.4em;
+      display: inline; }
+    .contentHeader fieldset select {
+      width: 280px; }
+
+.wrapContent.contentHeader section.content article {
+  padding: 2%;
+  /*  TABLEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE */ }
+  .wrapContent.contentHeader section.content article a {
+    color: #FF6A00; }
+  .wrapContent.contentHeader section.content article a:hover {
+    text-decoration: underline; }
+  .wrapContent.contentHeader section.content article h1, .wrapContent.contentHeader section.content article h2, .wrapContent.contentHeader section.content article h3 {
+    display: block;
+    font-size: 3em;
+    font-weight: normal;
+    color: #FF6A00;
+    padding: 0.5em 0 0.5em 0; }
+  .wrapContent.contentHeader section.content article h2 {
+    font-size: 2.2em; }
+  .wrapContent.contentHeader section.content article h3 {
+    font-size: 1.85em; }
+  .wrapContent.contentHeader section.content article p {
+    padding-bottom: 2em;
+    line-height: 1.5em; }
+  .wrapContent.contentHeader section.content article fieldset.city {
+    padding: 0;
+    margin-top: -15px; }
+  .wrapContent.contentHeader section.content article table {
+    width: 100%; }
+  .wrapContent.contentHeader section.content article table th, .wrapContent.contentHeader section.content article table td {
+    padding: 0.6em;
+    border: 1px solid #D5D7DB; }
+  .wrapContent.contentHeader section.content article table th {
+    background-color: #6A6C73;
+    color: #fff;
+    border: 1px solid #868891;
+    border-top: 0; }
+  .wrapContent.contentHeader section.content article table th:first-child {
+    border-radius: 0.5em 0 0 0;
+    border-left: 0; }
+  .wrapContent.contentHeader section.content article table th:last-child {
+    border-radius: 0 0.5em 0 0;
+    border-right: 0; }
+  .wrapContent.contentHeader section.content article table td {
+    font-size: 0.95em;
+    text-align: center; }
+  .wrapContent.contentHeader section.content article table td span {
+    font-weight: bold;
+    display: block; }
+  .wrapContent.contentHeader section.content article table tr.odd td {
+    background-color: #F0F0F0; }
+  .wrapContent.contentHeader section.content article table tr:hover td {
+    background-color: #E3E3E6; }
+  .wrapContent.contentHeader section.content article p.found {
+    text-align: right;
+    font-size: 0.95em;
+    margin-bottom: -3em; }
+  .wrapContent.contentHeader section.content article .orderTable ul, .wrapContent.contentHeader section.content article .orderTable div {
+    display: block;
+    float: left;
+    width: 33.3%; }
+  .wrapContent.contentHeader section.content article .orderTable {
+    display: block;
+    clear: both;
+    overflow: hidden;
+    margin: 2em 0;
+    border: 1px solid #D5D7DB;
+    border-radius: 0.5em;
+    padding: 0.7em 1em;
+    font-size: 0.95em; }
+    .wrapContent.contentHeader section.content article .orderTable label {
+      display: block;
+      float: left;
+      line-height: 2.7em;
+      margin-right: 0.5em; }
+    .wrapContent.contentHeader section.content article .orderTable ul.pagination {
+      overflow: hidden;
+      display: block;
+      padding-top: 0.7em;
+      width: 50.7%; }
+      .wrapContent.contentHeader section.content article .orderTable ul.pagination li {
+        display: block;
+        float: left;
+        margin: 0 0.1em; }
+      .wrapContent.contentHeader section.content article .orderTable ul.pagination li a {
+        padding: 0 0.5em;
+        border-radius: 0.3em;
+        display: block;
+        float: left; }
+      .wrapContent.contentHeader section.content article .orderTable ul.pagination li a:hover, .wrapContent.contentHeader section.content article .orderTable ul.pagination li.active a {
+        background-color: #FF6A00;
+        color: #fff;
+        text-decoration: none; }
+    .wrapContent.contentHeader section.content article .orderTable select {
+      border: 1px solid #FF8E3D;
+      padding: 0.3em;
+      border-radius: 0.4em;
+      background-color: #fff; }
+    .wrapContent.contentHeader section.content article .orderTable .perPage {
+      width: 14.5%;
+      float: right;
+      text-align: right; }
+  .wrapContent.contentHeader section.content article .orderTable.subscribe p {
+    float: left;
+    padding: 0 !important;
+    margin: 0 !important; }
+  .wrapContent.contentHeader section.content article .orderTable.subscribe p a {
+    float: left;
+    color: #fff; }
+  .wrapContent.contentHeader section.content article .orderTable.subscribe p a:hover {
+    text-decoration: none; }
+  .wrapContent.contentHeader section.content article .orderTable.subscribe fieldset {
+    float: right;
+    width: 40%;
+    margin: 0 !important;
+    padding: 0; }
+    .wrapContent.contentHeader section.content article .orderTable.subscribe fieldset .txtField {
+      float: left;
+      width: 70%;
+      margin: 0 0.7em 0 0;
+      padding: 0.5em 0.8em; }
+    .wrapContent.contentHeader section.content article .orderTable.subscribe fieldset button.orange {
+      float: left;
+      width: 30%;
+      padding: 0;
+      width: auto;
+      width: 20%;
+      padding: 0.5em 0.8em;
+      margin: 0; }
+  .wrapContent.contentHeader section.content article .simpleForm.orderTable ul {
+    width: 90%;
+    float: left; }
+    .wrapContent.contentHeader section.content article .simpleForm.orderTable ul li {
+      float: left;
+      width: 33%; }
+    .wrapContent.contentHeader section.content article .simpleForm.orderTable ul li label {
+      display: block;
+      width: 100%;
+      padding: 0.5em 0 0.5em 0;
+      line-height: 1em; }
+    .wrapContent.contentHeader section.content article .simpleForm.orderTable ul li .txtField {
+      width: 90% !important;
+      margin: 0 0 0 0 !important;
+      padding: 4% 4%; }
+    .wrapContent.contentHeader section.content article .simpleForm.orderTable ul li select.txtField {
+      width: 98% !important;
+      margin-left: 1% !important;
+      padding: 3.6% 2%; }
+  .wrapContent.contentHeader section.content article .simpleForm.orderTable button {
+    font-size: 0.95em;
+    padding: 1.2%;
+    width: 10%; }
+  .wrapContent.contentHeader section.content article .pendency {
+    border: 1px solid #D5D7DB;
+    background-color: #F7F7F7;
+    border-radius: 0.5em;
+    padding: 1em 1.5em; }
+  .wrapContent.contentHeader section.content article .pendency h3 {
+    border-bottom: 1px solid #ffa768;
+    padding: 0;
+    margin-bottom: 1em; }
+  .wrapContent.contentHeader section.content article .downloads {
+    margin-top: -1em;
+    padding-bottom: 2.3em; }
+    .wrapContent.contentHeader section.content article .downloads li a {
+      float: left;
+      background: url("../images/bg_documentsIcons.gif") 0 8px no-repeat;
+      margin: 0 1.3em 0 0;
+      border-bottom: 1px solid #CCC;
+      padding: 0.5em 0.5em 0.5em 1.5em;
+      display: block; }
+    .wrapContent.contentHeader section.content article .downloads li.excel a {
+      background-position: 0 -19px; }
+    .wrapContent.contentHeader section.content article .downloads li.powerpoint a {
+      background-position: 0 -45px; }
+    .wrapContent.contentHeader section.content article .downloads li.pdf a {
+      background-position: 0 -72px; }
+  .wrapContent.contentHeader section.content article .userInteraction {
+    width: 60%;
+    display: block;
+    clear: both;
+    overflow: hidden;
+    margin: 1em auto 1em auto; }
+    .wrapContent.contentHeader section.content article .userInteraction li a {
+      display: block;
+      width: 40.6%;
+      background-color: #fff;
+      border-radius: 0.5em;
+      font-weight: bold;
+      padding: 1em 3%;
+      margin: 0 0.8%;
+      float: left;
+      text-align: center;
+      border: 1px solid #FC7512;
+      color: #FC7512; }
+    .wrapContent.contentHeader section.content article .userInteraction li a:hover {
+      text-decoration: none;
+      color: #fff;
+      background-color: #F24E07;
+      border-color: #fff; }
+    .wrapContent.contentHeader section.content article .userInteraction li a span {
+      font-weight: normal;
+      font-size: 0.95em; }
+  .wrapContent.contentHeader section.content article .requestDetails {
+    margin: -1.5em 0 1em 0; }
+    .wrapContent.contentHeader section.content article .requestDetails h2 {
+      padding: 2em 0 0.2em 0;
+      font-size: 1.5em;
+      border-bottom: 1px solid #F5A684;
+      margin-bottom: 0.9em; }
+    .wrapContent.contentHeader section.content article .requestDetails div.local {
+      overflow: hidden;
+      width: 50%;
+      float: left; }
+      .wrapContent.contentHeader section.content article .requestDetails div.local iframe {
+        float: left;
+        display: block;
+        margin-right: 10px;
+        width: 100%;
+        height: 20em; }
+      .wrapContent.contentHeader section.content article .requestDetails div.local span {
+        font-weight: bold; }
+      .wrapContent.contentHeader section.content article .requestDetails div.local p {
+        font-size: 0.9em; }
+    .wrapContent.contentHeader section.content article .requestDetails div.request {
+      display: block;
+      clear: both;
+      overflow: hidden;
+      padding: 2em 0 1em 0; }
+      .wrapContent.contentHeader section.content article .requestDetails div.request .userInteraction {
+        padding-top: 4em;
+        width: 31.5em; }
+        .wrapContent.contentHeader section.content article .requestDetails div.request .userInteraction li a {
+          width: 5.2em;
+          padding: 1.2em 2.5em 1.2em 6.4em;
+          background: #fc7512 url("../images/bgLikeDontLike.gif") 2em 1.2em no-repeat;
+          text-align: left;
+          border: none;
+          color: #fff; }
+        .wrapContent.contentHeader section.content article .requestDetails div.request .userInteraction li a span {
+          display: block; }
+        .wrapContent.contentHeader section.content article .requestDetails div.request .userInteraction li.no a {
+          width: 7.1em !important;
+          background-position: 1.2em -3.8em; }
+    .wrapContent.contentHeader section.content article .requestDetails div.media {
+      display: block;
+      float: left;
+      overflow: hidden;
+      width: 47%;
+      padding-left: 3%; }
+  .wrapContent.contentHeader section.content article div.thumbs {
+    display: block;
+    overflow: hidden; }
+    .wrapContent.contentHeader section.content article div.thumbs li a {
+      display: block;
+      float: left;
+      border-radius: 0.4em;
+      padding: 0.3%;
+      width: 23.3%;
+      margin: 0 0.5% 0 0.5%;
+      border: 1px solid #F5A684; }
+    .wrapContent.contentHeader section.content article div.thumbs li a img {
+      width: 100%;
+      margin: 0 auto;
+      border-radius: 0.4em;
+      display: block;
+      height: auto;
+      float: left; }
+    .wrapContent.contentHeader section.content article div.thumbs li a:hover {
+      border-color: #FF6A00; }
+    .wrapContent.contentHeader section.content article div.thumbs .allPosts a {
+      display: block;
+      float: right;
+      margin-top: 0.5em;
+      font-size: 0.85em;
+      font-weight: bold; }
+  .wrapContent.contentHeader section.content article .requestDetails .thumbs {
+    width: 100%;
+    float: left;
+    display: block; }
+  .wrapContent.contentHeader section.content article .sharebar {
+    display: block;
+    overflow: hidden;
+    margin: 0 0 3.5em 0;
+    height: 40px; }
+    .wrapContent.contentHeader section.content article .sharebar p {
+      line-height: 1.5em; }
+  .wrapContent.contentHeader section.content article .wrapLogin .box {
+    width: 28%;
+    padding: 1.2em;
+    margin: 0;
+    height: 220px; }
+    .wrapContent.contentHeader section.content article .wrapLogin .box h2 {
+      padding-top: 0;
+      font-size: 1.3em;
+      font-weight: bold;
+      border-bottom: 1px solid #FF8E3D;
+      padding-bottom: 0.3em;
+      margin-bottom: 0.8em; }
+    .wrapContent.contentHeader section.content article .wrapLogin .box label {
+      display: block;
+      font-weight: bold;
+      padding: 0 0 0.4em 3%;
+      font-size: 0.9em; }
+    .wrapContent.contentHeader section.content article .wrapLogin .box .txtField {
+      border: 1px solid #FF8E3D;
+      width: 90%;
+      margin: 0 2% 1em 2%;
+      padding: 3%;
+      border-radius: 0.5em; }
+    .wrapContent.contentHeader section.content article .wrapLogin .box button.orange {
+      float: right;
+      margin: -2.7em 2% 0 0;
+      padding-left: 2em;
+      padding-right: 2em; }
+    .wrapContent.contentHeader section.content article .wrapLogin .box p.orange a {
+      display: block;
+      color: #fff;
+      padding: 1em;
+      margin: 1.5em 20% 0 20%;
+      text-align: center; }
+    .wrapContent.contentHeader section.content article .wrapLogin .box p.orange a:hover {
+      text-decoration: none; }
+  .wrapContent.contentHeader section.content article .wrapLogin fieldset p {
+    padding: 0 0 0 2%;
+    font-size: 0.9em;
+    font-weight: bold;
+    line-height: 3em; }
+  .wrapContent.contentHeader section.content article .wrapLogin .box.middle {
+    margin: 0 0 0 3.5%; }
+  .wrapContent.contentHeader section.content article .sharebar.ad {
+    width: 65%; }
+  .wrapContent.contentHeader section.content article .advertisingTop {
+    width: 30%;
+    height: 165px;
+    margin: -3em 0 0 0;
+    background-color: #F1F1F1;
+    border: 1px solid #CCC;
+    float: right;
+    overflow: hidden; }
+  .wrapContent.contentHeader section.content article .fb-comments, .wrapContent.contentHeader section.content article .fb-comments * {
+    width: 100% !important; }
+
+ul.openSocial {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #FF6A00;
+  width: 140px;
+  margin: 2em auto 0 auto;
+  padding: 0.5em 0.5em;
+  border-radius: 0.5em; }
+  ul.openSocial li a {
+    display: block;
+    float: left;
+    margin: 0 0.5em;
+    text-indent: -9999em;
+    overflow: hidden;
+    width: 23px;
+    height: 24px;
+    background-image: url("../images/bg_openSocial.gif"); }
+  ul.openSocial li.gplus a {
+    background-position: -24px 0; }
+  ul.openSocial li.facebook a {
+    background-position: -48px 0; }
+  ul.openSocial li.openID a {
+    background-position: right 0; }
+
+.wrapContent .content fieldset.simpleForm {
+  padding: 0;
+  margin: 0; }
+  .wrapContent .content fieldset.simpleForm li {
+    display: block;
+    padding-bottom: 0.8em;
+    overflow: hidden; }
+  .wrapContent .content fieldset.simpleForm li img {
+    display: block;
+    float: left;
+    margin: 0.4em 1.5em 0 0; }
+  .wrapContent .content fieldset.simpleForm li label, .wrapContent .content fieldset.simpleForm li h3 {
+    display: block;
+    font-weight: bold;
+    padding-bottom: 0.2em; }
+  .wrapContent .content fieldset.simpleForm li h3 {
+    font-size: 1em;
+    color: #555252;
+    padding-bottom: 0.8em;
+    padding-top: 1em; }
+  .wrapContent .content fieldset.simpleForm li.checkBox {
+    padding-top: 1em; }
+  .wrapContent .content fieldset.simpleForm li.checkBox label {
+    display: inline; }
+  .wrapContent .content fieldset.simpleForm .txtField {
+    border: 1px solid #FF8E3D;
+    background-color: #fff;
+    border-radius: 0.5em;
+    padding: 1em;
+    width: 30%;
+    display: block; }
+  .wrapContent .content fieldset.simpleForm .txtField.mini {
+    width: 16%; }
+  .wrapContent .content fieldset.simpleForm textarea.txtField {
+    height: 100px; }
+  .wrapContent .content fieldset.simpleForm .info {
+    padding-top: 0.8em;
+    display: block; }
+  .wrapContent .content fieldset.simpleForm .infoPassword {
+    margin: -3.5em 0 0 34%;
+    display: block;
+    font-size: 0.9em; }
+    .wrapContent .content fieldset.simpleForm .infoPassword ol {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.4em; }
+    .wrapContent .content fieldset.simpleForm .infoPassword li {
+      display: block;
+      float: left;
+      padding: 0;
+      border: 1px solid #c0580b;
+      margin-right: 0.1em;
+      color: transparent;
+      width: 12px;
+      height: 12px;
+      background-color: #fff; }
+    .wrapContent .content fieldset.simpleForm .infoPassword li.active {
+      background-color: #FF8E3D; }
+  .wrapContent .content fieldset.simpleForm button.orange {
+    margin: 2em 0 0 45%;
+    padding: 1em 4em; }
+
+.comparison.simpleForm li {
+  display: block;
+  float: left;
+  width: 30%;
+  margin-right: 1em; }
+.comparison.simpleForm li .txtField {
+  width: 100% !important;
+  display: block;
+  float: left; }
+.comparison.simpleForm li.clear {
+  float: none;
+  clear: both;
+  width: 100%; }
+.comparison.simpleForm li.clear .txtField {
+  width: 30% !important; }
+.comparison.simpleForm li button {
+  float: left;
+  margin: 0.3em 0 0 1em !important; }
+
+.comparison.simpleForm.bairro li.clear {
+  clear: none;
+  width: 66%; }
+.comparison.simpleForm.bairro li.clear .txtField {
+  width: 45% !important; }
+.comparison.simpleForm.bairro button.orange {
+  margin: 0 0 0 1em !important; }
+
+.wrapContent .content fieldset.simpleForm.create {
+  padding: 5em 0 0 0; }
+  .wrapContent .content fieldset.simpleForm.create ul li {
+    width: 70%;
+    overflow: hidden;
+    margin: 0 auto;
+    padding-bottom: 30px !important;
+    display: block;
+    background-color: transparent; }
+    .wrapContent .content fieldset.simpleForm.create ul li .txtField {
+      width: 94.6%;
+      float: left;
+      padding: 0;
+      padding: 1em 1.5%; }
+    .wrapContent .content fieldset.simpleForm.create ul li select.txtField {
+      width: 100%;
+      padding: 1em 2%; }
+    .wrapContent .content fieldset.simpleForm.create ul li .validate {
+      padding: 1.2em;
+      font-weight: bold;
+      margin-left: 2%;
+      color: #6e9323;
+      float: left;
+      display: block;
+      background: white url("../images/validate.gif") 0 center no-repeat; }
+  .wrapContent .content fieldset.simpleForm.create li.rightButton {
+    position: relative;
+    margin-top: -2em; }
+  .wrapContent .content fieldset.simpleForm.create li.rightButton button {
+    float: right;
+    margin: 0 2% 0 0;
+    font-size: 0.85em;
+    padding: 0;
+    padding: 1% 2%; }
+  .wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 {
+    display: block;
+    float: left;
+    width: 48.5%;
+    margin: 0 1.5% 0 0; }
+    .wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 .txtField {
+      width: 95.1%; }
+    .wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 .txtField.halfField {
+      width: 50% !important;
+      float: left; }
+  .wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField {
+    width: 25%;
+    margin-right: 1.5%; }
+  .wrapContent .content fieldset.simpleForm.create li.halfMiddleClear button {
+    margin: 3px 0 0 0;
+    font-size: 0.85em;
+    padding: 1.3em 1.5%; }
+  .wrapContent .content fieldset.simpleForm.create li.multiLines {
+    clear: both;
+    display: block; }
+    .wrapContent .content fieldset.simpleForm.create li.multiLines span.block {
+      display: block;
+      width: 31%;
+      float: left;
+      margin: 0 2.3% 0 0; }
+  .wrapContent .content fieldset.simpleForm.create iframe {
+    width: 100%;
+    height: 20em;
+    margin: 0 auto; }
+
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao {
+  width: 100%;
+  padding: 0; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload {
+    width: 80%;
+    clear: both;
+    margin: 0 auto;
+    overflow: hidden; }
+    .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li {
+      width: 31%;
+      margin-right: 2%;
+      margin-bottom: 0;
+      padding-bottom: 0.5em !important;
+      float: left; }
+    .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li a {
+      width: 100%;
+      padding: 0.5em 0 0.5em 1.4em;
+      background: url("../images/bg_closeColumn.gif") 0 center no-repeat; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li {
+    width: 14%;
+    margin-right: 2.6%; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li img {
+    width: 100%;
+    height: auto; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li a {
+    padding: 0; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li span a {
+    padding: 0.5em 0 0.5em 1.2em;
+    width: 90%; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao h4 {
+    width: 80%;
+    margin: 0 auto 0.4em auto; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul li, .wrapContent .content fieldset.simpleForm.create.criarSolicitacao .headerFields {
+    width: 80%; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao .headerFields {
+    margin: 0 auto; }
+
+.wrapContent .content fieldset.simpleForm.touch .txtField {
+  width: 50%; }
+.wrapContent .content fieldset.simpleForm.touch .txtField.halfHalf {
+  width: 15%; }
+.wrapContent .content fieldset.simpleForm.touch .txtField.half {
+  width: 15%; }
+.wrapContent .content fieldset.simpleForm.touch select.txtField {
+  width: 53%; }
+.wrapContent .content fieldset.simpleForm.touch li.multiLines {
+  float: left;
+  display: block;
+  width: 100%; }
+  .wrapContent .content fieldset.simpleForm.touch li.multiLines span.block {
+    padding-right: 0.6em;
+    float: left;
+    display: block;
+    width: 53%; }
+  .wrapContent .content fieldset.simpleForm.touch li.multiLines span.block select {
+    width: 100%; }
+  .wrapContent .content fieldset.simpleForm.touch li.multiLines span.block.letters2 {
+    width: 8.5%; }
+  .wrapContent .content fieldset.simpleForm.touch li.multiLines span.block.tripleHalf {
+    width: 21.5%; }
+.wrapContent .content fieldset.simpleForm.touch button {
+  margin: 0.7em 0 0 16%; }
+
+section.content article .boxRanking.greyBox.other {
+  float: right;
+  width: 20%; }
+  section.content article .boxRanking.greyBox.other h2 {
+    font-size: 1.3em;
+    font-weight: bold; }
+  section.content article .boxRanking.greyBox.other ul {
+    margin: -0.5em auto 1.7em auto; }
+  section.content article .boxRanking.greyBox.other li {
+    float: left;
+    padding: 0; }
+  section.content article .boxRanking.greyBox.other .phone {
+    border-bottom: 1px dotted #CCC;
+    padding-bottom: 0.3em;
+    margin-bottom: 1em; }
+  section.content article .boxRanking.greyBox.other iframe {
+    width: 100%;
+    height: 30em; }
+
+section.content article .boxRanking.greyBox.other.touch {
+  width: 25%; }
+  section.content article .boxRanking.greyBox.other.touch p.position {
+    padding-top: 1em; }
+  section.content article .boxRanking.greyBox.other.touch p.position strong {
+    display: block; }
+
+section.content article .blockBox.comparison {
+  padding-top: 40px; }
+  section.content article .blockBox.comparison .box h2 {
+    font-size: 1.4em;
+    padding: 0.3em 0.5em; }
+  section.content article .blockBox.comparison .box p.close {
+    float: right; }
+  section.content article .blockBox.comparison .box p.close a {
+    float: right;
+    width: 14px;
+    height: 14px;
+    opacity: 0.85;
+    display: block;
+    text-indent: -99999em;
+    overflow: hidden;
+    background: url("../images/bg_fechar.gif"); }
+  section.content article .blockBox.comparison .box a:hover {
+    text-decoration: none; }
+  section.content article .blockBox.comparison .box p.close a:hover {
+    opacity: 1; }
+  section.content article .blockBox.comparison .box p.value {
+    padding: 0;
+    text-indent: 0.7em;
+    float: right;
+    margin-top: -3.4em;
+    font-size: 0.85em; }
+  section.content article .blockBox.comparison .box p.value span {
+    font-weight: bold;
+    font-size: 1.3em; }
+  section.content article .blockBox.comparison .box p.value.first {
+    color: #fc7512; }
+
+.breadcrumb {
+  display: none;
+  clear: both;
+  overflow: hidden;
+  border-bottom: 1px solid #CCC;
+  font-size: 0.85em; }
+  .breadcrumb li {
+    display: block;
+    float: left;
+    padding: 0.3em; }
+  .breadcrumb li a {
+    margin-right: 0.3em;
+    font-weight: bold; }
+
+.wrapContent.contentHeader section.content.hasColumn article {
+  width: 71%;
+  float: right; }
+  .wrapContent.contentHeader section.content.hasColumn article .breadcrumb {
+    margin-left: -36%;
+    position: relative; }
+  .wrapContent.contentHeader section.content.hasColumn article fieldset.city {
+    margin: -12px 0 0 -35.7%;
+    padding: 0; }
+  .wrapContent.contentHeader section.content.hasColumn article fieldset.city select {
+    width: 30%; }
+
+.wrapContent.contentHeader section.filter {
+  float: left;
+  width: 22%;
+  margin: 15px 0 0 1.5%;
+  font-size: 0.8em; }
+  .wrapContent.contentHeader section.filter article {
+    background-color: #F7F7F7;
+    margin: 6em 0 0 0;
+    border-radius: 0.6em;
+    border: 1px solid #D5D7DB;
+    padding: 1.4em; }
+    .wrapContent.contentHeader section.filter article h1 {
+      display: none; }
+    .wrapContent.contentHeader section.filter article ul.allow {
+      display: block;
+      padding: 0 0 1.5em 0.7em; }
+      .wrapContent.contentHeader section.filter article ul.allow li {
+        padding: 0.2em 0; }
+      .wrapContent.contentHeader section.filter article ul.allow li a {
+        background: url("../images/bg_closeColumn.gif") center left no-repeat;
+        padding-left: 1.3em; }
+      .wrapContent.contentHeader section.filter article ul.allow li a:hover {
+        text-decoration: underline; }
+    .wrapContent.contentHeader section.filter article ul.nav li a {
+      display: block;
+      padding: 0.6em 0.5em;
+      border-bottom: 1px solid #D5D7DB; }
+    .wrapContent.contentHeader section.filter article ul.nav li:last-child a {
+      border-bottom: none; }
+    .wrapContent.contentHeader section.filter article fieldset {
+      border-bottom: 1px solid #C4C7CF;
+      margin-bottom: 1.5em;
+      padding: 0 0 1em 0.5em; }
+      .wrapContent.contentHeader section.filter article fieldset label {
+        cursor: pointer;
+        margin-left: -0.2em; }
+      .wrapContent.contentHeader section.filter article fieldset select, .wrapContent.contentHeader section.filter article fieldset input.txtField {
+        border: 1px solid #FF8E3D;
+        padding: 0.4em;
+        margin-bottom: 0.5em;
+        display: block;
+        width: 95%;
+        border-radius: 0.5em;
+        background-color: #fff; }
+      .wrapContent.contentHeader section.filter article fieldset select {
+        width: 100%;
+        font-size: 0.9em; }
+      .wrapContent.contentHeader section.filter article fieldset button.insert {
+        font-size: 0.95em;
+        font-weight: bold;
+        float: right; }
+
+.banners.list3 {
+  display: block;
+  clear: both;
+  overflow: hidden;
+  padding: 15px 0;
+  width: 99.5%;
+  margin: 10px 0;
+  border: 1px solid #CCC;
+  border-left: none;
+  border-right: none; }
+  .banners.list3 li a {
+    display: block;
+    float: left;
+    width: 33.3%; }
+  .banners.list3 li a img {
+    display: block;
+    margin: 0 auto; }
+
+footer.bottom {
+  background-color: #968787;
+  padding: 3em 100px;
+  overflow: hidden;
+  margin-top: 60px; }
+  footer.bottom h1 a {
+    display: block;
+    float: left;
+    text-indent: -9999em;
+    overflow: hidden;
+    width: 173px;
+    height: 70px;
+    background: url("../images/bg_footer.gif") no-repeat; }
+  footer.bottom nav {
+    display: block;
+    float: left;
+    width: 49%;
+    padding-left: 3em; }
+    footer.bottom nav ul {
+      display: block;
+      float: left;
+      width: 100%; }
+    footer.bottom nav ul li a {
+      width: 27.3%;
+      display: block;
+      font-size: 0.9em;
+      float: left;
+      padding: 0.7% 3%;
+      color: #fff;
+      font-weight: normal; }
+    footer.bottom nav ul li a:hover {
+      text-decoration: underline; }
+  footer.bottom .banner a {
+    float: right;
+    display: block; }

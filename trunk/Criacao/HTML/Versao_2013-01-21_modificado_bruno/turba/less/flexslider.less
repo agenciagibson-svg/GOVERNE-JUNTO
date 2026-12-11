@@ -1,0 +1,277 @@
+/*
+ * jQuery FlexSlider v2.0
+ * http://www.woothemes.com/flexslider/
+ *
+ * Copyright 2012 WooThemes
+ * Free to use under the GPLv2 license.
+ * http://www.gnu.org/licenses/gpl-2.0.html
+ *
+ * Contributing author: Tyler Smith (@mbmufffin)
+ */
+
+
+/* BROWSER RESETS
+---------------------------------------------------------------------------------*/
+.flex-container, .flexslider {
+    a:active, a:focus {
+        outline: none;
+    }
+}
+
+.slides, .flex-control-nav, .flex-direction-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* FLEXSLIDER DEFAULT THEME
+---------------------------------------------------------------------------------*/
+.flexslider {
+    //background: #fff;
+    //border: 4px solid #fff;
+    //border-radius: 4px;
+    //box-shadow: 0 1px 4px rgba(0,0,0,.2);
+    margin: 0;
+    padding: 0;
+    position: relative;
+    zoom: 1;
+    .slides {
+        zoom: 1;
+        > li {
+            display: none;
+            -webkit-backface-visibility: hidden; // Hide the slides before the JS is loaded. Avoids image jumping
+        }
+        img {
+            display: block;
+            width: 100%;
+        }
+    } 
+}
+
+/*.flex-pauseplay span {
+    text-transform: capitalize;
+}*/
+
+// Clearfix for the .slides element
+.slides {
+    li {
+        border-right: 8px solid transparent; // parece que o `itemMargin` do js não tá funcionando
+        a {
+            border: 1px solid @orange;
+            border-radius: 0.5em;
+            display: block;
+            //float: left;
+            //margin: 0 0.6%;
+            padding: 2px;
+            //width: 31%;
+            img {
+                border-radius: 0.5em;
+                //display: block;
+                //width: 100%;
+            }
+            &:hover {
+                background-color: @orange;
+            }
+        }
+    }
+    &:after {
+        clear: both;
+        content: ".";
+        display: block;
+        height: 0;
+        line-height: 0;
+        visibility: hidden;
+    }
+}
+
+html[xmlns] .slides {
+    display: block;
+}
+
+* html .slides {
+    height: 1%;
+}
+
+// No JavaScript Fallback
+// If you are not using another script, such as Modernizr,
+// make sure you include js that eliminates this class on page load
+.no-js .slides > li:first-child {
+    display: block;
+}
+
+.flex-viewport {
+    margin-right: 30px;
+    margin-left: 30px;
+    max-height: 2000px;
+    -webkit-transition: all 1s ease;
+       -moz-transition: all 1s ease;
+            transition: all 1s ease;
+    .loading & {
+        max-height: 300px;
+    }
+}
+
+.carousel li {
+    margin-right: 5px;
+}
+
+/* Direction Nav */
+/*.flexslider {
+    &:hover {
+        .flex-prev, .flex-next {
+            opacity: 0.8;
+            &:hover {
+                opacity: 1;
+            }
+        }
+        .flex-prev {
+            left: 5px;
+        }
+        .flex-next {
+            right: 5px;
+        }
+    }
+}
+
+.flex-direction-nav {
+    *height: 0;
+    a {
+        //background: url(images/bg_direction_nav.png) no-repeat 0 0;
+        cursor: pointer;
+        display: block;
+        height: 30px;
+        margin: -20px 0 0;
+        opacity: 0;
+        position: absolute;
+        text-indent: -9999px;
+        top: 50%;
+        width: 30px;
+        z-index: 10;
+        -webkit-transition: all .3s ease;
+           -moz-transition: all .3s ease;
+                transition: all .3s ease;
+    }
+    .flex-prev {
+        //left: -36px;
+    }
+    .flex-next {
+        //background-position: 100% 0;
+        //right: -36px;
+    }
+    .flex-disabled {
+        cursor: default;
+        filter: alpha(opacity=30);
+        opacity: 0.3 !important;
+    }
+}*/
+
+.flex-direction-nav {
+    *height: 0;
+    a {
+        background: @orange url(../images/bg_direction_nav.png) no-repeat;
+        border-radius: 0.3em;
+        //color: white;
+        cursor: pointer;
+        display: block;
+        //float: left;
+        //font-size: 1.1em;
+        //font-weight: bold;
+        height: auto;
+        min-height: 100%;
+        //padding: 8.76% 0;
+        position: absolute;
+        text-indent: -9999px;
+        top: 0;
+        width: 20px; // 3%
+        &:hover {
+            background-color: spin(@orange, -6); //--> #ff7800
+        }
+    }
+    .flex-prev {
+        background-position: left center;
+        left: 0;
+    }
+    .flex-next {
+        background-position: right center;
+        right: 0;
+    }
+    .flex-disabled, .flex-disabled:hover {
+        //background-color: lighten(@orange, 20%); //--> #ffbc66
+        cursor: default;
+        filter: alpha(opacity=20);
+        opacity: 0.2 !important;
+    }
+}
+
+/* Control Nav */
+/*.flex-control-nav {
+    width: 100%;
+    position: absolute;
+    bottom: -40px;
+    text-align: center;
+    li {
+        display: inline-block;
+        *display: inline;
+        margin: 0 6px;
+        zoom: 1;
+        a {
+            //background: #666;
+            background: fade(#000, 50%);
+            border-radius: 20px;
+            box-shadow: inset 0 0 3px fade(#000, 30%);
+            cursor: pointer;
+            display: block;
+            height: 11px;
+            text-indent: -9999px;
+            width: 11px;
+        }
+    }
+}
+
+.flex-control-paging li a {
+    &:hover {
+        //background: #333;
+        background: fade(#000, 70%);
+    }
+    &.flex-active {
+        //background: #000;
+        background: fade(#000, 90%);
+        cursor: default;
+    }
+}
+
+.flex-control-thumbs {
+    margin: 5px 0 0;
+    overflow: hidden;
+    position: static;
+    li {
+        float: left;
+        margin: 0;
+        width: 25%;
+    }
+    img {
+        cursor: pointer;
+        display: block;
+        opacity: 0.7;
+        width: 100%;
+        &:hover {
+            opacity: 1;
+        }
+    }
+    .flex-active {
+        cursor: default;
+        opacity: 1;
+    }
+}
+
+@media screen and (max-width: 860px) {
+    .flex-direction-nav .flex-prev {
+        left: 0;
+        opacity: 1;
+    }
+    .flex-direction-nav .flex-next {
+        opacity: 1;
+        right: 0;
+    }
+}*/

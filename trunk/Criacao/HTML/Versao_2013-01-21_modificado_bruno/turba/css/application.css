@@ -1,0 +1,3063 @@
+@import url(http://fonts.googleapis.com/css?family=Ubuntu:300);
+html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, abbr, address, cite, code, del, dfn, em, img, ins, kbd, q, samp, small, strong, sub, sup, var, b, i, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, figcaption, figure, footer, header, hgroup, menu, nav, section, summary, time, mark, audio, video {
+	background:transparent;
+	border:0;
+	font-size:100%;
+	margin:0;
+	outline:0;
+	padding:0;
+}
+* {
+	outline:none;
+}
+body {
+	line-height:1;
+}
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+	display:block;
+}
+ul {
+	list-style:none;
+}
+blockquote, q {
+	quotes:none;
+}
+blockquote:before, q:before, blockquote:after, q:after {
+	content:"";
+	content:none;
+}
+a {
+	background:transparent;
+	font-size:100%;
+	margin:0;
+	padding:0;
+	text-decoration:none;
+	vertical-align:baseline;
+}
+ins {
+	background-color:#ff9;
+	color:#000;
+	text-decoration:none;
+}
+mark {
+	background-color:#ff9;
+	color:#000;
+	font-style:italic;
+	font-weight:bold;
+}
+del {
+	text-decoration:line-through;
+}
+abbr[title], dfn[title] {
+	border-bottom:1px dotted;
+	cursor:help;
+}
+table {
+	border-collapse:collapse;
+	border-spacing:0;
+}
+hr {
+	border:0;
+	border-top:1px solid #ccc;
+	display:block;
+	height:1px;
+	margin:1em 0;
+	padding:0;
+}
+input, textarea, select {
+	font:normal 1em "Trebuchet Ms", Arial, sans-serif;
+	vertical-align:middle;
+}
+* {
+-webkit-transition:all .25s ease;
+-moz-transition:all .25s ease;
+-ms-transition:all .25s ease;
+-o-transition:all .25s ease;
+transition:all .25s ease;
+}
+body, html {
+	min-height:100%;
+}
+body {
+	background:#ffffff url("../images/bg_body.jpg") repeat-x;
+	color:#555252;
+	font:normal 0.9em Ubuntu, "Trebuchet Ms", Arial, sans-serif;
+}
+.wrap {
+	margin:0 4%;
+}
+.mobileItem {
+	display:none;
+}
+.logado { 
+	width:auto;
+	height:30px;
+	padding:0 10px;
+	background-color:#FA5B00;
+	position:absolute;
+	top:4px;
+	right:0;
+	font-size:0.85em;
+	font-weight:bold;
+	line-height:30px;
+	color:#FFF;
+	text-align:center;
+	border-radius:0 0 5px 5px;
+	margin-bottom:5px;
+}
+.logado a { 
+	color: white;
+	background-color:#D55000;
+	padding:3px 8px 3px 8px;
+	border-radius:5px;
+}
+.logado a:hover {
+	background-color:#843200;
+}
+button.orange, p.orange a {
+	background-color:#fa7400;
+	border:none;
+	border-radius:0.4em;
+	color:white;
+	cursor:pointer;
+	display:block;
+	font:bold 1em "Trebuchet Ms", Arial, sans-serif;
+	padding:0.5em 0.8em;
+}
+button.orange:hover, p.orange a:hover {
+	background-color:#fa5b00;
+}
+p.orange.allRequests a {
+	float:right;
+	color:white !important;
+	margin-top:1em;
+}
+p.orange.allRequests a:hover {
+	text-decoration:none !important;
+}
+.btOrange a, .btWhite a {
+	background-color:#fa7400;
+	border-radius:0.4em;
+	color:white;
+	font-size:0.9em;
+	padding:0.5em 1em;
+}
+.btOrange a:hover {
+	background-color:white;
+	color:#fa7400;
+}
+.btWhite a {
+	background-color:white;
+	color:#fa7400;
+}
+.btWhite a:hover {
+	color:white;
+	background-color:#fa7400;
+}
+.greyBox {
+	background-color:white;
+	border:1px solid #bdacac;
+	border-right-width:3px;
+	border-bottom-width:3px;
+	border-radius:0.7em;
+	display:block;
+	float:left;
+	padding:0.8em;
+}
+.flex-container a:active, .flexslider a:active, .flex-container a:focus, .flexslider a:focus {
+	outline:none;
+}
+.slides, .flex-control-nav, .flex-direction-nav {
+	list-style:none;
+	margin:0;
+	padding:0;
+}
+.flexslider {
+	margin:0;
+	padding:0;
+	position:relative;
+	zoom:1;
+}
+.flexslider .slides {
+	zoom:1;
+}
+.flexslider .slides>li {
+	display:none;
+	-webkit-backface-visibility:hidden;
+}
+.flexslider .slides img {
+	display:block;
+	width:100%;
+}
+.slides li {
+	border-right:8px solid transparent;
+}
+.slides li a {
+	border:1px solid #ff9000;
+	border-radius:0.5em;
+	display:block;
+	padding:2px;
+}
+.slides li a img {
+	border-radius:0.5em;
+}
+.slides li a:hover {
+	background-color:#ff9000;
+}
+.slides:after {
+	clear:both;
+	content:".";
+	display:block;
+	height:0;
+	line-height:0;
+	visibility:hidden;
+}
+html[xmlns] .slides {
+	display:block;
+}
+* html .slides {
+	height:1%;
+}
+.no-js .slides>li:first-child {
+	display:block;
+}
+.flex-viewport {
+	margin-right:30px;
+	margin-left:30px;
+	max-height:2000px;
+	-webkit-transition:all 1s ease;
+	-moz-transition:all 1s ease;
+	transition:all 1s ease;
+}
+.loading .flex-viewport {
+	max-height:300px;
+}
+.carousel li {
+	margin-right:5px;
+}
+.flex-direction-nav {
+*height:0;
+}
+.flex-direction-nav a {
+	background:#ff9000 url(../images/bg_direction_nav.png) no-repeat;
+	border-radius:0.3em;
+	cursor:pointer;
+	display:block;
+	height:auto;
+	min-height:100%;
+	position:absolute;
+	text-indent:-9999px;
+	top:0;
+	width:20px;
+}
+.flex-direction-nav a:hover {
+	background-color:#ff7700;
+}
+.flex-direction-nav .flex-prev {
+	background-position:left center;
+	left:0;
+}
+.flex-direction-nav .flex-next {
+	background-position:right center;
+	right:0;
+}
+.flex-direction-nav .flex-disabled, .flex-direction-nav .flex-disabled:hover {
+	cursor:default;
+	filter:alpha(opacity=20);
+	opacity:0.2 !important;
+}
+div.wrapSlider {
+	display:block;
+	margin:30px 0 40px 0;
+	width:47%;
+}
+div.wrapSlider h2 {
+	display:block;
+	font-size:1.5em;
+	padding:0.5em 0 1em 0.3em;
+}
+div.wrapSlider ul.featureSlider {
+	display:block;
+	float:left;
+	overflow:hidden;
+	width:93.3%;
+}
+div.wrapSlider ul.featureSlider li a {
+	border:1px solid #ff9000;
+	border-radius:0.5em;
+	display:block;
+	float:left;
+	margin:0 0.6%;
+	padding:2px;
+	width:31%;
+}
+div.wrapSlider ul.featureSlider li a img {
+	border-radius:0.5em;
+	display:block;
+	width:100%;
+}
+div.wrapSlider ul.featureSlider li a:hover {
+	border-color:#eb5600;
+}
+div.wrapSlider p.nav a {
+	background-color:#ff9000;
+	border-radius:0.3em;
+	color:white;
+	display:block;
+	float:left;
+	font-size:1.1em;
+	font-weight:bold;
+	height:auto;
+	min-height:100%;
+	padding:8.76% 0;
+	text-align:center;
+	width:3%;
+}
+div.wrapSlider p.nav a:hover {
+	background-color:#ff7700;
+}
+div.wrapSlider p.nav.prev a {
+	margin-right:0.4em;
+}
+div.wrapSlider p.nav.desactive a, div.wrapSlider p.nav.desactive a:hover {
+	background-color:#ffbc66;
+	cursor:default;
+}
+div.wrapSlider.right {
+	float:right;
+}
+.newsletterPanel {
+	background-color:#ff9000;
+	border-radius:0.8em;
+	clear:both;
+	display:block;
+	margin:100px 0 0 0;
+	overflow:hidden;
+	padding:0.8em 0;
+	width:100%;
+}
+.newsletterPanel h2 {
+	color:white;
+	display:block;
+	float:left;
+	font-size:1.5em;
+	margin:1.5% 0 1% 1%;
+	padding:1% 5% 1% 1%;
+	width:18.8%;
+}
+.newsletterPanel fieldset {
+	border-right:1px solid #ffac14;
+	display:block;
+	float:left;
+	margin:1% 0;
+	padding:1% 4% 1% 2.5%;
+	width:27%;
+}
+.newsletterPanel fieldset label {
+	color:white;
+	display:block;
+	font-size:1.1em;
+	font-weight:bold;
+}
+.newsletterPanel fieldset .txtField {
+	border-radius:0.4em;
+	float:left;
+	font-size:1.1em;
+	padding:3% 24% 3% 3%;
+	width:73%;
+}
+.newsletterPanel fieldset button {
+	float:right;
+	margin:0.6em 0.1em 0 -20em;
+	padding:2.5%;
+	position:relative;
+}
+.newsletterPanel .social {
+	border-left:1px solid #ff7400;
+	display:block;
+	float:left;
+	margin:1% 0;
+	padding:1.8% 1% 1% 3%;
+	width:36%;
+}
+.newsletterPanel .social li a {
+	background:transparent url("../images/bg_socialNewsletter.png") no-repeat;
+	color:white;
+	display:block;
+	float:left;
+	font-size:1.5em;
+	height:2.8em;
+	line-height:1em;
+	padding-left:3.2em;
+	width:34%;
+}
+.newsletterPanel .social li a span {
+	display:block;
+	font-size:0.7em;
+}
+.newsletterPanel .social li.twitter a {
+	background-position:0 -73px;
+}
+section {
+	font-size:0.9em;
+}
+section a {
+	color:#fa5b00;
+	text-decoration:none;
+}
+section label {
+	display:none;
+}
+section input.txtField, section select, section textarea {
+	color:#5b5454;
+	border:none;
+}
+section select.borderGray {
+	background-color:white;
+	border:1px solid #cecccc;
+	border-right-width:2px;
+	border-bottom-width:2px;
+	border-radius:0.5em;
+	color:#ff9000;
+	font-size:1.1em;
+	font-weight:bold;
+	padding:0.8em;
+	width:200px;
+}
+section select.borderGray:hover, section select.borderGray:focus {
+	border-color:#ff6c00;
+}
+section .resumeArticle {
+	display:block;
+	float:left;
+	overflow:hidden;
+	padding:1% 1%;
+	width:55%;
+}
+section .resumeArticle h1 a {
+	display:block;
+	float:left;
+	font-size:1.6em;
+	font-weight:normal;
+	margin-top:-0.2em;
+	padding-left:0.5%;
+	width:69%;
+}
+section .resumeArticle .thumb a img {
+	border:1px solid #ff9b19;
+	display:block;
+	float:left;
+	margin:0 1em 1.2em 0;
+	padding:1px;
+}
+section .resumeArticle p {
+	clear:both;
+	display:block;
+	padding-bottom:0.5em;
+}
+section .sharebar {
+	background-color:#dad1d1;
+	border-radius:0.5em;
+	margin-top:1.6em;
+}
+section .sharebar .wrapAddThis {
+	height:28px;
+	margin:0 auto;
+	padding-top:0.8em;
+	width:465px;
+}
+section .sharebar p {
+	float:left;
+	padding-right:1em;
+}
+section .boxRanking {
+	margin-left:1%;
+	padding:0.5% 1%;
+	width:39.1%;
+}
+section .boxRanking h2 {
+	display:none;
+}
+section ul.classificated li {
+	display:block;
+	float:left;
+	margin:2%;
+	overflow:hidden;
+	width:46%;
+}
+section ul.classificated li ul li {
+	float:none;
+	margin:0;
+	width:auto;
+}
+section ul.classificated li ul li:last-child a {
+	border-bottom:none;
+}
+section ul.classificated li a {
+	border-bottom:1px solid #d8d8d8;
+	display:block;
+	overflow:hidden;
+	padding:0.65em 0;
+}
+section ul.classificated li a .pos {
+	font-size:1em;
+}
+section ul.classificated li a .points {
+	border:1px solid #ff8d3c;
+	border-radius:0.5em;
+	color:#8e8383;
+	font-size:0.9em;
+	font-weight:bold;
+	letter-spacing:-0.1em;
+	margin-right:0.3em;
+	padding:0.2em 0.5em;
+}
+section ul.classificated li a .city {
+	color:#605d5b;
+	font-size:1em;
+}
+section ul.classificated li a:hover * {
+	color:#fa5b00;
+}
+section ul.classificated h3 {
+	font-size:1.1em;
+}
+section .miniSearch {
+	width:247px;
+}
+section .miniSearch input.txtField {
+	border-radius:0.5em;
+	font-weight:bold;
+	padding:0.8em;
+	width:230px;
+}
+section .miniSearch button {
+	float:right;
+	margin:-38px 0 0 0;
+	padding:0.65em;
+	position:relative;
+}
+section .blockBox {
+	clear:both;
+	display:block;
+	overflow:hidden;
+	width:100%;
+}
+section .blockBox .box {
+	display:block;
+	float:left;
+	margin:0 2% 2% 0;
+	padding:0.9%;
+	width:29.85%;
+}
+section .blockBox .box h2 {
+	color:#837979;
+	font-size:1.5em;
+	font-weight:bold;
+	padding:0 0 0.3em 0.5em;
+}
+section .blockBox .box h2 span {
+	display:block;
+	font-size:0.8em;
+}
+section .blockBox .box:nth-child(3n+3) {
+margin-right:0;
+}
+section .blockBox .nav {
+	border-bottom:1px solid #cdb29e;
+	display:block;
+	margin:0 0 1em 0;
+	overflow:hidden;
+	padding:1em 0 0.1em 0;
+}
+section .blockBox .nav li a {
+	border-radius:0.5em 0.5em 0 0;
+	float:left;
+	font-size:0.9em;
+	font-weight:bold;
+	margin-right:0.8em;
+	padding:0.5em 1em;
+}
+section .blockBox .nav li.active a {
+	background-color:#fa7400;
+	color:white !important;
+}
+section .blockBox.singleLine .box .classificated {
+	display:none;
+}
+section .blockBox.singleLine .box .classificated.active {
+	display:block;
+}
+section .blockBox.singleLine .box .classificated li {
+	margin:0;
+	width:100%;
+}
+section .blockBox.singleLine .box .classificated li ul {
+	border-bottom:1px solid #d8d8d8;
+}
+section .requestFull li {
+	border-bottom:1px solid #d9d9d9;
+	display:block;
+	margin:2.5%;
+	overflow:hidden;
+	padding:0 0 0.5em 0;
+}
+section .requestFull li img {
+	float:left;
+	height:50px;
+	margin-right:0.8em;
+	width:67px;
+}
+section .requestFull li h2 a {
+	display:block;
+	float:left;
+	font-size:0.65em;
+	margin-top:-0.2em;
+	padding-bottom:0.2em;
+	width:76%;
+}
+section .requestFull li .text a {
+	color:#605d5b;
+	display:block;
+	float:left;
+	font-size:0.9em;
+	line-height:1.4em;
+	width:76%;
+}
+section .requestFull li:last-child {
+	border:none;
+}
+section.panel header {
+	border-bottom:1px solid #a89e9e;
+	margin-bottom:1em;
+	overflow:hidden;
+	padding-bottom:0.7em;
+}
+section.panel nav.primary {
+	display:block;
+	overflow:hidden;
+	padding-top:0.5em;
+}
+section.panel nav.primary li a {
+	display:block;
+	float:left;
+	font-size:1.1em;
+	font-weight:bold;
+	margin-right:0.1em;
+	padding:1.35em 1.15em;
+}
+section.panel nav.primary li a span {
+	font-size:0.8em;
+	font-weight:normal;
+}
+section.panel nav.primary li.active a {
+	background-color:#837979;
+	border-radius:0.4em 0.4em 0 0;
+	color:white;
+	font-size:1.3em;
+	padding:1.1em;
+}
+section.panel nav.primary li.active a span {
+	display:none;
+}
+section.panel .wrapContent {
+	background-color:#837979;
+	border-radius:0 0.7em 0.7em 0.7em;
+	display:block;
+	margin-bottom:2em;
+	padding:1.5em;
+}
+section.panel article {
+	overflow:hidden;
+}
+section.panel article .miniSearch {
+	float:left;
+}
+section.panel article nav.filter {
+	color:white;
+	display:block;
+	float:right;
+	margin-top:0.4em;
+}
+section.panel article nav.filter h2, section.panel article nav.filter ul, section.panel article nav.filter li, section.panel article nav.filter li a {
+	display:block;
+	float:left;
+}
+section.panel article nav.filter h2 {
+	line-height:2.4em;
+	padding-right:0.7em;
+}
+section.panel article nav.filter ul li a {
+	margin:0 1px;
+}
+section.panel article iframe {
+	border-radius:0.9em;
+	float:left;
+	height:350px;
+	width:65%;
+}
+section.panel article ul.requests {
+	display:block;
+	float:left;
+	height:350px;
+	width:35%;
+}
+section.panel article ul.requests li {
+	font-size:0.9em;
+	margin:0 0 1.6em 1.5em;
+}
+section.panel article ul.requests li a {
+	color:white;
+}
+section.panel article ul.requests li .category {
+	background-color:#9c9191;
+	clear:both;
+	display:block;
+	margin-bottom:0.7em;
+	padding:0.4em 0;
+}
+section.panel article ul.requests li .category .pos {
+	background-color:#6e636e;
+	color:white;
+	margin-right:0.8em;
+	padding:0.4em;
+}
+section.panel article ul.requests li .text {
+	display:block;
+	font-size:1.1em;
+	line-height:1.2em;
+	min-height:50px;
+}
+section.panel article ul.requests li .thumb a {
+	border:1px solid white;
+	display:block;
+	float:left;
+	margin-right:0.8em;
+	overflow:hidden;
+}
+section.panel article ul.requests li .thumb a img {
+	float:left;
+	height:65px;
+	padding:1px;
+	width:93px;
+}
+section.panel article ul.requests li .btOrange a {
+	background-color:#6e636e;
+	float:right;
+}
+.main-header {
+	display:block;
+	overflow:hidden;
+	position:relative;
+}
+.main-header hgroup {
+	clear:both;
+	display:block;
+	margin-bottom:49px;
+	overflow:hidden;
+	width:100%;
+}
+.main-header h1 a {
+	background:transparent url("../images/sprite.png") no-repeat;
+	display:block;
+	float:left;
+	height:101px;
+	margin-top:20px;
+	margin-bottom:20px;
+	overflow:hidden;
+	text-indent:-9999em;
+	width:250px;
+}
+.main-header .description {
+	color:white;
+	display:block;
+	float:left;
+	font-size:2.2em;
+	padding:45px 0 0 7%;
+	width:45%;
+}
+.main-header .login {
+	background-color:white;
+	display:block;
+}
+.main-header .login p.button {
+	background:#fa5b00 url("../images/bg_loginHeader.gif") no-repeat 0 top;
+	color:white;
+	display:block;
+	float:right;
+	font-size:0.85em;
+	font-weight:bold;
+	margin-top:0.4em;
+}
+.main-header .login p.button a {
+	background:url("../images/bg_loginHeader.gif") no-repeat bottom right;
+	color:white;
+	display:block;
+	font-weight:bold;
+	padding:0.65em 1.5em;
+}
+.main-header .login p.button a span {
+	color:#ffa05b;
+}
+.main-header .login fieldset {
+	background-color:white;
+	border:1px solid #fa5b00;
+	border-right-width:3px;
+	border-bottom-width:3px;
+	border-radius:0.7em;
+	display:none;
+	height:275px;
+	margin:50px 6% 0 0;
+	padding:10px 13px 0 13px;
+	position:absolute;
+	right:0;
+	width:235px;
+}
+.main-header .login fieldset .arrow {
+	background:url("../images/bg_loginArrow.gif") no-repeat;
+	display:block;
+	height:7px;
+	margin:-17px 0 0 200px;
+	position:absolute;
+	width:11px;
+}
+.main-header .login fieldset label {
+	color:#555252;
+	display:block;
+	font-size:0.85em;
+	font-weight:bold;
+}
+.main-header .login fieldset .txtField {
+	border:1px solid #ff9000;
+	border-radius:0.5em;
+	color:#555252;
+	display:block;
+	font-size:0.8em;
+	font-weight:normal;
+	margin-bottom:1em;
+	padding:0.8em;
+	width:210px;
+}
+.main-header .login fieldset span.checkbox {
+	display:block;
+	padding-top:3px;
+}
+.main-header .login fieldset span.checkbox input {
+	float:left;
+	margin-right:5px;
+}
+.main-header .login fieldset span.checkbox label {
+	cursor:pointer;
+}
+.main-header .login fieldset .join {
+	border:1px solid #CCC;
+	border-right:none;
+	border-left:none;
+	clear:both;
+	display:block;
+	margin:10px 0;
+	padding:5px 0;
+}
+.main-header .login fieldset .join h3 {
+	font-size:0.85em;
+	padding:0 0 1px 0;
+}
+.main-header .login fieldset .join ul {
+	display:block;
+	overflow:hidden;
+	padding-top:3px;
+	padding-bottom:2px;
+}
+.main-header .login fieldset .join li a {
+	background:#ff9000 url("../images/bg_socialLogin.png") no-repeat;
+	border-radius:0.4em;
+	color:white;
+	display:block;
+	float:left;
+	font-size:0.85em;
+	font-weight:bold;
+	margin-right:3px;
+	padding:3px 10px 3px 24px;
+}
+.main-header .login fieldset .join li a:hover {
+	background-color:#ff7200;
+}
+.main-header .login fieldset .join li.facebook a {
+	background-position:left bottom;
+}
+.main-header .login fieldset button {
+	background-color:#ff4a00;
+	float:right;
+	font-size:0.85em;
+	font-weight:bold;
+	padding:5px 14px;
+}
+.main-header .login fieldset button.sign {
+	margin:-25px 4px 7px 0;
+}
+.main-header .login .forgot a, .main-header .login .create a {
+	float:right;
+	font-size:0.85em;
+}
+.main-header .login .forgot a {
+	color:#ff4a00;
+	float:left;
+	font-weight:bold;
+	line-height:30px;
+}
+.main-header nav {
+	display:block;
+	float:left;
+	overflow:hidden;
+	position:relative;
+	width:70%;
+}
+.main-header nav ul {
+	display:block;
+	width:100%;
+}
+.main-header nav ul li a {
+	background-color:#fa7400;
+	color:white;
+	display:block;
+	float:left;
+	padding:1em 0;
+	text-align:center;
+	width:16.6%;
+}
+.main-header nav ul li a:hover {
+	background-color:#fa5b00;
+}
+.main-header nav ul li.home a {
+	border-radius:0.5em 0 0 0.5em;
+}
+.main-header nav ul li.contact a {
+	border-radius:0 0.5em 0.5em 0;
+}
+.main-header fieldset.search {
+	background-color:#ff4a00;
+	border-radius:0 0.5em 0.5em 0;
+	float:left;
+	margin-left:-1%;
+	padding:0.8em 0.35em 0.8em 0;
+	width:30.5%;
+}
+.main-header fieldset.search label {
+	display:none;
+}
+.main-header fieldset.search input.txtField {
+	background-color:transparent;
+	border:none;
+	color:white;
+	display:block;
+	font-weight:bold;
+	padding:0.1em 7%;
+	width:82%;
+}
+.main-header fieldset.search button {
+	background:url("../images/sprite.png") no-repeat -250px 0;
+	border:none;
+	color:transparent;
+	display:block;
+	float:right;
+	height:15px;
+	margin:-1.5em 1.5em 0 0;
+	width:14px;
+}
+.contentHeader {
+	background:#ffffff url("../images/sprite.png") repeat-x 0 -101px;
+	border:1px solid white;
+	border-radius:0.5em;
+	box-shadow:0 0 1em rgba(0, 0, 0, 0.1);
+	display:block;
+	margin:2em 0 3em;
+	overflow:hidden;
+	padding-bottom:0.8em;
+	width:99.6%;
+}
+.contentHeader fieldset {
+	display:block;
+	padding:1.1em 1.2em;
+	padding-bottom:2em;
+}
+.contentHeader fieldset label {
+	display:inline;
+	padding:0 0.7em 0 0.4em;
+}
+.contentHeader fieldset select {
+	width:280px;
+}
+.contentHeader.wrapContent section.content article {
+	padding:2%;
+}
+.contentHeader.wrapContent section.content article a {
+	color:#fa5b00;
+}
+.contentHeader.wrapContent section.content article a:hover {
+	text-decoration:underline;
+}
+.contentHeader.wrapContent section.content article h1, .contentHeader.wrapContent section.content article h2, .contentHeader.wrapContent section.content article h3 {
+	color:#fa5b00;
+	display:block;
+	font-size:3em;
+	font-weight:normal;
+	letter-spacing:-0.075em;
+	padding:0.5em 0;
+}
+.contentHeader.wrapContent section.content article h2 {
+	font-size:2.2em;
+}
+.contentHeader.wrapContent section.content article h3 {
+	font-size:1.85em;
+}
+.contentHeader.wrapContent section.content article p {
+	line-height:1.5em;
+	padding-bottom:2em;
+}
+.contentHeader.wrapContent section.content article p.found {
+	font-size:0.95em;
+	margin-bottom:-3em;
+	text-align:right;
+}
+.contentHeader.wrapContent section.content article fieldset.city {
+	margin-top:-15px;
+	padding:0;
+}
+.contentHeader.wrapContent section.content article table {
+	width:100%;
+}
+.contentHeader.wrapContent section.content article table th, .contentHeader.wrapContent section.content article table td {
+	border:1px solid #d5d7dB;
+	padding:0.6em;
+}
+.contentHeader.wrapContent section.content article table th {
+	background-color:#6a6c73;
+	border:1px solid #868891;
+	border-top:0;
+	color:white;
+}
+.contentHeader.wrapContent section.content article table th:first-child {
+	border-radius:0.5em 0 0 0;
+	border-left:0;
+}
+.contentHeader.wrapContent section.content article table th:last-child {
+	border-radius:0 0.5em 0 0;
+	border-right:0;
+}
+.contentHeader.wrapContent section.content article table td {
+	font-size:0.95em;
+	text-align:center;
+}
+.contentHeader.wrapContent section.content article table td span {
+	font-weight:bold;
+	display:block;
+}
+.contentHeader.wrapContent section.content article table tr.odd td {
+	background-color:#f0f0f0;
+}
+.contentHeader.wrapContent section.content article table tr:hover td {
+	background-color:#e3e3e6;
+}
+.contentHeader.wrapContent section.content article .orderTable {
+	border:1px solid #d5d7dB;
+	border-radius:0.5em;
+	clear:both;
+	display:block;
+	font-size:0.95em;
+	margin:2em 0;
+	overflow:hidden;
+	padding:0.7em 1em;
+}
+.contentHeader.wrapContent section.content article .orderTable ul, .contentHeader.wrapContent section.content article .orderTable div {
+	display:block;
+	float:left;
+	width:33.3%;
+}
+.contentHeader.wrapContent section.content article .orderTable label {
+	display:block;
+	float:left;
+	line-height:2.7em;
+	margin-right:0.5em;
+}
+.contentHeader.wrapContent section.content article .orderTable ul.pagination {
+	overflow:hidden;
+	display:block;
+	padding-top:0.7em;
+	width:50.7%;
+}
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li {
+	display:block;
+	float:left;
+	margin:0 0.1em;
+}
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a {
+	padding:0 0.5em;
+	border-radius:0.3em;
+	display:block;
+	float:left;
+}
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a:hover {
+	background-color:#fa5b00;
+	color:white;
+	text-decoration:none;
+}
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li.active a {
+	background-color:#fa5b00;
+	color:white;
+	text-decoration:none;
+}
+.contentHeader.wrapContent section.content article .orderTable select {
+	background-color:white;
+	border:1px solid #ff8e3d;
+	border-radius:0.4em;
+	padding:0.3em;
+}
+.contentHeader.wrapContent section.content article .orderTable .perPage {
+	float:right;
+	text-align:right;
+	width:14.5%;
+}
+.contentHeader.wrapContent section.content article .orderTable.subscribe p {
+	float:left;
+	margin:0 !important;
+	padding:0 !important;
+}
+.contentHeader.wrapContent section.content article .orderTable.subscribe p a {
+	color:white;
+	float:left;
+}
+.contentHeader.wrapContent section.content article .orderTable.subscribe p a:hover {
+	text-decoration:none;
+}
+.contentHeader.wrapContent section.content article .orderTable.subscribe p fieldset {
+	float:right;
+	margin:0 !important;
+	padding:0;
+	width:40%;
+}
+.contentHeader.wrapContent section.content article .orderTable.subscribe p fieldset .txtField {
+	float:left;
+	margin:0 0.7em 0 0;
+	padding:0.5em 0.8em;
+	width:70%;
+}
+.contentHeader.wrapContent section.content article .orderTable.subscribe p fieldset button.orange {
+	float:left;
+	padding:0.5em 0.8em;
+	margin:0;
+	width:20%;
+}
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul {
+	float:left;
+	width:90%;
+}
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li {
+	float:left;
+	width:33%;
+}
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li label {
+	display:block;
+	line-height:1em;
+	padding:0.5em 0;
+	width:100%;
+}
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li .txtField {
+	margin:0 !important;
+	padding:4%;
+	width:90% !important;
+}
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li select.txtField {
+	margin-left:1% !important;
+	padding:3.6% 2%;
+	width:98% !important;
+}
+.contentHeader.wrapContent section.content article .orderTable.simpleForm button {
+	font-size:0.95em;
+	padding:1.2%;
+	width:10%;
+}
+.contentHeader.wrapContent section.content article .pendency {
+	border:1px solid #d5d7dB;
+	background-color:#f7f7f7;
+	border-radius:0.5em;
+	padding:1em 1.5em;
+}
+.contentHeader.wrapContent section.content article .pendency h3 {
+	border-bottom:1px solid #ffa768;
+	margin-bottom:1em;
+	padding:0;
+}
+.contentHeader.wrapContent section.content article .downloads {
+	margin-top:-1em;
+	padding-bottom:2.3em;
+}
+.contentHeader.wrapContent section.content article .downloads li a {
+	background:url("../images/bg_documentsIcons.gif") no-repeat;
+	border-bottom:1px solid #ccc;
+	display:block;
+	float:left;
+	margin:0 1.3em 0 0;
+	padding:0.5em 0.5em 0.5em 1.5em;
+}
+.contentHeader.wrapContent section.content article .downloads li.word a {
+	background-position:0 6px;
+}
+.contentHeader.wrapContent section.content article .downloads li.excel a {
+	background-position:0 -21px;
+}
+.contentHeader.wrapContent section.content article .downloads li.powerpoint a {
+	background-position:0 -47px;
+}
+.contentHeader.wrapContent section.content article .downloads li.pdf a {
+	background-position:0 -74px;
+}
+.contentHeader.wrapContent section.content article .userInteraction {
+	clear:both;
+	display:block;
+	margin:1em auto;
+	overflow:hidden;
+	width:60%;
+}
+.contentHeader.wrapContent section.content article .userInteraction li a {
+	background-color:white;
+	border:1px solid #fa7400;
+	border-radius:0.5em;
+	color:#fa7400;
+	display:block;
+	float:left;
+	font-weight:bold;
+	margin:0 0.8%;
+	padding:1em 3%;
+	text-align:center;
+	width:40.6%;
+}
+.contentHeader.wrapContent section.content article .userInteraction li a span {
+	font-size:0.95em;
+	font-weight:normal;
+}
+.contentHeader.wrapContent section.content article .userInteraction li a:hover {
+	background-color:#f24e07;
+	border-color:white;
+	color:white;
+	text-decoration:none;
+}
+.contentHeader.wrapContent section.content article .requestDetails {
+	margin:-1.5em 0 1em 0;
+}
+.contentHeader.wrapContent section.content article .requestDetails h2 {
+	border-bottom:1px solid #F5A684;
+	font-size:1.5em;
+	margin-bottom:0.9em;
+	padding:2em 0 0.2em 0;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.local {
+	float:left;
+	overflow:hidden;
+	width:50%;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.local iframe {
+	display:block;
+	float:left;
+	height:20em;
+	margin-right:10px;
+	width:100%;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.local span {
+	font-weight:bold;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.local p {
+	font-size:0.9em;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.request {
+	clear:both;
+	display:block;
+	overflow:hidden;
+	padding:2em 0 1em 0;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction {
+	padding-top:4em;
+	width:31.5em;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li a {
+	background:#fa7400 url("../images/bgLikeDontLike.png") no-repeat 2em 0.7em;
+	border:none;
+	color:white;
+	padding:1.2em 2.5em 1.2em 6.4em;
+	text-align:left;
+	width:5.2em;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li a span {
+	display:block;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li a:hover {
+	background-color:#ff9b1a;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li.no a {
+	background-position:1.2em -4em;
+	width:7.1em !important;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.media {
+	display:block;
+	float:left;
+	overflow:hidden;
+	padding-left:3%;
+	width:47%;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.thumbs {
+	display:block;
+	overflow:hidden;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.thumbs li a {
+	border:1px solid #f5a684;
+	border-radius:0.4em;
+	display:block;
+	float:left;
+	margin:0 0.5% 0 0.5%;
+	padding:0.3%;
+	width:23.3%;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.thumbs li a img {
+	border-radius:0.4em;
+	display:block;
+	float:left;
+	height:auto;
+	margin:0 auto;
+	width:100%;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.thumbs li a:hover {
+	border-color:#fa5b00;
+}
+.contentHeader.wrapContent section.content article .requestDetails div.thumbs .allPosts a {
+	display:block;
+	float:right;
+	font-size:0.85em;
+	font-weight:bold;
+	margin-top:0.5em;
+}
+.contentHeader.wrapContent section.content article .requestDetails .thumbs {
+	display:block;
+	float:left;
+	width:100%;
+}
+.contentHeader.wrapContent section.content article .sharebar {
+	display:block;
+	height:40px;
+	margin:0 0 3.5em 0;
+	overflow:hidden;
+}
+.contentHeader.wrapContent section.content article .sharebar p {
+	line-height:1.5em;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box {
+	height:220px;
+	margin:0 2% 2% 0;
+	padding:1.2em;
+	width:28%;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box h2 {
+	border-bottom:1px solid #FF8E3D;
+	font-size:1.3em;
+	font-weight:bold;
+	margin-bottom:0.8em;
+	padding-top:0;
+	padding-bottom:0.3em;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box label {
+	display:block;
+	font-size:0.9em;
+	font-weight:bold;
+	padding:0 0 0.4em 3%;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box .txtField {
+	border:1px solid #FF8E3D;
+	border-radius:0.5em;
+	margin:0 2% 1em 2%;
+	padding:3%;
+	width:90%;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box button.orange {
+	float:right;
+	margin:-2.7em 2% 0 0;
+	padding-right:2em;
+	padding-left:2em;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box p.orange a {
+	display:block;
+	color:white;
+	padding:1em;
+	margin:1.5em 20% 0 20%;
+	text-align:center;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box p.orange a:hover {
+	text-decoration:none;
+}
+.contentHeader.wrapContent section.content article .wrapLogin .box:nth-child(3n+3) {
+margin-right:0;
+}
+.contentHeader.wrapContent section.content article .wrapLogin fieldset p {
+	font-size:0.9em;
+	font-weight:bold;
+	line-height:3em;
+	padding:0 0 0 2%;
+}
+.contentHeader.wrapContent section.content article .sharebar.ad {
+	width:65%;
+}
+.contentHeader.wrapContent section.content article .advertisingTop {
+	background-color:#f1f1f1;
+	border:1px solid #ccc;
+	float:right;
+	height:165px;
+	margin:-3em 0 0 0;
+	overflow:hidden;
+	width:30%;
+}
+.contentHeader.wrapContent section.content article .fb-comments, .contentHeader.wrapContent section.content article .fb-comments * {
+	width:100% !important;
+}
+.contentHeader.wrapContent section.content.hasColumn article {
+	float:right;
+	width:71%;
+}
+.contentHeader.wrapContent section.content.hasColumn article .breadcrumb {
+	margin-left:-36%;
+	position:relative;
+}
+.contentHeader.wrapContent section.content.hasColumn article fieldset.city {
+	margin:-12px 0 0 -35.7%;
+	padding:0;
+}
+.contentHeader.wrapContent section.content.hasColumn article fieldset.city select {
+	width:30%;
+}
+.contentHeader.wrapContent section.filter {
+	float:left;
+	font-size:0.8em;
+	margin:15px 0 0 1.5%;
+	width:22%;
+}
+.contentHeader.wrapContent section.filter article {
+	background-color:#f7f7f7;
+	border:1px solid #d5d7dB;
+	border-radius:0.6em;
+	margin:6em 0 0 0;
+	padding:1.4em;
+}
+.contentHeader.wrapContent section.filter article h1 {
+	display:none;
+}
+.contentHeader.wrapContent section.filter article ul.allow {
+	display:block;
+	padding:0 0 1.5em 0.7em;
+}
+.contentHeader.wrapContent section.filter article ul.allow li {
+	padding:0.2em 0;
+}
+.contentHeader.wrapContent section.filter article ul.allow li a {
+	background:url("../images/bg_closeColumn.gif") no-repeat center left;
+	padding-left:1.3em;
+}
+.contentHeader.wrapContent section.filter article ul.allow li a:hover {
+	text-decoration:underline;
+}
+.contentHeader.wrapContent section.filter article ul.nav li a {
+	border-bottom:1px solid #d5d7dB;
+	display:block;
+	padding:0.6em 0.5em;
+}
+.contentHeader.wrapContent section.filter article ul.nav li:last-child a {
+	border-bottom:none;
+}
+.contentHeader.wrapContent section.filter article fieldset {
+	border-bottom:1px solid #c4c7cF;
+	margin-bottom:1.5em;
+	padding:0 0 1em 0.5em;
+}
+.contentHeader.wrapContent section.filter article fieldset label {
+	cursor:pointer;
+	margin-left:-0.2em;
+}
+.contentHeader.wrapContent section.filter article fieldset select, .contentHeader.wrapContent section.filter article fieldset input.txtField {
+	background-color:white;
+	border:1px solid #ff8e3d;
+	border-radius:0.5em;
+	display:block;
+	margin-bottom:0.5em;
+	padding:0.4em;
+	width:95%;
+}
+.contentHeader.wrapContent section.filter article fieldset select {
+	font-size:0.9em;
+	width:100%;
+}
+.contentHeader.wrapContent section.filter article fieldset button.insert {
+	float:right;
+	font-size:0.95em;
+	font-weight:bold;
+}
+.wrapContent .content fieldset.simpleForm {
+	padding:0;
+	margin:0;
+}
+.wrapContent .content fieldset.simpleForm li {
+	display:block;
+	padding-bottom:0.8em;
+	overflow:hidden;
+}
+.wrapContent .content fieldset.simpleForm li img {
+	display:block;
+	float:left;
+	margin:0.4em 1.5em 0 0;
+}
+.wrapContent .content fieldset.simpleForm li label, .wrapContent .content fieldset.simpleForm li h3 {
+	display:block;
+	font-weight:bold;
+	padding-bottom:0.2em;
+}
+.wrapContent .content fieldset.simpleForm li h3 {
+	color:#555252;
+	font-size:1em;
+	padding-top:1em;
+	padding-bottom:0.8em;
+}
+.wrapContent .content fieldset.simpleForm li.checkBox {
+	padding-top:1em;
+}
+.wrapContent .content fieldset.simpleForm li.checkBox label {
+	display:inline;
+}
+.wrapContent .content fieldset.simpleForm .txtField {
+	border:1px solid #FF8E3D;
+	background-color:white;
+	border-radius:0.5em;
+	padding:1em;
+	width:30%;
+	display:block;
+}
+.wrapContent .content fieldset.simpleForm .txtField.mini {
+	width:16%;
+}
+.wrapContent .content fieldset.simpleForm textarea.txtField {
+	height:100px;
+}
+.wrapContent .content fieldset.simpleForm .info {
+	display:block;
+	padding-top:0.8em;
+}
+.wrapContent .content fieldset.simpleForm .infoPassword {
+	display:block;
+	font-size:0.9em;
+	margin:-3.5em 0 0 34%;
+}
+.wrapContent .content fieldset.simpleForm .infoPassword ol {
+	display:block;
+	overflow:hidden;
+	padding-bottom:0.4em;
+}
+.wrapContent .content fieldset.simpleForm .infoPassword li {
+	background-color:white;
+	border:1px solid #c0580b;
+	color:transparent;
+	display:block;
+	float:left;
+	height:12px;
+	margin-right:0.1em;
+	padding:0;
+	width:12px;
+}
+.wrapContent .content fieldset.simpleForm .infoPassword li.active {
+	background-color:#ff8e3d;
+}
+.wrapContent .content fieldset.simpleForm button.orange {
+	margin:2em 0 0 10%;
+	padding:1em 4em;
+}
+.wrapContent .content fieldset.simpleForm.create {
+	padding:5em 0 0 0;
+}
+.wrapContent .content fieldset.simpleForm.create ul li {
+	background-color:transparent;
+	display:block;
+	margin:0 auto;
+	overflow:hidden;
+	padding-bottom:30px !important;
+	width:70%;
+}
+.wrapContent .content fieldset.simpleForm.create ul li .txtField {
+	float:left;
+	padding:1em 1.5%;
+	width:94.6%;
+}
+.wrapContent .content fieldset.simpleForm.create ul li select.txtField {
+	padding:1em 2%;
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.create ul li .validate {
+	background:#ffffff url("../images/validate.gif") 0 center no-repeat;
+	color:#6e9323;
+	display:block;
+	float:left;
+	font-weight:bold;
+	margin-left:2%;
+	padding:1.2em;
+}
+.wrapContent .content fieldset.simpleForm.create ul li.rightButton {
+	margin-top:-2em;
+	position:relative;
+}
+.wrapContent .content fieldset.simpleForm.create ul li.rightButton button {
+	float:right;
+	font-size:0.85em;
+	margin:0 2% 0 0;
+	padding:1% 2%;
+}
+.wrapContent .content fieldset.simpleForm.create li.multiLines {
+	clear:both;
+	display:block;
+}
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block {
+	display:block;
+	float:left;
+	margin:0 2.3% 0 0;
+	width:31%;
+}
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 {
+	display:block;
+	float:left;
+	margin:0 1.5% 0 0;
+	width:48.5%;
+}
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 .txtField {
+	width:95.1%;
+}
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 .txtField.halfField {
+	float:left;
+	width:50% !important;
+}
+.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField {
+	margin-right:1.5%;
+	width:25%;
+}
+.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear button {
+	font-size:0.85em;
+	margin:3px 0 0 0;
+	padding:1.3em 1.5%;
+}
+.wrapContent .content fieldset.simpleForm.create iframe {
+	height:20em;
+	margin:0 auto;
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao {
+	padding:0;
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload {
+	clear:both;
+	margin:0 auto;
+	overflow:hidden;
+	width:80%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li {
+	float:left;
+	margin-right:2%;
+	margin-bottom:0;
+	padding-bottom:0.5em !important;
+	width:31%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li a {
+	background:url("../images/bg_closeColumn.gif") no-repeat 0 center;
+	padding:0.5em 0 0.5em 1.4em;
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li {
+	margin-right:2.6%;
+	width:14%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li img {
+	height:auto;
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li a {
+	padding:0;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li span a {
+	padding:0.5em 0 0.5em 1.2em;
+	width:90%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao h4 {
+	margin:0 auto 0.4em auto;
+	width:80%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul li, .wrapContent .content fieldset.simpleForm.create.criarSolicitacao .headerFields {
+	width:80%;
+}
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao .headerFields {
+	margin:0 auto;
+}
+.wrapContent .content fieldset.simpleForm.touch .txtField {
+	width:50%;
+}
+.wrapContent .content fieldset.simpleForm.touch .txtField.halfHalf, .wrapContent .content fieldset.simpleForm.touch .txtField.half {
+	width:15%;
+}
+.wrapContent .content fieldset.simpleForm.touch select.txtField {
+	width:53%;
+}
+.wrapContent .content fieldset.simpleForm.touch li.multiLines {
+	display:block;
+	float:left;
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block {
+	display:block;
+	float:left;
+	padding-right:0.6em;
+	width:53%;
+}
+.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block select {
+	width:100%;
+}
+.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block.block.letters2 {
+	width:8.5%;
+}
+.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block.tripleHalf {
+	width:21.5%;
+}
+.wrapContent .content fieldset.simpleForm.touch button {
+	margin:0.7em 0 0 16%;
+}
+ul.openSocial {
+	border:1px solid #fa5b00;
+	border-radius:0.5em;
+	display:block;
+	margin:2em auto 0 auto;
+	overflow:hidden;
+	padding:0.5em;
+	width:140px;
+}
+ul.openSocial li a {
+	background-image:url("../images/bg_openSocial.gif") no-repeat;
+	display:block;
+	float:left;
+	height:24px;
+	margin:0 0.5em;
+	overflow:hidden;
+	text-indent:-9999em;
+	width:23px;
+}
+ul.openSocial li.gplus a {
+	background-position:-24px 0;
+}
+ul.openSocial li.facebook a {
+	background-position:-48px 0;
+}
+ul.openSocial li.openID a {
+	background-position:right 0;
+}
+.comparison.simpleForm li {
+	display:block;
+	float:left;
+	margin-right:1em;
+	width:30%;
+}
+.comparison.simpleForm li .txtField {
+	display:block;
+	float:left;
+	width:100% !important;
+}
+.comparison.simpleForm li.clear {
+	clear:both;
+	float:none;
+	width:100%;
+}
+.comparison.simpleForm li.clear .txtField {
+	width:30% !important;
+}
+.comparison.simpleForm li button {
+	float:left;
+	margin:0.3em 0 0 1em !important;
+}
+.comparison.simpleForm.bairro li.clear {
+	clear:none;
+	width:66%;
+}
+.comparison.simpleForm.bairro li.clear .txtField {
+	width:45% !important;
+}
+.comparison.simpleForm.bairro button.orange {
+	margin:0 0 0 1em !important;
+}
+section.content article .boxRanking.greyBox.other {
+	float:right;
+	width:20%;
+}
+section.content article .boxRanking.greyBox.other h2 {
+	font-size:1.3em;
+	font-weight:bold;
+}
+section.content article .boxRanking.greyBox.other ul {
+	margin:-0.5em auto 1.7em;
+}
+section.content article .boxRanking.greyBox.other li {
+	float:left;
+	padding:0;
+}
+section.content article .boxRanking.greyBox.other .phone {
+	border-bottom:1px dotted #ccc;
+	margin-bottom:1em;
+	padding-bottom:0.3em;
+}
+section.content article .boxRanking.greyBox.other iframe {
+	height:30em;
+	width:100%;
+}
+section.content article .boxRanking.greyBox.other.touch {
+	width:25%;
+}
+section.content article .boxRanking.greyBox.other.touch p.position {
+	padding-top:1em;
+}
+section.content article .boxRanking.greyBox.other.touch p.position strong {
+	display:block;
+}
+section.content article .blockBox.comparison {
+	padding-top:40px;
+}
+section.content article .blockBox.comparison .box h2 {
+	font-size:1.4em;
+	padding:0.3em 0.5em;
+}
+section.content article .blockBox.comparison .box p.close {
+	float:right;
+}
+section.content article .blockBox.comparison .box p.close a {
+	background:url("../images/bg_fechar.gif") no-repeat;
+	display:block;
+	float:right;
+	height:14px;
+	opacity:0.85;
+	overflow:hidden;
+	text-indent:-9999em;
+	width:14px;
+}
+section.content article .blockBox.comparison .box p.close a:hover {
+	opacity:1;
+	text-decoration:none;
+}
+section.content article .blockBox.comparison .box p.value {
+	float:right;
+	font-size:0.85em;
+	margin-top:-3.4em;
+	padding:0;
+	text-indent:0.7em;
+}
+section.content article .blockBox.comparison .box p.value span {
+	font-size:1.3em;
+	font-weight:bold;
+}
+section.content article .blockBox.comparison .box p.value.first {
+	color:#fa7400;
+}
+.breadcrumb {
+	border-bottom:1px solid #ccc;
+	clear:both;
+	display:none;
+	font-size:0.85em;
+	overflow:hidden;
+}
+.breadcrumb li {
+	display:block;
+	float:left;
+	padding:0.3em;
+}
+.breadcrumb li a {
+	margin-right:0.3em;
+	font-weight:bold;
+}
+.banners.list3 {
+	border:1px solid #ccc;
+	border-right:none;
+	border-left:none;
+	clear:both;
+	display:block;
+	margin:10px 0;
+	overflow:hidden;
+	padding:15px 0;
+	width:99.5%;
+}
+.banners.list3 li a {
+	display:block;
+	float:left;
+	width:33.3%;
+}
+.banners.list3 li a img {
+	display:block;
+	margin:0 auto;
+}
+footer {
+	background-color:#968787;
+	margin-top:60px;
+	overflow:hidden;
+	padding:3em 100px;
+}
+footer h1 a {
+	background:url("../images/bg_footer.gif") no-repeat;
+	display:block;
+	float:left;
+	height:70px;
+	overflow:hidden;
+	text-indent:-9999em;
+	width:173px;
+}
+footer nav {
+	display:block;
+	float:left;
+	padding-left:3em;
+	width:49%;
+}
+footer nav ul {
+	display:block;
+	float:left;
+	width:100%;
+}
+footer nav ul li a {
+	color:white;
+	display:block;
+	float:left;
+	font-size:0.9em;
+	font-weight:normal;
+	padding:0.7% 3%;
+	width:27.3%;
+}
+footer nav ul li a:hover {
+	text-decoration:underline;
+}
+footer .banner a {
+	display:block;
+	float:right;
+}
+
+@media only screen and (max-width:1024px){	
+.contentHeader.wrapContent section.content article .wrapLogin .box { width:75% !important; height:290px; }
+.contentHeader.wrapContent section.content article a { font-size:24px; line-height:28px; width:100%; display:block; }
+section .miniSearch button { margin-top:-36px !important }
+section .blockBox .box { width:29.8% }
+div.wrapSlider { width:97% }
+.newsletterPanel fieldset button { margin-top:0.4em; margin-right:2px }
+.wrapContent .content fieldset.simpleForm .infoPassword { font-size:0.7em }
+section.content article .boxRanking.greyBox.other { width:50%; float:none; margin-left:0; }
+.wrapContent .content fieldset.simpleForm .infoPassword {  }
+.wrapContent .content fieldset.simpleForm .infoPassword li { float:left }
+.wrapContent .content fieldset.simpleForm .txtField { width:50% }
+.wrapContent .content fieldset.simpleForm .infoPassword { margin-left: 55% }
+.contentHeader.wrapContent section.content article .wrapLogin .box button.orange { margin-top:-2.3em }
+ul.openSocial { width:250px }
+.contentHeader.wrapContent section.content article .wrapLogin .box p.orange a { width:50% }
+footer nav { width:33% }
+footer { padding-left:40px; }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a { font-size:14px }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a { margin-top:20px }
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao { margin-left:-70px }
+}
+
+@media only screen and (max-width:768px) {
+.contentHeader.wrapContent section.content article .wrapLogin .box { width:75% !important; }
+.contentHeader.wrapContent section.content article a { font-size:20px; line-height:20px; width:100%; display:block; }
+.contentHeader.wrapContent section.content article .wrapLogin .box button.orange { margin-top:-1.5em }
+footer nav { width:27%; padding-left:0.2em; }
+footer { padding-left:35px; }
+footer nav ul li a { width:43.3% }
+footer .banner a { background-size:100%; width:45% }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a { font-size:12px; margin-top:25px;  }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination { margin-left:8px }
+.contentHeader.wrapContent section.content article table td { font-size:0.75em; }
+section .boxRanking { width:32.0% }
+.contentHeader.wrapContent section.content article table th { font-size:10px !important }
+.wrapContent .content fieldset.simpleForm.create.criarSolicitacao { margin-left:-50px }
+}
+
+@media only screen and (max-width:640px) {
+body {
+background-image:none;
+-webkit-text-size-adjust:none;
+}
+.mobileItem {
+display:block;
+}
+.notForMobile {
+display:none !important;
+}
+
+.wrap {
+margin:0 3%;
+}
+.wrap section .greyBox {
+border-width:1px;
+float:none;
+margin:0 0 1.2em !important;
+overflow:hidden;
+padding:4%;
+width:91%;
+}
+.wrap section .greyBox ul.classificated li {
+width:100%;
+}
+.wrap section .blockBox .box ul.classificated li {
+margin:0;
+}
+.wrap section .blockBox .box ul.classificated li:last-child a {
+border-bottom:1px solid #d8d8d8;
+}
+.wrap section .blockBox .box h2 {
+padding-bottom:0.5em;
+padding-left:0;
+}
+.wrap section .requestFull li {
+margin:0 0 0.5em 0;
+}
+.wrap section .requestFull li h2 a {
+margin-bottom:0;
+padding-bottom:0;
+}
+.wrap section .requestFull li img {
+height:auto;
+margin:0 2% 0 0;
+width:21%;
+}
+.wrap section.panel {
+overflow:hidden;
+padding-top:2em;
+width:100%;
+}
+.wrap section.panel .miniSearch {
+float:none;
+width:100%;
+}
+.wrap section.panel .miniSearch input.txtField {
+clear:both;
+float:none;
+padding:1em 4%;
+width:92%;
+}
+.wrap section.panel .miniSearch button {
+clear:both;
+margin:-3em 0.6% 0 0;
+position:relative;
+right:0.3em;
+}
+.wrap section.panel nav.filter {
+float:none;
+}
+.wrap section.panel nav.filter li a {
+margin-bottom:0.3em;
+}
+.wrap section.panel nav.primary {
+margin-bottom:-0.5em;
+width:6000px;
+}
+.wrap section.panel nav.primary li a {
+font-size:1em;
+}
+.wrap section.panel iframe {
+display:none;
+}
+.wrap section.panel ul.requests {
+height:auto;
+width:100%;
+}
+.wrap section.panel ul.requests li {
+margin-left:0;
+}
+.wrap section.panel ul.requests li .thumb a {
+width:25%;
+}
+.wrap section.panel ul.requests li .thumb img {
+height:auto;
+width:100%;
+}
+.wrap section.panel ul.requests li .text {
+padding-bottom:1em;
+}
+.wrap section.panel .wrapContent {
+padding:3%;
+}
+.wrap .mobileIcon a {
+background:#ff6900 url("../images/iphone_icons.png") 6px 8px no-repeat !important;
+border:1px solid #ffb658;
+border-radius:0.45em !important;
+display:block;
+height:30px;
+overflow:hidden;
+padding:0 !important;
+text-indent:-9999em;
+width:30px;
+}
+.wrap header.top {
+background:#ff7800 url("../images/iphone_bg_header.gif");
+border-top:1px solid #ffae00;
+height:51px;
+margin:0 -3.2%;
+}
+.wrap header.top hgroup {
+margin-bottom:0;
+width:auto;
+}
+.wrap header.top h1 a {
+background-image:url("../images/iphone_bg_logo.gif");
+height:36px;
+margin:5px auto 0 auto;
+width:108px;
+}
+.wrap header.top .login p.button {
+background:transparent none;
+position:absolute;
+right:3%;
+top:5px;
+}
+.wrap header.top .login p.button a {
+background-position:-26px 8px !important;
+}
+.wrap header.top nav {
+height:50px;
+left:0;
+position:absolute;
+top:0;
+width:30%;
+z-index:9999;
+}
+.wrap header.top nav h2 a {
+left:11%;
+margin:0;
+position:relative;
+top:10px;
+}
+.wrap header.top nav ul {
+background-color:#ef7717;
+display:none;
+height:1000%;
+left:0;
+position:absolute;
+top:0;
+width:100%;
+z-index:99999999999999;
+}
+.wrap header.top nav ul li a {
+background-color:transparent;
+border-top:1px solid #ff9744;
+border-bottom:1px solid #bd5d10;
+border-radius:0;
+clear:both;
+color:#fff;
+float:none;
+font-size:1em !important;
+font-weight:bold;
+padding:0.7em 6%;
+position:relative;
+text-align:left;
+width:88%;
+z-index:999999999999;
+}
+.wrap header.top nav ul li:first-child a {
+border:none;
+}
+.wrap header.top nav ul li:last-child a {
+border-bottom:none;
+}
+.wrap header.top nav ul .close a {
+background-color:#fff;
+border-radius:0 0 0 0.5em;
+color:#ff6000;
+float:right;
+font-size:0.9em;
+font-weight:bold;
+padding:0.5em 1em;
+}
+.wrap header.top nav ul h2 {
+color:#fff;
+font-size:1.5em;
+font-weight:normal;
+padding:20px 6%;
+}
+.wrap header.top nav.active {
+height:2000px;
+width:100%;
+}
+.wrap header.top nav.active h2 a {
+left:3.3%;
+}
+.wrap header.top .search {
+display:none;
+}
+.wrap .contentHeader {
+background-image:none;
+box-shadow:none;
+margin-bottom:0;
+overflow:inherit !important;
+padding:0;
+}
+.wrap .contentHeader .resumeArticle {
+margin-bottom:2em;
+overflow:hidden;
+width:100%;
+}
+.wrap .contentHeader .resumeArticle h1 a {
+font-size:1.1em;
+padding:0;
+width:64.5%;
+}
+.wrap .contentHeader .resumeArticle p {
+padding:1em 0 0 0;
+}
+.wrap .contentHeader .resumeArticle .thumb a img {
+margin:0 2.5% 0 0;
+width:32%;
+}
+.wrap .contentHeader .resumeArticle .sharebar {
+display:none;
+}
+.wrap .contentHeader fieldset.city {
+background-color:#aeb1b5;
+color:#fff;
+margin:-2.05em -3.6% 1.5em !important;
+padding:0.3em 0 0.3em 4%;
+width:103%;
+}
+.wrap .contentHeader fieldset.city label {
+font-size:0.8em;
+font-weight:bold;
+width:30%;
+}
+.wrap .contentHeader fieldset.city select {
+font-size:1em;
+width:69%;
+}
+.wrap .contentHeader .boxRanking {
+margin-left:0;
+}
+.wrap .contentHeader.wrapContent {
+background-image:none;
+box-shadow:none;
+margin:0;
+padding:0;
+}
+.wrap .contentHeader.wrapContent fieldset.city {
+margin-top:-0.1em !important;
+padding:0.3em 1.2% 0.3em 3% !important;
+}
+.wrap .contentHeader.wrapContent section.content article {
+margin:0;
+padding:0;
+}
+.wrap .contentHeader.wrapContent section.content article h1 {
+font-size:1.8em;
+font-weight:bold;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable {
+margin:0;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .order, .wrap .contentHeader.wrapContent section.content article .orderTable .pagination, .wrap .contentHeader.wrapContent section.content article .orderTable .perPage {
+width:29%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .order {
+width:31%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .perPage {
+width:20%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .pagination {
+width:34%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable label {
+clear:both;
+display:block;
+float:none;
+line-height:1em;
+text-align:left;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable select {
+width:5em;
+}
+.wrap .contentHeader.wrapContent section.content article table {
+margin:1.5em 0;
+width:99.9%;
+}
+.wrap .contentHeader.wrapContent section.content article table td {
+padding:0;
+}
+.wrap .contentHeader.wrapContent section.content article .userInteraction {
+width:92%;
+}
+.wrap .contentHeader.wrapContent section.content article .userInteraction li a {
+margin-bottom:1em;
+width:94%;
+}
+.wrap .contentHeader.wrapContent section.content article .wrapLogin .box {
+height:auto;
+padding:4%;
+width:91%;
+}
+.wrap .contentHeader.wrapContent section.content article .wrapLogin .box .openSocial {
+margin:0 auto 0.8em auto;
+}
+.wrap .contentHeader.wrapContent section.content.hasColumn article {
+float:none;
+width:100%;
+}
+.wrap .contentHeader.wrapContent section.filter {
+clear:both;
+float:none;
+margin:1.5em 0 0 0;
+width:99.9%;
+}
+.wrap .contentHeader.wrapContent section.filter article {
+margin:0;
+margin-top:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other {
+clear:both;
+display:block;
+float:none;
+margin-bottom:3em;
+padding:0 4%;
+width:91%;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other p {
+padding-bottom:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial {
+width:135px;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial li {
+padding-top:0;
+width:30px;
+}
+.wrap .wrapContent .content fieldset.simpleForm .txtField {
+width:90%;
+}
+.wrap .wrapContent .content fieldset.simpleForm .txtField.mini {
+width:40%;
+}
+.wrap .wrapContent .content fieldset.simpleForm ul li {
+padding-top:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm button.orange {
+margin:1em auto;
+}
+.wrap .wrapContent .content fieldset.simpleForm .infoPassword {
+display:none;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li .doubleLine {
+display:block;
+float:none;
+padding-bottom:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li .doubleLine:last-child {
+padding-bottom:0;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li .txtField.halfHalf {
+width:40%;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li.multiLines .block.letters2 {
+width:20%;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li.multiLines .tripleHalf {
+width:35%;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch button.orange {
+margin:0 auto 2em;
+}
+.wrap .boxRanking.other.touch {
+padding:4%;
+width:91.5%;
+}
+.wrap .boxRanking.other.touch h2 {
+display:none;
+}
+.wrap .boxRanking.other.touch p {
+padding-bottom:0;
+}
+.wrap .boxRanking.other.touch iframe {
+height:150px;
+}
+.wrap .simpleForm.comparison {
+background-color:#f7f7f7;
+border:1px solid #d5d7dB;
+border-radius:0.7em;
+display:block;
+overflow:hidden;
+padding:1em !important;
+}
+.wrap .simpleForm.comparison ul li {
+clear:none;
+padding:0;
+width:100%;
+}
+.wrap .simpleForm.comparison ul li.clear .txtField {
+width:60% !important;
+}
+.wrap .simpleForm.comparison ul li.clear button {
+float:right;
+margin:-0.1em 0 0 0 !important;
+padding:0.5em 1em;
+}
+.wrap div.wrapSlider ul.featureSlider {
+width:92.3%;
+}
+.wrap div.wrapSlider ul.featureSlider li a {
+border:none;
+}
+.wrap div.wrapSlider p.nav a {
+margin-top:0.2em;
+padding:6.6% 0;
+}
+.wrap div.wrapSlider p.nav.prev a {
+margin-right:0.1em;
+}
+footer {
+padding:4% 0 4% 4%;
+}
+footer h1, footer .banner {
+display:none;
+}
+footer nav {
+padding:0;
+width:100%;
+}
+footer nav ul li a {
+font-size:0.8em;
+padding:0.3em 0;
+width:50%;
+}
+.banners.list3, .newsletterPanel {
+display:none;
+}
+
+.main-header .description { width:97% !important; color:#FA5B00; font-size:30px !important; }
+.main-header h1 { width:100%; height:145px; background:#ff9000; border-radius:0.5em; }
+.main-header h1 a { margin-left:125px !important; }
+.contentHeader.wrapContent section.content article a { font-size:17px !important; width:100%; display:block; }
+.main-header nav ul li a { border-radius: 0.5em !important; width:100% !important; padding:0.5em 0 !important; font-size:18px !important; }
+.main-header nav ul li { float:none !important }
+.main-header nav { width:100% !important }
+.main-header fieldset.search { width:98.5% !important; border-radius: 0.5em !important; margin-left:0; }
+div.wrapSlider { width:94% !important; }
+footer { width:96% }
+.wrap .wrapContent .content fieldset.simpleForm button.orange { width:100% }
+.wrap .contentHeader.wrapContent section.content article .userInteraction li a { width: 92% !important; }
+.contentHeader.wrapContent section.filter article ul.nav li a { font-size:17px; }
+.wrapContent .content fieldset.simpleForm.create ul li { width:100% !important }
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 { width:100% }
+.wrapContent .content fieldset.simpleForm.create { padding:0 !important }
+.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField { width:50%; }
+.wrapContent .content fieldset.simpleForm.create ul li { padding-bottom:0 !important }
+.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField { margin-bottom:30px; }
+.wrap .contentHeader.wrapContent section.content article .wrapLogin .box { width:90% !important; }
+.contentHeader.wrapContent section.content article .wrapLogin .box button.orange { margin-top: -1.5em !important }
+.contentHeader.wrapContent section.content article .wrapLogin .box p.orange a { width:50% }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a { font-size:11px !important; padding:0 !important; }
+.contentHeader.wrapContent section.content article table td { font-size: 0.75em; }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul { width:100% !important }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li { width:100% !important }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm button { width:20% !important; float:right; }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li select.txtField { width:99% !important }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li .txtField { width:91% !important }
+.contentHeader.wrapContent section.content article span a { font-size:8px !important }
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block { width:100% }
+.wrapContent .content fieldset.simpleForm.create ul li.rightButton button { margin:0 }
+.wrapContent .content fieldset.simpleForm.create ul li.rightButton { margin-top:0; margin-bottom:10px; }
+.contentHeader.wrapContent section.content.hasColumn article fieldset.city select { width:66% }
+.wrap .contentHeader.wrapContent section.content article .orderTable .pagination { margin-top:-20px }
+}
+@media only screen and (max-width:480px) {
+body {
+background-image:none;
+-webkit-text-size-adjust:none;
+}
+.mobileItem {
+display:block;
+}
+.notForMobile {
+display:none !important;
+}
+
+.wrap {
+margin:0 3%;
+}
+.wrap section .greyBox {
+border-width:1px;
+float:none;
+margin:0 0 1.2em !important;
+overflow:hidden;
+padding:4%;
+width:91%;
+}
+.wrap section .greyBox ul.classificated li {
+width:100%;
+}
+.wrap section .blockBox .box ul.classificated li {
+margin:0;
+}
+.wrap section .blockBox .box ul.classificated li:last-child a {
+border-bottom:1px solid #d8d8d8;
+}
+.wrap section .blockBox .box h2 {
+padding-bottom:0.5em;
+padding-left:0;
+}
+.wrap section .requestFull li {
+margin:0 0 0.5em 0;
+}
+.wrap section .requestFull li h2 a {
+margin-bottom:0;
+padding-bottom:0;
+}
+.wrap section .requestFull li img {
+height:auto;
+margin:0 2% 0 0;
+width:21%;
+}
+.wrap section.panel {
+overflow:hidden;
+padding-top:2em;
+width:100%;
+}
+.wrap section.panel .miniSearch {
+float:none;
+width:100%;
+}
+.wrap section.panel .miniSearch input.txtField {
+clear:both;
+float:none;
+padding:1em 4%;
+width:92%;
+}
+.wrap section.panel .miniSearch button {
+clear:both;
+margin:-3em 0.6% 0 0;
+position:relative;
+right:0.3em;
+}
+.wrap section.panel nav.filter {
+float:none;
+}
+.wrap section.panel nav.filter li a {
+margin-bottom:0.3em;
+}
+.wrap section.panel nav.primary {
+margin-bottom:-0.5em;
+width:6000px;
+}
+.wrap section.panel nav.primary li a {
+font-size:1em;
+}
+.wrap section.panel iframe {
+display:none;
+}
+.wrap section.panel ul.requests {
+height:auto;
+width:100%;
+}
+.wrap section.panel ul.requests li {
+margin-left:0;
+}
+.wrap section.panel ul.requests li .thumb a {
+width:25%;
+}
+.wrap section.panel ul.requests li .thumb img {
+height:auto;
+width:100%;
+}
+.wrap section.panel ul.requests li .text {
+padding-bottom:1em;
+}
+.wrap section.panel .wrapContent {
+padding:3%;
+}
+.wrap .mobileIcon a {
+background:#ff6900 url("../images/iphone_icons.png") 6px 8px no-repeat !important;
+border:1px solid #ffb658;
+border-radius:0.45em !important;
+display:block;
+height:30px;
+overflow:hidden;
+padding:0 !important;
+text-indent:-9999em;
+width:30px;
+}
+.wrap header.top {
+background:#ff7800 url("../images/iphone_bg_header.gif");
+border-top:1px solid #ffae00;
+height:51px;
+margin:0 -3.2%;
+}
+.wrap header.top hgroup {
+margin-bottom:0;
+width:auto;
+}
+.wrap header.top h1 a {
+background-image:url("../images/iphone_bg_logo.gif");
+height:36px;
+margin:5px auto 0 auto;
+width:108px;
+}
+.wrap header.top .login p.button {
+background:transparent none;
+position:absolute;
+right:3%;
+top:5px;
+}
+.wrap header.top .login p.button a {
+background-position:-26px 8px !important;
+}
+.wrap header.top nav {
+height:50px;
+left:0;
+position:absolute;
+top:0;
+width:30%;
+z-index:9999;
+}
+.wrap header.top nav h2 a {
+left:11%;
+margin:0;
+position:relative;
+top:10px;
+}
+.wrap header.top nav ul {
+background-color:#ef7717;
+display:none;
+height:1000%;
+left:0;
+position:absolute;
+top:0;
+width:100%;
+z-index:99999999999999;
+}
+.wrap header.top nav ul li a {
+background-color:transparent;
+border-top:1px solid #ff9744;
+border-bottom:1px solid #bd5d10;
+border-radius:0;
+clear:both;
+color:#fff;
+float:none;
+font-size:1em !important;
+font-weight:bold;
+padding:0.7em 6%;
+position:relative;
+text-align:left;
+width:88%;
+z-index:999999999999;
+}
+.wrap header.top nav ul li:first-child a {
+border:none;
+}
+.wrap header.top nav ul li:last-child a {
+border-bottom:none;
+}
+.wrap header.top nav ul .close a {
+background-color:#fff;
+border-radius:0 0 0 0.5em;
+color:#ff6000;
+float:right;
+font-size:0.9em;
+font-weight:bold;
+padding:0.5em 1em;
+}
+.wrap header.top nav ul h2 {
+color:#fff;
+font-size:1.5em;
+font-weight:normal;
+padding:20px 6%;
+}
+.wrap header.top nav.active {
+height:2000px;
+width:100%;
+}
+.wrap header.top nav.active h2 a {
+left:3.3%;
+}
+.wrap header.top .search {
+display:none;
+}
+.wrap .contentHeader {
+background-image:none;
+box-shadow:none;
+margin-bottom:0;
+overflow:inherit !important;
+padding:0;
+}
+.wrap .contentHeader .resumeArticle {
+margin-bottom:2em;
+overflow:hidden;
+width:100%;
+}
+.wrap .contentHeader .resumeArticle h1 a {
+font-size:1.1em;
+padding:0;
+width:64.5%;
+}
+.wrap .contentHeader .resumeArticle p {
+padding:1em 0 0 0;
+}
+.wrap .contentHeader .resumeArticle .thumb a img {
+margin:0 2.5% 0 0;
+width:32%;
+}
+.wrap .contentHeader .resumeArticle .sharebar {
+display:none;
+}
+.wrap .contentHeader fieldset.city {
+background-color:#aeb1b5;
+color:#fff;
+margin:-2.05em -3.6% 1.5em !important;
+padding:0.3em 0 0.3em 4%;
+width:103%;
+}
+.wrap .contentHeader fieldset.city label {
+font-size:0.8em;
+font-weight:bold;
+width:30%;
+}
+.wrap .contentHeader fieldset.city select {
+font-size:1em;
+width:69%;
+}
+.wrap .contentHeader .boxRanking {
+margin-left:0;
+}
+.wrap .contentHeader.wrapContent {
+background-image:none;
+box-shadow:none;
+margin:0;
+padding:0;
+}
+.wrap .contentHeader.wrapContent fieldset.city {
+margin-top:-0.1em !important;
+padding:0.3em 1.2% 0.3em 3% !important;
+}
+.wrap .contentHeader.wrapContent section.content article {
+margin:0;
+padding:0;
+}
+.wrap .contentHeader.wrapContent section.content article h1 {
+font-size:1.8em;
+font-weight:bold;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable {
+margin:0;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .order, .wrap .contentHeader.wrapContent section.content article .orderTable .pagination, .wrap .contentHeader.wrapContent section.content article .orderTable .perPage {
+width:29%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .order {
+width:31%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .perPage {
+width:20%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable .pagination {
+width:34%;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable label {
+clear:both;
+display:block;
+float:none;
+line-height:1em;
+text-align:left;
+}
+.wrap .contentHeader.wrapContent section.content article .orderTable select {
+width:5em;
+}
+.wrap .contentHeader.wrapContent section.content article table {
+margin:1.5em 0;
+width:99.9%;
+}
+.wrap .contentHeader.wrapContent section.content article table td {
+padding:0;
+}
+.wrap .contentHeader.wrapContent section.content article .userInteraction {
+width:92%;
+}
+.wrap .contentHeader.wrapContent section.content article .userInteraction li a {
+margin-bottom:1em;
+width:94%;
+}
+.wrap .contentHeader.wrapContent section.content article .wrapLogin .box {
+height:auto;
+padding:4%;
+width:91%;
+}
+.wrap .contentHeader.wrapContent section.content article .wrapLogin .box .openSocial {
+margin:0 auto 0.8em auto;
+}
+.wrap .contentHeader.wrapContent section.content.hasColumn article {
+float:none;
+width:100%;
+}
+.wrap .contentHeader.wrapContent section.filter {
+clear:both;
+float:none;
+margin:1.5em 0 0 0;
+width:99.9%;
+}
+.wrap .contentHeader.wrapContent section.filter article {
+margin:0;
+margin-top:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other {
+clear:both;
+display:block;
+float:none;
+margin-bottom:3em;
+padding:0 4%;
+width:91%;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other p {
+padding-bottom:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial {
+width:135px;
+}
+.wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial li {
+padding-top:0;
+width:30px;
+}
+.wrap .wrapContent .content fieldset.simpleForm .txtField {
+width:90%;
+}
+.wrap .wrapContent .content fieldset.simpleForm .txtField.mini {
+width:40%;
+}
+.wrap .wrapContent .content fieldset.simpleForm ul li {
+padding-top:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm button.orange {
+margin:1em auto;
+}
+.wrap .wrapContent .content fieldset.simpleForm .infoPassword {
+display:none;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li .doubleLine {
+display:block;
+float:none;
+padding-bottom:1em;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li .doubleLine:last-child {
+padding-bottom:0;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li .txtField.halfHalf {
+width:40%;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li.multiLines .block.letters2 {
+width:20%;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch ul li.multiLines .tripleHalf {
+width:35%;
+}
+.wrap .wrapContent .content fieldset.simpleForm.touch button.orange {
+margin:0 auto 2em;
+}
+.wrap .boxRanking.other.touch {
+padding:4%;
+width:91.5%;
+}
+.wrap .boxRanking.other.touch h2 {
+display:none;
+}
+.wrap .boxRanking.other.touch p {
+padding-bottom:0;
+}
+.wrap .boxRanking.other.touch iframe {
+height:150px;
+}
+.wrap .simpleForm.comparison {
+background-color:#f7f7f7;
+border:1px solid #d5d7dB;
+border-radius:0.7em;
+display:block;
+overflow:hidden;
+padding:1em !important;
+}
+.wrap .simpleForm.comparison ul li {
+clear:none;
+padding:0;
+width:100%;
+}
+.wrap .simpleForm.comparison ul li.clear .txtField {
+width:60% !important;
+}
+.wrap .simpleForm.comparison ul li.clear button {
+float:right;
+margin:-0.1em 0 0 0 !important;
+padding:0.5em 1em;
+}
+.wrap div.wrapSlider ul.featureSlider {
+width:92.3%;
+}
+.wrap div.wrapSlider ul.featureSlider li a {
+border:none;
+}
+.wrap div.wrapSlider p.nav a {
+margin-top:0.2em;
+padding:6.6% 0;
+}
+.wrap div.wrapSlider p.nav.prev a {
+margin-right:0.1em;
+}
+footer {
+padding:4% 0 4% 4%;
+}
+footer h1, footer .banner {
+display:none;
+}
+footer nav {
+padding:0;
+width:100%;
+}
+footer nav ul li a {
+font-size:0.8em;
+padding:0.3em 0;
+width:50%;
+}
+.banners.list3, .newsletterPanel {
+display:none;
+}
+
+.main-header .description { width:97% !important; color:#FA5B00; font-size:30px !important; }
+.main-header h1 { width:100%; height:145px; background:#ff9000; border-radius:0.5em; }
+.main-header h1 a { margin-left:125px !important; }
+.contentHeader.wrapContent section.content article a { font-size:17px !important; width:100%; display:block; }
+.main-header nav ul li a { border-radius: 0.5em !important; width:100% !important; padding:0.5em 0 !important; font-size:18px !important; }
+.main-header nav ul li { float:none !important }
+.main-header nav { width:100% !important }
+.main-header fieldset.search { width:98.5% !important; border-radius: 0.5em !important; margin-left:0; }
+div.wrapSlider { width:94% !important; }
+footer { width:96% }
+.wrap .wrapContent .content fieldset.simpleForm button.orange { width:100% }
+.wrap .contentHeader.wrapContent section.content article .userInteraction li a { width: 92% !important; }
+.contentHeader.wrapContent section.filter article ul.nav li a { font-size:17px; }
+.wrapContent .content fieldset.simpleForm.create ul li { width:100% !important }
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 { width:100% }
+.wrapContent .content fieldset.simpleForm.create { padding:0 !important }
+.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField { width:50%; }
+.wrapContent .content fieldset.simpleForm.create ul li { padding-bottom:0 !important }
+.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField { margin-bottom:30px; }
+.wrap .contentHeader.wrapContent section.content article .wrapLogin .box { width:90% !important; }
+.contentHeader.wrapContent section.content article .wrapLogin .box button.orange { margin-top: -1.5em !important }
+.contentHeader.wrapContent section.content article .wrapLogin .box p.orange a { width:50% }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a { font-size:11px !important; padding:0 !important; }
+.contentHeader.wrapContent section.content article table td { font-size: 0.75em; }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul { width:100% !important }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li { width:100% !important }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm button { width:20% !important; float:right; }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li select.txtField { width:99% !important }
+.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li .txtField { width:91% !important }
+.contentHeader.wrapContent section.content article span a { font-size:8px !important }
+.wrapContent .content fieldset.simpleForm.create li.multiLines span.block { width:100% }
+.wrapContent .content fieldset.simpleForm.create ul li.rightButton button { margin:0 }
+.wrapContent .content fieldset.simpleForm.create ul li.rightButton { margin-top:0; margin-bottom:10px; }
+.contentHeader.wrapContent section.content.hasColumn article fieldset.city select { width:66% }
+.wrap .contentHeader.wrapContent section.content article .orderTable .pagination { margin-top:-20px }
+.logado { left:0; width:452px; padding:0; margin-top:-4px; }
+.main-header h1 { margin-top:31px; }
+}
+@media only screen and (max-width:400px) {
+.contentHeader .boxRanking ul li {
+width:98%;
+}
+}
+@-webkit-keyframes slideLeftIn {
+0% {
+-webkit-transform:translatex(104%);
+}
+100% {
+-webkit-transform:translatex(0);
+}
+}
+@-webkit-keyframes slideLeftOut {
+0% {
+-webkit-transform:translatex(0);
+}
+100% {
+-webkit-transform:translatex(-104%);
+}
+}
+@-webkit-keyframes slideRightIn {
+0% {
+-webkit-transform:translatex(-104%);
+}
+100% {
+-webkit-transform:translatex(0);
+}
+}
+@-webkit-keyframes slideRightOut {
+0% {
+-webkit-transform:translatex(0);
+}
+100% {
+-webkit-transform:translatex(104%);
+}
+}
+@-webkit-keyframes slideTopIn {
+0% {
+-webkit-transform:translatey(104%);
+}
+100% {
+-webkit-transform:translatey(0);
+}
+}
+@-webkit-keyframes slideTopOut {
+0% {
+-webkit-transform:translatey(0%);
+}
+100% {
+-webkit-transform:translatey(104%);
+}
+}
+@-webkit-keyframes slideBottomOut {
+0% {
+-webkit-transform:translatey(0);
+}
+100% {
+-webkit-transform:translatey(100%);
+}
+}
+.slideLeft.In {
+	-webkit-animation:slideLeftIn 1s forwards;
+}
+.slideLeft.Out {
+	-webkit-animation:slideLeftOut 1s forwards;
+}
+.slideRight.In {
+	-webkit-animation:slideRightIn 1s forwards;
+}
+.slideRight.Out {
+	-webkit-animation:slideRightOut 1s forwards;
+}
+.slideTop.In {
+	-webkit-animation:slideTopIn 1s forwards;
+}
+.slideTop.Out {
+	-webkit-animation:slideTopOut 1s forwards;
+}
+.slideBottom.Out {
+	-webkit-animation:slideBottomOut 1s forwards;
+}
+.slideBottom.Top {
+	display:block;
+}
+
+@media only screen and (max-width:320px) {
+.main-header h1 { margin-top:51px; }	
+.main-header h1 a { margin-left:35px !important;}
+div.wrapSlider { width:91% !important }
+.contentHeader.wrapContent section.content article .wrapLogin .box button.orange { width:80px !important }
+.contentHeader.wrapContent section.content article .orderTable ul.pagination li a { font-size:9px !important }
+.wrap .contentHeader.wrapContent section.content article .orderTable .pagination { width:44% !important }
+.contentHeader.wrapContent section.content article table th, .contentHeader.wrapContent section.content article table td { padding:0.2em !important }
+.contentHeader.wrapContent section.content article table th { font-size:7px !important }
+.contentHeader.wrapContent section.content article table td { font-size:0.6em !important }
+.logado { left:0; width:301px; height:50px; line-height:24px; padding:0; margin-top:-4px; }
+}
