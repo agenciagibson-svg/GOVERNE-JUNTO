@@ -1,0 +1,7 @@
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\bin\Release\Turba.SessionController.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\bin\Release\Turba.SessionController.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\bin\Release\Turba.DAO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\bin\Release\Turba.DAO.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\obj\Release\Turba.SessionController.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\obj\Release\Turba.SessionController.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.SessionController\obj\Release\Turba.SessionController.pdb

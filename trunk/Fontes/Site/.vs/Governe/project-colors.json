@@ -1,0 +1,26 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "6fa57622-1898-4415-af81-45dd5b4b659f": {
+      "ProjectGuid": "6fa57622-1898-4415-af81-45dd5b4b659f",
+      "DisplayName": "Turba.WebUI",
+      "ColorIndex": 0
+    },
+    "cae74b98-f2ac-4b75-9a13-9e2c86656795": {
+      "ProjectGuid": "cae74b98-f2ac-4b75-9a13-9e2c86656795",
+      "DisplayName": "Governe.BLL",
+      "ColorIndex": 1
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    },
+    "b4c328aa-e1d9-4ea9-bbc2-999396240af5": {
+      "ProjectGuid": "b4c328aa-e1d9-4ea9-bbc2-999396240af5",
+      "DisplayName": "Governe.DAO",
+      "ColorIndex": 2
+    }
+  },
+  "NextColorIndex": 3
+}

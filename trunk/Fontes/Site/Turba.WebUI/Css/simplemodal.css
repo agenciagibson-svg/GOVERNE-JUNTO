@@ -1,0 +1,2 @@
+﻿#simplemodal-overlay { background: #000; }
+.simplemodal-close { background: url(./images/x.png); width: 25px; height: 29px; position:absolute; right:-16px; top:-16px; }

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="urn:sms.webservices" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://schemas.xmlsoap.org/wsdl/" targetNamespace="urn:sms.webservices" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="urn:sms.webservices">
+      <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+      <xsd:import namespace="http://schemas.xmlsoap.org/wsdl/" />
+      <xsd:complexType name="entrada">
+        <xsd:all>
+          <xsd:element name="login" type="xsd:string" />
+          <xsd:element name="senha" type="xsd:string" />
+          <xsd:element name="telefone" type="xsd:long" />
+          <xsd:element name="mensagem" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+      <xsd:complexType name="resposta">
+        <xsd:all>
+          <xsd:element name="codigo" type="xsd:int" />
+          <xsd:element name="mensagem" type="xsd:string" />
+        </xsd:all>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="enviarSMSRequest">
+    <wsdl:part name="entrada" type="tns:entrada" />
+  </wsdl:message>
+  <wsdl:message name="enviarSMSResponse">
+    <wsdl:part name="resposta" type="tns:resposta" />
+  </wsdl:message>
+  <wsdl:portType name="sms.webservicesPortType">
+    <wsdl:operation name="enviarSMS">
+      <documentation>&lt;fieldset&gt;&lt;legend&gt;Descrição&lt;/legend&gt;Webservice para envio de SMS avulsos&lt;fieldset style="border:0px"&gt;&lt;legend style="background-color:silver"&gt;Parametros de entrada&lt;/legend&gt;&lt;dl&gt;&lt;dt&gt;+ entrada&lt;/dt&gt;&lt;dd&gt;Array de dados de entrada.&lt;dl&gt;&lt;dt&gt;* login&lt;/dt&gt;&lt;dd&gt;Usuário de acesso ao sistema.&lt;/dd&gt;&lt;dt&gt;* senha&lt;/dt&gt;&lt;dd&gt;Senha de acesso ao sistema (criptografada).&lt;/dd&gt;&lt;dt&gt;* telefone&lt;/dt&gt;&lt;dd&gt;Destinatário da mensagem.&lt;/dd&gt;&lt;dt&gt;* mensagem&lt;/dt&gt;&lt;dd&gt;Mensagem que será enviada.&lt;/dd&gt;&lt;/dl&gt;&lt;/dd&gt;&lt;/dl&gt;&lt;/fieldset&gt;&lt;fieldset style="border:0px"&gt;&lt;legend style="background-color:silver"&gt;Parametros de retorno&lt;/legend&gt;&lt;dl&gt;&lt;dt&gt;+ resposta&lt;/dt&gt;&lt;dd&gt;Array de retorno de dados processados pelo web service.&lt;dl&gt;&lt;dt&gt;* codigo&lt;/dt&gt;&lt;dd&gt;Código da resposta&lt;/dd&gt;&lt;dt&gt;* mensagem&lt;/dt&gt;&lt;dd&gt;Mensagem descrevendo o código da resposta&lt;/dd&gt;&lt;/dl&gt;&lt;/dd&gt;&lt;/dl&gt;&lt;/fieldset&gt; &lt;/fieldset&gt;</documentation>
+      <wsdl:input message="tns:enviarSMSRequest" />
+      <wsdl:output message="tns:enviarSMSResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="sms.webservicesBinding" type="tns:sms.webservicesPortType">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="enviarSMS">
+      <soap:operation soapAction="urn:sms.webservices#enviarSMS" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="urn:sms.webservices" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="urn:sms.webservices" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="sms.webservices">
+    <wsdl:port name="sms.webservicesPort" binding="tns:sms.webservicesBinding">
+      <soap:address location="http://sms.crocservices.com.br/ws/wsEnviaSms.php" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

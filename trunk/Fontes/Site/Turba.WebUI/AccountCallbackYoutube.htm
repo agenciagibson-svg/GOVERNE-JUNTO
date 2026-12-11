@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+    <script type="text/javascript" language="javascript" src="Scripts/jquery-1.7.2.min.js"></script>
+    <script src="Scripts/Json2.js" type="text/javascript"></script>
+    <script src="Scripts/main.js" type="text/javascript"></script>
+    <script src="Scripts/Utilitario.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        var params = {}, regex = /([^&=]+)=([^&]*)/g, m;
+        var queryString = window.location.href.slice(window.location.href.indexOf('?') + 1, ((window.location.href.indexOf("#") >= 0) ? window.location.href.indexOf("#") : window.location.href.length));
+
+
+        var objCallback = "{ ";
+        while (m = regex.exec(queryString))
+            objCallback += "\"" + decodeURIComponent(m[1]) + "\": \"" + decodeURIComponent(m[2]) + "\",";
+        eval("objCallback = " + objCallback.substring(0, objCallback.length - 1) + " }");
+
+        if (objCallback.code) {
+            ExecutaFuncao("ApiLoginWS.asmx" + "/DefinirAccessCodeYoutube", objCallback, function () {
+                if (retorno != 0)
+                    alert("Ocorreu um erro ao definir o access code do Youtube. Por favor, tente mais tarde.");
+                else
+                    alert("Access code do Youtube definido com sucesso.");
+            });
+        }
+        top.location = "Default.aspx";
+    </script>
+</head>
+<body>
+</body>
+</html>

@@ -1,0 +1,306 @@
+  /* STRUCTURE -------------------------------------------------------------------------------- */
+
+  body, html  { width:100%; overflow-x:hidden; }
+  body        { background-image: none; -webkit-text-size-adjust: none; font:normal 15px/18px Arial, sans-serif; }
+
+  input, textarea, select { font:normal 15px Arial, sans-serif; }
+
+  *       { outline:none; }
+  body *  { -webkit-tap-highlight-color: rgba(0,0,0,0); }
+
+  footer { padding: 20px; }
+  footer nav { width: 100%; margin-bottom: 30px; }
+
+  footer .direitos a {float: none;}
+
+  #txtConfirmaSenha { margin-top: 18px;}
+
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.fullsize li img.fotoUsuario {position: relative; }
+
+  .contentHeader.wrapContent section.content article h1, .contentHeader.wrapContent section.content article h2, .contentHeader.wrapContent section.content article h3 { color: #1EA450; display: block; font:bold 21px Arial, sans-serif; padding:7px 0 0 0; }
+  .contentHeader.wrapContent section.content article h1 { font-size:28px; }
+
+  .content fieldset.simpleForm li label { padding-left:0; }
+
+  .wrap         { margin: 0 3%; }
+
+  .mobileItem   { display: block; }
+  .notForMobile { display: none !important; }
+
+  .boxEvolucao, .boxRanking { display:none; }
+  .bkgLoginEvent { width:100%; height:100%; position:absolute; top:0; left:0; }
+
+ /* HEADER -------------------------------------------------------------------------------- */
+
+  .main-header                      { background-color:#1EA450; width:106%; margin-left:-3%; }
+  .main-header .description         { display:none !important; }
+  .main-header h1 a                 { float:none; margin:10px auto 0 auto; width:200px; height:80px; background-image:url('../images/logo_mobile.png'); }
+  .main-header nav                  { margin-top:10px; }
+  .main-header nav h2               { display:none !important; }
+
+  #divAvisoLoginExpirar             { display:none; }
+
+  rap .mobileIcon a               { border-radius:0 0 0 5px !important; font-size:11px; padding:5px 10px !important; }
+
+  .main-header nav ul li                        { display:none; }
+  .main-header nav ul li.cadastrarSolicitacao   { display:block; float:none; width:100%; }
+  .main-header nav ul li.cadastrarSolicitacao a { width:170px; padding:8px; font-size:16px; border:1px solid #1EA450; float:none; margin:0 auto 10px auto; }
+
+  .main-header hgroup  { padding-top:5px; }
+
+  .main-header .logado              { height:auto; float:right; overflow:hidden; border-top-right-radius:none; border-bottom-left-radius:none; }
+  /*.main-header .logado span         { display:none; }
+  .main-header .logado a.painel     { display:none; }*/
+  .main-header .logado a#lnkPainel  { display:inline; margin-left:2px; }
+
+  .mn-header .logado a.sair       { border-top-right-radius:none; border-bottom-right-radius:none; margin-left:10px; }
+
+  .main-header .login fieldset      { margin:35px 6% 0 0; }
+  section .miniSearch button        { top:0; }
+
+  section ul.classificated li a .city  { float:none; }
+
+  .wrap section .greyBox { border-width: 1px; float: none; overflow: hidden; width: 91%; padding: 4%; margin: 0 0 1.2em 0 !important; }
+  .wrap section .greyBox ul.classificated li { width: 100%; }
+
+  .contentHeader.wrapContent section.content article p { line-height:17px; padding-bottom:10px; }
+
+  .wrap .contentHeader                      { background-image: none; padding: 0; margin-bottom: 0; box-shadow: none; overflow: inherit !important; }
+  .wrap .contentHeader .resumeArticle       { width: 100%; margin-bottom: 2em; overflow: hidden; }
+  .wrap .contentHeader .resumeArticle h1 a  { width: 64.5%; font-size: 1.1em;  padding: 0; }
+  .wrap .contentHeader .resumeArticle p     { padding:1em 0 0 0; }
+  .wrap .contentHeader .resumeArticle .thumb a img { width: 32%; margin: 0 2.5% 0 0; }
+  .wrap .contentHeader .resumeArticle .sharebar    { display: none; }
+  .wrap .contentHeader fieldset.city        { background-color: #aeb1b5; color: #fff; width: 103%; margin: -2.05em -3.6% 1.5em -3.6% !important; padding: 0.3em 0 0.3em 4%; }
+  .wrap .contentHeader fieldset.city label  { font-weight: bold; font-size: 0.8em; width: 30%; }
+  .wrap .contentHeader fieldset.city select { width: 69%; font-size: 1em; }
+  .wrap .contentHeader .boxRanking          { margin-left: 0; }
+
+  .wrap .contentHeader.wrapContent fieldset.city    { margin-top: -0.1em !important; padding: 0.3em 1.2% 0.3em 3% !important; }
+  .wrap section.panel                               { width: 100%; overflow: hidden; padding-top:0; }
+  .wrap section.panel nav.primary                   { display:none !important; }
+
+  .wrap section.panel .mapa-solicitacao-home        { width:100%; margin:0 0; border-radius:0; height:250px; padding:0; }
+  .wrap section.panel .mapa-solicitacao-home .gmnoprint { display:none !important; }
+
+  .wrap section.panel .miniSearch                   { float: none; width: 100%; }
+  .wrap section.panel .miniSearch input.txtField    { width: 92%; padding:12px; clear: both; float: none; }
+  .wrap section.panel .miniSearch button            { margin:-35px 8px 0 0; clear: both; position: relative; right:4px !important; }
+  .wrap section.panel nav.filter                    { float: none; }
+  .wrap section.panel nav.filter li a               { margin-bottom: 0.3em; font-size:11px; }
+  .wrap section.panel nav.primary                   { width: 6000px; margin-bottom: -0.5em; }
+  .wrap section.panel nav.primary li a              { font-size: 1em; }
+  .wrap section.panel iframe                        { display: none; }
+
+  .wrap section.panel article div.requests        { width:100%; margin-top:15px; -webkit-overflow-scrolling: touch; }
+  .wrap section.panel ul.requests                 { width: 100%; height: auto; }
+  .wrap section.panel ul.requests li              { margin-left: 0; }
+  .wrap section.panel ul.requests li .thumb a     { width:25%; }
+  .wrap section.panel ul.requests li .thumb img     { width: 100%; height: auto; }
+  .wrap section.panel ul.requests li .text          { padding-bottom: 1em; }
+  .wrap section.panel .wrapContent                  { padding: 3%; border-radius:10px !important; }
+
+  .wrap section.panel .filtrosSolicitacaoHome         { margin-left:0; }
+  .wrap section.panel .filtrosSolicitacaoHome ul      { float:left; }
+  .wrap section.panel .filtrosSolicitacaoHome ul li   { float:left; }
+  .wrap section.panel .filtrosSolicitacaoHome ul li a { float:left; }
+
+  .wrap .filterDefault { width:100%; margin-bottom:15px; background-color:#BAB3B3; font-weight:bold; color:#837979; border:1px solid #837979; padding:10px; line-height:20px; }
+  .wrap section .blockBox .box { height:auto !important; }
+
+  .wrap section .blockBox .box ul.classificated li              { margin: 0; }
+  .wrap section .blockBox .box ul.classificated li:last-child a { border-bottom: 1px solid #D8D8D8; }
+  .wrap section .blockBox .box h2     { padding-left: 0; padding-bottom: 0.5em; }
+  .wrap section .requestFull li       { margin: 0 0 0.5em 0; padding-bottom:5px; }
+  .wrap section .requestFull li h2    { padding-bottom:2px !important; }
+  .wrap section .requestFull li h2 a  { margin-bottom: 0; padding-bottom: 0; height:15px; }
+  .wrap section .requestFull li img   { height: auto; margin: 0 2% 0 0; }
+  .wrap section .requestFull li:last-child { padding-bottom:0; }
+
+  .utilidadePublica li      { width:100%; margin:0 0 10px 0; float:none; }
+  .flexslider .slides >li   { width:90%; }
+
+  .wrap .wrapContent.contentHeader                                  { padding:0 0 50px 0; margin: 0; box-shadow: none; background-image: none; }
+  .wrap .wrapContent.contentHeader section.content article          { margin: 0; padding: 0; }
+
+  .wrap .wrapContent.contentHeader section.content article .orderTable { margin: 0; }
+  .wrap .wrapContent.contentHeader section.content article .orderTable:first-child { display:none; }
+
+  .contentHeader.wrapContent section.content article .orderTable .order         { display:none; }
+  .contentHeader.wrapContent section.content article .orderTable .perPage       { display:none; }
+
+  .wrap .wrapContent.contentHeader section.content article .orderTable .order, .wrap .wrapContent.contentHeader section.content article .orderTable .pagination, .wrap .wrapContent.contentHeader section.content article .orderTable .perPage { width: 29%; }
+  .wrap .wrapContent.contentHeader section.content article .orderTable .order   { width: 31%; }
+  .wrap .wrapContent.contentHeader section.content article .orderTable .perPage { width: 20%; }
+  .wrap .wrapContent.contentHeader section.content article .orderTable .pagination { width: 34%; }
+  .wrap .wrapContent.contentHeader section.content article .orderTable label    { line-height: 1em; display: block; clear: both; float: none; text-align: left; }
+  .wrap .wrapContent.contentHeader section.content article .orderTable select   { width: 5em; }
+  .wrap .wrapContent.contentHeader section.content article table    { width: 99.9%; margin: 1.5em 0; }
+  .wrap .wrapContent.contentHeader section.content article table td { padding: 0; }
+  .wrap .wrapContent.contentHeader section.filter                     { float: none; clear: both; width: 99.9%; margin: 1.5em 0 0 0; }
+  .wrap .wrapContent.contentHeader section.filter article             { margin-top: 1em; margin: 0; }
+  .wrap .wrapContent.contentHeader section.content.hasColumn article  { width: 100%; float: none; padding-top:10px; }
+
+  .contentHeader.wrapContent section.content article .orderTable.simpleForm ul li select.txtField { margin-left:0 !important; }
+  .contentHeader.wrapContent section.content article .orderTable.simpleForm button { font-size:14px; width:35%; top:0; }
+
+  .wrap .wrapContent .content fieldset.simpleForm .boxRanking.other   { float: none; clear: both; display: block; width: 91%; padding: 0 4%; margin-bottom: 3em; }
+  .wrap .wrapContent .content fieldset.simpleForm .boxRanking.other p { padding-bottom: 1em; }
+  .wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial     { width:80px; }
+  .wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial li  { width:30px !important; padding-top: 0; float:left; margin-right:10px; }
+  .wrap .wrapContent .content fieldset.simpleForm .boxRanking.other ul.openSocial li:last-child { margin-right:0; }
+  .wrap .wrapContent .content fieldset.simpleForm .txtField       { width: 88%; }
+  .wrap .wrapContent .content fieldset.simpleForm .txtField.mini  { width: 40%; }
+
+  .wrap .wrapContent .content fieldset.simpleForm ul li           { padding-top:0; width:100% !important; }
+  .wrap .wrapContent .content fieldset.simpleForm button.orange   { margin:0 auto; }
+  .wrap .wrapContent .content fieldset.simpleForm .infoPassword   { display: none; }
+
+  .wrap .wrapContent .content fieldset.simpleForm.touch ul li .doubleLine                 { padding-bottom: 1em; display: block; float: none; }
+  .wrap .wrapContent .content fieldset.simpleForm.touch ul li .doubleLine:last-child      { padding-bottom: 0; }
+  .wrap .wrapContent .content fieldset.simpleForm.touch ul li .txtField.halfHalf          { width: 40%; }
+  .wrap .wrapContent .content fieldset.simpleForm.touch ul li.multiLines .block.letters2  { width: 20%; }
+  .wrap .wrapContent .content fieldset.simpleForm.touch ul li.multiLines .tripleHalf      { width: 35%; }
+  .wrap .wrapContent .content fieldset.simpleForm.touch button.orange { margin: 0 auto 2em auto; }
+
+  .wrapContent .content fieldset.simpleForm.create ul li                                              { padding-bottom:10px !important; }
+  .wrapContent .content fieldset.simpleForm.create ul li:first-child { padding-top:0; }
+
+  .wrapContent .content fieldset.simpleForm.create li.multiLines span.block                           { width:100%; }
+  .wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2                  { width:100%; margin:0 0 10px 0; }
+  .wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2.fotoUsuarioWrap  { display:none; }
+  .wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters3                  { padding-bottom:15px; }
+
+  .wrapContent .content fieldset.simpleForm.create li.halfMiddleClear        { margin:0 0 10px 0; }
+  .wrapContent .content fieldset.simpleForm.create li.halfMiddleClear button { float:left; }
+
+  .wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField                       { width:76.5%; }
+  .wrapContent .content fieldset.simpleForm.create ul li .txtField, .txtFieldPolitico                 { width:96%; }
+
+  .wrapContent .content ul.fullsize li:first-child { padding-top:0; }
+
+  .contentHeader.wrapContent section.content article .orderTable.simpleForm ul { width:100%; }
+  .contentHeader.wrapContent section.content article .orderTable { margin-top:0; }
+
+  .wrap .simpleForm .formBox { width:110%; float:none; display:block; margin-bottom:0.8em;  }
+
+  .wrap .wrapContent .content .boxRanking.other.touch                 { width: 91.5%; padding: 4%; }
+  .wrap .wrapContent .content .boxRanking.other.touch h2              { display: none; }
+  .wrap .wrapContent .content .boxRanking.other.touch p               { padding-bottom: 0; }
+  .wrap .wrapContent .content .boxRanking.other.touch iframe          { height: 150px; }
+
+  .contentHeader .boxRanking ul li { width: 98%; } }
+
+
+  .wrap .wrapContent.contentHeader section.content article .userInteraction             { width: 92%; }
+  .wrap .wrapContent.contentHeader section.content article .userInteraction li a        { width: 94%; margin-bottom: 1em; }
+  .wrap .wrapContent.contentHeader section.content article .wrapLogin .box              { width: 91%; padding: 4%; height: auto; }
+  .wrap .wrapContent.contentHeader section.content article .wrapLogin .box .openSocial  { margin: 0 auto 0.8em auto; }
+
+  .wrap .simpleForm.comparison        { padding: 1em !important; display: block; overflow: hidden; background-color: #F7F7F7; border: 1px solid #D5D7DB; border-radius: 0.7em; }
+  .wrap .simpleForm.comparison ul li  { clear: none; width: 100%; padding: 0; }
+  .wrap .simpleForm.comparison ul li.clear .txtField { width: 60% !important; }
+  .wrap .simpleForm.comparison ul li.clear button { float: right; padding: 0.5em 1em; margin: -0.1em 0 0 0 !important; }
+
+  .wrap div.wrapSlider                        { width:auto; margin:20px 0 0 0; }
+  .wrap div.wrapSlider ul.featureSlider       { width: 92.3%; }
+  .wrap div.wrapSlider ul.featureSlider li a  { border: none; }
+  .wrap div.wrapSlider p.nav a                { padding: 6.6% 0; margin-top: 0.2em; }
+  .wrap div.wrapSlider p.nav.prev a           { margin-right: 0.1em; }
+
+  footer.bottom             { padding: 4% 0 4% 4%; }
+  footer.bottom .banner     { display: none; }
+  footer.bottom h1          { display: none; }
+  footer.bottom nav         { width: 100%; padding: 0; }
+  footer.bottom nav ul li a { width: 50%; padding: 0.3em 0; font-size: 0.8em; }
+
+  .banners.list3, .newsletterPanel { display: none; }
+
+  .breadcrumb       { border-bottom:1px solid #ccc; display:none; clear:both; font-size:11px; overflow:hidden; }
+  .breadcrumb li    { display:block; float:left; padding:0.3em; }
+  .breadcrumb li a  { margin-right:0.3em; font-weight:bold; }
+
+  .segmento_tipo    { border-bottom:1px solid #ccc; clear:both; font-size:12px; padding:10px 0;  overflow:hidden; }
+
+
+  /* SOLICITAÇÃO -------------------------------------------------------------------------------- */
+
+  .contentHeader.wrapContent section.content article .requestDetails p { padding-bottom:0; }
+  .contentHeader.wrapContent section.content article .requestDetails div.local { width:100%; }
+  .contentHeader.wrapContent section.content article #lblTituloSolicitacao { font-size:30px; }
+
+  .contentHeader.wrapContent section.content article .requestDetails h2 { margin-bottom:5px; padding-top:10px; }
+  .contentHeader.wrapContent section.content article .requestDetails p  { padding-bottom:10px; }
+
+  .previsualizacao li { padding-bottom:5px; padding-left:15px; margin-bottom:5px; }
+  .autor-solicitacao  { width:100%; margin-top:5px; }
+
+  section .sharebar  { display:none; }
+
+  .contentHeader.wrapContent section.content article .requestDetails div.media { width:100% !important; margin:0 !important; }
+  .box-reposta  { width:100% !important; margin:0 !important; }
+
+  .fb-comments        { height:auto !important; margin-bottom: 10px; }
+  .fb-comments iframe { height:auto !important; }
+  .fb-comments span   { height:auto !important; }
+
+  /* CADASTRAR SOLICITAÇÃO -------------------------------------------------------------------------------- */
+
+  .menu-passos-cadastro-solicitacao.passo1  { display:none; }
+
+  .cadastrar-solicitacao.external-box       { padding:5%; width:90%; }
+  .cadastrar-solicitacao .internal-option   { width:90%; padding:5%; clear:both; margin:0 0 5px 0; }
+
+  .tipo-solicitacao-wizard                  { width:90%; padding:5%; }
+
+  #selecao-vereador li                      { width:45%; margin-left:5%; height:auto !important; }
+  #selecao-vereador li > div.nome           { width:100%; font-weight:bold; }
+
+
+  /* WIZARD -------------------------------------------------------------------------------- */
+
+  #wizard .internal-wizard h2       { padding-bottom:15px; line-height:14px; }
+  #wizard .internal-wizard h2 span  { font-size:17px; line-height:25px; width:auto; height:auto; padding:0 8px; border-radius:3px; float:none; display:inline; }
+  #wizard .wizard-control           { width:65%; }
+  #wizard .wizard-control.final     { width:100%; padding:30px 0; }
+
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao #tbImagensAnexos       { width:60%; }
+  .wrapContent .content fieldset.simpleForm.create.criarSolicitacao #lblImagensInseridas   { padding-top:20px; }
+
+
+  /* TABLE -------------------------------------------------------------------------------- */
+
+  .contentHeader.wrapContent section.content article table                  { max-width:100%; }
+  .contentHeader.wrapContent section.content article table th:nth-child(2)  { border-radius:0.5em 0 0 0; border-left:none; }
+
+  .contentHeader.wrapContent section.content article table tr th { display:none; }
+  .contentHeader.wrapContent section.content article table tr td { display:none; padding:10px 0 !important; }
+
+  .contentHeader.wrapContent section.content article table tr th:nth-child(2) { display:table-cell; }
+  .contentHeader.wrapContent section.content article table tr td:nth-child(2) { display:table-cell; }
+
+  .contentHeader.wrapContent section.content article table tr th:nth-child(7) { display:table-cell; }
+  .contentHeader.wrapContent section.content article table tr td:nth-child(7) { display:table-cell; }
+
+  .contentHeader.wrapContent section.content article table tr th:nth-child(8) { display:table-cell; }
+  .contentHeader.wrapContent section.content article table tr td:nth-child(8) { display:table-cell; }
+
+
+ /* Perfil -------------------------------------------------------------------------------- */
+
+  .perfilUsuario    { padding-left:0; padding-right:0; }
+  .perfilUsuario h1 { font-size:20px; line-height:22px; }
+  .perfilUsuario .alingleft { margin-right:10px; width:50px; height:auto; }
+
+  .perfilSolicitacoes ul li .alingleft      { width:60px !important; height:auto !important; margin-right:10px; }
+  .perfilSolicitacoes ul li .segmento_tipo  { font-size:11px; margin-bottom:0;x' }
+
+  .segmento_tipo { border-bottom:0; }
+
+
+  /* PAINEL USUARIO -------------------------------------------------------------------------------- */
+
+  .contentHeader.wrapContent section.content article .userInteraction { width:100%; margin-bottom:0; }
+  .contentHeader.wrapContent section.content article .pendency h3     { margin-bottom:0; }
+
+  .wrap .wrapContent.contentHeader section.content article .userInteraction li a { width:auto; }

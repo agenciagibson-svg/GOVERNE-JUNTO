@@ -1,0 +1,2108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="TurbaModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityContainer Name="TurbaEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Bairro_Tb" EntityType="TurbaModel.Bairro_Tb" />
+    <EntitySet Name="CachePagina_Tb" EntityType="TurbaModel.CachePagina_Tb" />
+    <EntitySet Name="CachePaginaQuerystring_Tb" EntityType="TurbaModel.CachePaginaQuerystring_Tb" />
+    <EntitySet Name="Cidade_Tb" EntityType="TurbaModel.Cidade_Tb" />
+    <EntitySet Name="ConfigYoutube_Tb" EntityType="TurbaModel.ConfigYoutube_Tb" />
+    <EntitySet Name="Contato_Tb" EntityType="TurbaModel.Contato_Tb" />
+    <EntitySet Name="Destaque_Tb" EntityType="TurbaModel.Destaque_Tb" />
+    <EntitySet Name="ImagemNoticia_Tb" EntityType="TurbaModel.ImagemNoticia_Tb" />
+    <EntitySet Name="LogException_Tb" EntityType="TurbaModel.LogException_Tb" />
+    <EntitySet Name="Noticia_Tb" EntityType="TurbaModel.Noticia_Tb" />
+    <EntitySet Name="Prefeitura_Tb" EntityType="TurbaModel.Prefeitura_Tb" />
+    <EntitySet Name="Segmento_Tb" EntityType="TurbaModel.Segmento_Tb" />
+    <EntitySet Name="Solicitacao_Tb" EntityType="TurbaModel.Solicitacao_Tb" />
+    <EntitySet Name="SolicitacaoAnexo_Tb" EntityType="TurbaModel.SolicitacaoAnexo_Tb" />
+    <EntitySet Name="SolicitacaoApoio_Tb" EntityType="TurbaModel.SolicitacaoApoio_Tb" />
+    <EntitySet Name="SolicitacaoInteracao_Tb" EntityType="TurbaModel.SolicitacaoInteracao_Tb" />
+    <EntitySet Name="StatusSolicitacao_Tb" EntityType="TurbaModel.StatusSolicitacao_Tb" />
+    <EntitySet Name="TipoSolicitacao_Tb" EntityType="TurbaModel.TipoSolicitacao_Tb" />
+    <EntitySet Name="UF_Tb" EntityType="TurbaModel.UF_Tb" />
+    <EntitySet Name="Usuario_Tb" EntityType="TurbaModel.Usuario_Tb" />
+    <EntitySet Name="UsuarioPrefeitura_Tb" EntityType="TurbaModel.UsuarioPrefeitura_Tb" />
+    <AssociationSet Name="FK_Bairro_Cidade_Tb" Association="TurbaModel.FK_Bairro_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Bairro_UsuarioAlteracao" Association="TurbaModel.Fk_Bairro_UsuarioAlteracao">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Bairro_UsuarioCadastro" Association="TurbaModel.Fk_Bairro_UsuarioCadastro">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Bairro_UsuarioDesativacao" Association="TurbaModel.Fk_Bairro_UsuarioDesativacao">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_Bairro_Tb" Association="TurbaModel.FK_Solicitacao_Tb_Bairro_Tb">
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Usuario_Bairro_Tb" Association="TurbaModel.FK_Usuario_Bairro_Tb">
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CachePaginaQuerystring_Tb_CachePagina_Tb" Association="TurbaModel.FK_CachePaginaQuerystring_Tb_CachePagina_Tb">
+      <End Role="CachePagina_Tb" EntitySet="CachePagina_Tb" />
+      <End Role="CachePaginaQuerystring_Tb" EntitySet="CachePaginaQuerystring_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Cidade_UF_Tb" Association="TurbaModel.FK_Cidade_UF_Tb">
+      <End Role="UF_Tb" EntitySet="UF_Tb" />
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Cidade_UsuarioAlteracao" Association="TurbaModel.Fk_Cidade_UsuarioAlteracao">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Cidade_UsuarioCadastro" Association="TurbaModel.Fk_Cidade_UsuarioCadastro">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Cidade_UsuarioDesativacao" Association="TurbaModel.Fk_Cidade_UsuarioDesativacao">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Contato_Tb_Cidade_Tb" Association="TurbaModel.FK_Contato_Tb_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Contato_Tb" EntitySet="Contato_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Noticia_Tb_Cidade_Tb" Association="TurbaModel.FK_Noticia_Tb_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Noticia_Tb" EntitySet="Noticia_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Prefeitura_Tb_Cidade_Tb" Association="TurbaModel.FK_Prefeitura_Tb_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Prefeitura_Tb" EntitySet="Prefeitura_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_Cidade_Tb" Association="TurbaModel.FK_Solicitacao_Tb_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Usuario_Cidade_Tb" Association="TurbaModel.FK_Usuario_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ImagemNoticia_Noticia_Tb" Association="TurbaModel.FK_ImagemNoticia_Noticia_Tb">
+      <End Role="Noticia_Tb" EntitySet="Noticia_Tb" />
+      <End Role="ImagemNoticia_Tb" EntitySet="ImagemNoticia_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Noticia_Tb_Usuario_Tb" Association="TurbaModel.FK_Noticia_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Noticia_Tb" EntitySet="Noticia_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_UsuarioPrefeitura_Tb_Prefeitura_Tb" Association="TurbaModel.FK_UsuarioPrefeitura_Tb_Prefeitura_Tb">
+      <End Role="Prefeitura_Tb" EntitySet="Prefeitura_Tb" />
+      <End Role="UsuarioPrefeitura_Tb" EntitySet="UsuarioPrefeitura_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TipoSolicitacao_Tb_Segmento_Tb" Association="TurbaModel.FK_TipoSolicitacao_Tb_Segmento_Tb">
+      <End Role="Segmento_Tb" EntitySet="Segmento_Tb" />
+      <End Role="TipoSolicitacao_Tb" EntitySet="TipoSolicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_StatusSolicitacao_Tb" Association="TurbaModel.FK_Solicitacao_Tb_StatusSolicitacao_Tb">
+      <End Role="StatusSolicitacao_Tb" EntitySet="StatusSolicitacao_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_TipoSolicitacao_Tb" Association="TurbaModel.FK_Solicitacao_Tb_TipoSolicitacao_Tb">
+      <End Role="TipoSolicitacao_Tb" EntitySet="TipoSolicitacao_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_UF_Tb" Association="TurbaModel.FK_Solicitacao_Tb_UF_Tb">
+      <End Role="UF_Tb" EntitySet="UF_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_Usuario_Tb" Association="TurbaModel.FK_Solicitacao_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoApoio_Tb_Solicitacao_Tb" Association="TurbaModel.FK_SolicitacaoApoio_Tb_Solicitacao_Tb">
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+      <End Role="SolicitacaoApoio_Tb" EntitySet="SolicitacaoApoio_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoInteracao_Tb_Solicitacao_Tb" Association="TurbaModel.FK_SolicitacaoInteracao_Tb_Solicitacao_Tb">
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+      <End Role="SolicitacaoInteracao_Tb" EntitySet="SolicitacaoInteracao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoAnexo_Tb_SolicitacaoInteracao_Tb" Association="TurbaModel.FK_SolicitacaoAnexo_Tb_SolicitacaoInteracao_Tb">
+      <End Role="SolicitacaoInteracao_Tb" EntitySet="SolicitacaoInteracao_Tb" />
+      <End Role="SolicitacaoAnexo_Tb" EntitySet="SolicitacaoAnexo_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoApoio_Tb_Usuario_Tb" Association="TurbaModel.FK_SolicitacaoApoio_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="SolicitacaoApoio_Tb" EntitySet="SolicitacaoApoio_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb" Association="TurbaModel.FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb">
+      <End Role="StatusSolicitacao_Tb" EntitySet="StatusSolicitacao_Tb" />
+      <End Role="SolicitacaoInteracao_Tb" EntitySet="SolicitacaoInteracao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb1" Association="TurbaModel.FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb1">
+      <End Role="StatusSolicitacao_Tb" EntitySet="StatusSolicitacao_Tb" />
+      <End Role="SolicitacaoInteracao_Tb" EntitySet="SolicitacaoInteracao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoHistorico_Tb_Usuario_Tb" Association="TurbaModel.FK_SolicitacaoHistorico_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="SolicitacaoInteracao_Tb" EntitySet="SolicitacaoInteracao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Usuario_Tb_UF_Tb" Association="TurbaModel.FK_Usuario_Tb_UF_Tb">
+      <End Role="UF_Tb" EntitySet="UF_Tb" />
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_UsuarioAlteracao_Usuario" Association="TurbaModel.Fk_UsuarioAlteracao_Usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Usuario_Tb1" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_UsuarioCadastro_Usuario_Tb" Association="TurbaModel.FK_UsuarioCadastro_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Usuario_Tb1" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_UsuarioDesativacao_Usuario" Association="TurbaModel.Fk_UsuarioDesativacao_Usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Usuario_Tb1" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_UsuarioPrefeitura_Tb_Usuario_Tb" Association="TurbaModel.FK_UsuarioPrefeitura_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="UsuarioPrefeitura_Tb" EntitySet="UsuarioPrefeitura_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Solicitacao_Tb_Usuario_Tb1" Association="TurbaModel.FK_Solicitacao_Tb_Usuario_Tb1">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <EntitySet Name="SolicitacaoLogIp_Tb" EntityType="TurbaModel.SolicitacaoLogIp_Tb" />
+    <EntitySet Name="StatusLogSolicitacao_Tb" EntityType="TurbaModel.StatusLogSolicitacao_Tb" />
+    <AssociationSet Name="FK_SolicitacaoLogIp_Tb_Solicitacao_Tb" Association="TurbaModel.FK_SolicitacaoLogIp_Tb_Solicitacao_Tb">
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+      <End Role="SolicitacaoLogIp_Tb" EntitySet="SolicitacaoLogIp_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoLogIp_Tb_StatusLogSolicitacao_Tb" Association="TurbaModel.FK_SolicitacaoLogIp_Tb_StatusLogSolicitacao_Tb">
+      <End Role="StatusLogSolicitacao_Tb" EntitySet="StatusLogSolicitacao_Tb" />
+      <End Role="SolicitacaoLogIp_Tb" EntitySet="SolicitacaoLogIp_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SolicitacaoLogIp_Tb_Usuario_Tb" Association="TurbaModel.FK_SolicitacaoLogIp_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="SolicitacaoLogIp_Tb" EntitySet="SolicitacaoLogIp_Tb" />
+    </AssociationSet>
+    <EntitySet Name="AreaInteresse_Tb" EntityType="TurbaModel.AreaInteresse_Tb" />
+    <AssociationSet Name="FK_AreaInteresse_Tb_Bairro_Tb" Association="TurbaModel.FK_AreaInteresse_Tb_Bairro_Tb">
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+      <End Role="AreaInteresse_Tb" EntitySet="AreaInteresse_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_AreaInteresse_Tb_Cidade_Tb" Association="TurbaModel.FK_AreaInteresse_Tb_Cidade_Tb">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="AreaInteresse_Tb" EntitySet="AreaInteresse_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_AreaInteresse_Tb_Segmento_Tb" Association="TurbaModel.FK_AreaInteresse_Tb_Segmento_Tb">
+      <End Role="Segmento_Tb" EntitySet="Segmento_Tb" />
+      <End Role="AreaInteresse_Tb" EntitySet="AreaInteresse_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_AreaInteresse_Tb_TipoSolicitacao_Tb" Association="TurbaModel.FK_AreaInteresse_Tb_TipoSolicitacao_Tb">
+      <End Role="TipoSolicitacao_Tb" EntitySet="TipoSolicitacao_Tb" />
+      <End Role="AreaInteresse_Tb" EntitySet="AreaInteresse_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_AreaInteresse_Tb_UF_Tb" Association="TurbaModel.FK_AreaInteresse_Tb_UF_Tb">
+      <End Role="UF_Tb" EntitySet="UF_Tb" />
+      <End Role="AreaInteresse_Tb" EntitySet="AreaInteresse_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_AreaInteresse_Tb_Usuario_Tb" Association="TurbaModel.FK_AreaInteresse_Tb_Usuario_Tb">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="AreaInteresse_Tb" EntitySet="AreaInteresse_Tb" />
+    </AssociationSet>
+    <EntitySet Name="EscritorioPolitico_Tb" EntityType="TurbaModel.EscritorioPolitico_Tb" />
+    <EntitySet Name="GabinetePolitico_Tb" EntityType="TurbaModel.GabinetePolitico_Tb" />
+    <EntitySet Name="PartidoPolitico_Tb" EntityType="TurbaModel.PartidoPolitico_Tb" />
+    <EntitySet Name="RedeSocialPolitico_Tb" EntityType="TurbaModel.RedeSocialPolitico_Tb" />
+    <EntitySet Name="TelefonePolitico_Tb" EntityType="TurbaModel.TelefonePolitico_Tb" />
+    <EntitySet Name="UsuarioPolitico_Tb" EntityType="TurbaModel.UsuarioPolitico_Tb" />
+    <AssociationSet Name="FK_USUARIOP_REFERENCE_CIDADE_T" Association="TurbaModel.FK_USUARIOP_REFERENCE_CIDADE_T">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ESCRITOR_REFERENCE_USUARIOP" Association="TurbaModel.FK_ESCRITOR_REFERENCE_USUARIOP">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="EscritorioPolitico_Tb" EntitySet="EscritorioPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_GABINETE_REFERENCE_USUARIOP" Association="TurbaModel.FK_GABINETE_REFERENCE_USUARIOP">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="GabinetePolitico_Tb" EntitySet="GabinetePolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_USUARIOP_REFERENCE_PARTIDOP" Association="TurbaModel.FK_USUARIOP_REFERENCE_PARTIDOP">
+      <End Role="PartidoPolitico_Tb" EntitySet="PartidoPolitico_Tb" />
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REDESOCI_REFERENCE_USUARIOP" Association="TurbaModel.FK_REDESOCI_REFERENCE_USUARIOP">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="RedeSocialPolitico_Tb" EntitySet="RedeSocialPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TELEFONE_REFERENCE_USUARIOP" Association="TurbaModel.FK_TELEFONE_REFERENCE_USUARIOP">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="TelefonePolitico_Tb" EntitySet="TelefonePolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_USUARIOP_REFERENCE_USUARIO_" Association="TurbaModel.FK_USUARIOP_REFERENCE_USUARIO_">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_POLITICO_PREFEITURA" Association="TurbaModel.FK_POLITICO_PREFEITURA">
+      <End Role="Prefeitura_Tb" EntitySet="Prefeitura_Tb" />
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SOLICITACAO_POLITICO" Association="TurbaModel.FK_SOLICITACAO_POLITICO">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DESTAQUE_TO_CIDADE" Association="TurbaModel.FK_DESTAQUE_TO_CIDADE">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Destaque_Tb" EntitySet="Destaque_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_USUARIOP_REF_USUARIO_ALT" Association="TurbaModel.FK_USUARIOP_REF_USUARIO_ALT">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_UsuarioPolitico_Acessor" Association="TurbaModel.Fk_UsuarioPolitico_Acessor">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+    </AssociationSet>
+    <EntitySet Name="Eleitor_Tb" EntityType="TurbaModel.Eleitor_Tb" />
+    <EntitySet Name="GruposEleitor_Tb" EntityType="TurbaModel.GruposEleitor_Tb" />
+    <AssociationSet Name="FK_ELEITOR__REFERENCE_BAIRRO_T" Association="TurbaModel.FK_ELEITOR__REFERENCE_BAIRRO_T">
+      <End Role="Bairro_Tb" EntitySet="Bairro_Tb" />
+      <End Role="Eleitor_Tb" EntitySet="Eleitor_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ELEITOR__REFERENCE_CIDADE_T" Association="TurbaModel.FK_ELEITOR__REFERENCE_CIDADE_T">
+      <End Role="Cidade_Tb" EntitySet="Cidade_Tb" />
+      <End Role="Eleitor_Tb" EntitySet="Eleitor_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ELEITOR__REFERENCE_UF_TB" Association="TurbaModel.FK_ELEITOR__REFERENCE_UF_TB">
+      <End Role="UF_Tb" EntitySet="UF_Tb" />
+      <End Role="Eleitor_Tb" EntitySet="Eleitor_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_GRUPOSEL_REFERENCE_USUARIO_CRIACAO" Association="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIO_CRIACAO">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="GruposEleitor_Tb" EntitySet="GruposEleitor_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_GRUPOSEL_REFERENCE_USUARIOP" Association="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOP">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="GruposEleitor_Tb" EntitySet="GruposEleitor_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_GRUPOSEL_REFERENCE_USUARIOP2" Association="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOP2">
+      <End Role="GruposEleitor_Tb" EntitySet="GruposEleitor_Tb" />
+      <End Role="GruposEleitor_Tb1" EntitySet="GruposEleitor_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="FK_GRUPOSEL_REFERENCE_USUARIOO" Association="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOO">
+      <End Role="GruposEleitor_Tb" EntitySet="GruposEleitor_Tb" />
+      <End Role="Eleitor_Tb" EntitySet="Eleitor_Tb" />
+    </AssociationSet>
+    <EntitySet Name="UsuarioAtividade_Tb" EntityType="TurbaModel.UsuarioAtividade_Tb" />
+    <AssociationSet Name="UsuarioAtividade2Atividade" Association="TurbaModel.UsuarioAtividade2Atividade">
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+      <End Role="UsuarioAtividade_Tb" EntitySet="UsuarioAtividade_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="UsuarioAtividade2Uduario" Association="TurbaModel.UsuarioAtividade2Uduario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="UsuarioAtividade_Tb" EntitySet="UsuarioAtividade_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="UsuarioAtividade2PoliticoCriador" Association="TurbaModel.UsuarioAtividade2PoliticoCriador">
+      <End Role="UsuarioPolitico_Tb" EntitySet="UsuarioPolitico_Tb" />
+      <End Role="UsuarioAtividade_Tb" EntitySet="UsuarioAtividade_Tb" />
+    </AssociationSet>
+    <EntitySet Name="LogSms_Tb" EntityType="TurbaModel.LogSms_Tb" />
+    <AssociationSet Name="Fk_LogSms_Usuario_Tb_IdUsuario" Association="TurbaModel.Fk_LogSms_Usuario_Tb_IdUsuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="LogSms_Tb" EntitySet="LogSms_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_Solicitacao_DadosEleitor" Association="TurbaModel.Fk_Solicitacao_DadosEleitor">
+      <End Role="Eleitor_Tb" EntitySet="Eleitor_Tb" />
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+    </AssociationSet>
+    <EntitySet Name="AtividadeConviteExterno_Tb" EntityType="TurbaModel.AtividadeConviteExterno_Tb" />
+    <AssociationSet Name="Fk_AtividadeConvite_Solicitacao" Association="TurbaModel.Fk_AtividadeConvite_Solicitacao">
+      <End Role="Solicitacao_Tb" EntitySet="Solicitacao_Tb" />
+      <End Role="AtividadeConviteExterno_Tb" EntitySet="AtividadeConviteExterno_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_AtividadeConvite_Usuario" Association="TurbaModel.Fk_AtividadeConvite_Usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="AtividadeConviteExterno_Tb" EntitySet="AtividadeConviteExterno_Tb" />
+    </AssociationSet>
+    <EntitySet Name="ConfigFacebook_Tb" EntityType="TurbaModel.ConfigFacebook_Tb" />
+    <EntitySet Name="ChatMensagem_Tb" EntityType="TurbaModel.ChatMensagem_Tb" />
+    <AssociationSet Name="Fk_ChatMensagem_UsuarioDe" Association="TurbaModel.Fk_ChatMensagem_UsuarioDe">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="ChatMensagem_Tb" EntitySet="ChatMensagem_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_ChatMensagem_UsuarioPara" Association="TurbaModel.Fk_ChatMensagem_UsuarioPara">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="ChatMensagem_Tb" EntitySet="ChatMensagem_Tb" />
+    </AssociationSet>
+    <EntitySet Name="FacebookPost_Tb" EntityType="TurbaModel.FacebookPost_Tb" />
+    <AssociationSet Name="Fk_FacebookPost_To_Usuario" Association="TurbaModel.Fk_FacebookPost_To_Usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="FacebookPost_Tb" EntitySet="FacebookPost_Tb" />
+    </AssociationSet>
+    <EntitySet Name="LocalizacaoTrecho_Tb" EntityType="TurbaModel.LocalizacaoTrecho_Tb" />
+    <AssociationSet Name="FkLocalizacaoTrecho" Association="TurbaModel.FkLocalizacaoTrecho">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="LocalizacaoTrecho_Tb" EntitySet="LocalizacaoTrecho_Tb" />
+    </AssociationSet>
+    <EntitySet Name="LocalizacaoUsuario_Tb" EntityType="TurbaModel.LocalizacaoUsuario_Tb" />
+    <AssociationSet Name="FkLocalizacaoPontoTrecho" Association="TurbaModel.FkLocalizacaoPontoTrecho">
+      <End Role="LocalizacaoTrecho_Tb" EntitySet="LocalizacaoTrecho_Tb" />
+      <End Role="LocalizacaoUsuario_Tb" EntitySet="LocalizacaoUsuario_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="Fk_LocalizacaoUsuario_Usuario" Association="TurbaModel.Fk_LocalizacaoUsuario_Usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="LocalizacaoUsuario_Tb" EntitySet="LocalizacaoUsuario_Tb" />
+    </AssociationSet>
+    <EntitySet Name="Treinamento_Tb" EntityType="TurbaModel.Treinamento_Tb" />
+    <EntitySet Name="TreinamentoConfiguracaoHorario_Tb" EntityType="TurbaModel.TreinamentoConfiguracaoHorario_Tb" />
+    <EntitySet Name="TreinamentoParticipante_Tb" EntityType="TurbaModel.TreinamentoParticipante_Tb" />
+    <AssociationSet Name="fk_participante_treinamento" Association="TurbaModel.fk_participante_treinamento">
+      <End Role="Treinamento_Tb" EntitySet="Treinamento_Tb" />
+      <End Role="TreinamentoParticipante_Tb" EntitySet="TreinamentoParticipante_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="fk_treinamento_horario" Association="TurbaModel.fk_treinamento_horario">
+      <End Role="TreinamentoConfiguracaoHorario_Tb" EntitySet="TreinamentoConfiguracaoHorario_Tb" />
+      <End Role="Treinamento_Tb" EntitySet="Treinamento_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="fk_treinamento_usuario" Association="TurbaModel.fk_treinamento_usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="Treinamento_Tb" EntitySet="Treinamento_Tb" />
+    </AssociationSet>
+    <AssociationSet Name="fk_participante_usuario" Association="TurbaModel.fk_participante_usuario">
+      <End Role="Usuario_Tb" EntitySet="Usuario_Tb" />
+      <End Role="TreinamentoParticipante_Tb" EntitySet="TreinamentoParticipante_Tb" />
+    </AssociationSet>
+    <EntitySet Name="Feriado_Tb" EntityType="TurbaModel.Feriado_Tb" />
+  </EntityContainer>
+  <EntityType Name="Bairro_Tb">
+    <Key>
+      <PropertyRef Name="IdBairro" />
+    </Key>
+    <Property Type="Int32" Name="IdBairro" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdCidade" Nullable="false" />
+    <Property Type="String" Name="DsApelido" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCadastro" Nullable="false" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioCadastro" Nullable="false" />
+    <Property Type="DateTime" Name="DtAlteracao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioAlteracao" />
+    <Property Type="DateTime" Name="DtDesativacao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioDesativacao" />
+    <Property Type="String" Name="DsTelefoneRepresentanteLegal" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNomeRepresentanteLegal" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsEmailRepresentanteLegal" MaxLength="10" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_Bairro_Cidade_Tb" FromRole="Bairro_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.Fk_Bairro_UsuarioAlteracao" FromRole="Bairro_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb1" Relationship="TurbaModel.Fk_Bairro_UsuarioCadastro" FromRole="Bairro_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb2" Relationship="TurbaModel.Fk_Bairro_UsuarioDesativacao" FromRole="Bairro_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_Bairro_Tb" FromRole="Bairro_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb3" Relationship="TurbaModel.FK_Usuario_Bairro_Tb" FromRole="Bairro_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="AreaInteresse_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Bairro_Tb" FromRole="Bairro_Tb" ToRole="AreaInteresse_Tb" />
+    <NavigationProperty Name="Eleitor_Tb" Relationship="TurbaModel.FK_ELEITOR__REFERENCE_BAIRRO_T" FromRole="Bairro_Tb" ToRole="Eleitor_Tb" />
+  </EntityType>
+  <EntityType Name="CachePagina_Tb">
+    <Key>
+      <PropertyRef Name="IdCachePagina" />
+    </Key>
+    <Property Type="Int32" Name="IdCachePagina" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsPathVirtualRelativo" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="CachePaginaQuerystring_Tb" Relationship="TurbaModel.FK_CachePaginaQuerystring_Tb_CachePagina_Tb" FromRole="CachePagina_Tb" ToRole="CachePaginaQuerystring_Tb" />
+  </EntityType>
+  <EntityType Name="CachePaginaQuerystring_Tb">
+    <Key>
+      <PropertyRef Name="IdCachePaginaQuerystring" />
+    </Key>
+    <Property Type="Int32" Name="IdCachePaginaQuerystring" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdCachePagina" Nullable="false" />
+    <Property Type="String" Name="DsQuerystring" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtUltimaCriacao" Precision="3" />
+    <Property Type="Boolean" Name="FlGerar" Nullable="false" />
+    <NavigationProperty Name="CachePagina_Tb" Relationship="TurbaModel.FK_CachePaginaQuerystring_Tb_CachePagina_Tb" FromRole="CachePaginaQuerystring_Tb" ToRole="CachePagina_Tb" />
+  </EntityType>
+  <EntityType Name="Cidade_Tb">
+    <Key>
+      <PropertyRef Name="IdCidade" />
+    </Key>
+    <Property Type="Int32" Name="IdCidade" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="CdUF" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsAbreviacao" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCadastro" Nullable="false" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioCadastro" Nullable="false" />
+    <Property Type="DateTime" Name="DtAlteracao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioAlteracao" />
+    <Property Type="DateTime" Name="DtDesativacao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioDesativacao" />
+    <Property Type="String" Name="VrLatitude" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="VrLongitude" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Bairro_Tb" Relationship="TurbaModel.FK_Bairro_Cidade_Tb" FromRole="Cidade_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="UF_Tb" Relationship="TurbaModel.FK_Cidade_UF_Tb" FromRole="Cidade_Tb" ToRole="UF_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.Fk_Cidade_UsuarioAlteracao" FromRole="Cidade_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb1" Relationship="TurbaModel.Fk_Cidade_UsuarioCadastro" FromRole="Cidade_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb2" Relationship="TurbaModel.Fk_Cidade_UsuarioDesativacao" FromRole="Cidade_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Contato_Tb" Relationship="TurbaModel.FK_Contato_Tb_Cidade_Tb" FromRole="Cidade_Tb" ToRole="Contato_Tb" />
+    <NavigationProperty Name="Noticia_Tb" Relationship="TurbaModel.FK_Noticia_Tb_Cidade_Tb" FromRole="Cidade_Tb" ToRole="Noticia_Tb" />
+    <NavigationProperty Name="Prefeitura_Tb" Relationship="TurbaModel.FK_Prefeitura_Tb_Cidade_Tb" FromRole="Cidade_Tb" ToRole="Prefeitura_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_Cidade_Tb" FromRole="Cidade_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb3" Relationship="TurbaModel.FK_Usuario_Cidade_Tb" FromRole="Cidade_Tb" ToRole="Usuario_Tb" />
+    <Property Type="Decimal" Name="VrZoom" Precision="4" Scale="2" />
+    <NavigationProperty Name="AreaInteresse_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Cidade_Tb" FromRole="Cidade_Tb" ToRole="AreaInteresse_Tb" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_USUARIOP_REFERENCE_CIDADE_T" FromRole="Cidade_Tb" ToRole="UsuarioPolitico_Tb" />
+    <NavigationProperty Name="Destaque_Tb" Relationship="TurbaModel.FK_DESTAQUE_TO_CIDADE" FromRole="Cidade_Tb" ToRole="Destaque_Tb" />
+    <NavigationProperty Name="Eleitor_Tb" Relationship="TurbaModel.FK_ELEITOR__REFERENCE_CIDADE_T" FromRole="Cidade_Tb" ToRole="Eleitor_Tb" />
+    <Property Type="Boolean" Name="FlCidadeAtivada" Nullable="false" />
+  </EntityType>
+  <EntityType Name="ConfigYoutube_Tb">
+    <Key>
+      <PropertyRef Name="IdConfigYoutube" />
+    </Key>
+    <Property Type="Int32" Name="IdConfigYoutube" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsAccessCode" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsRefreshToken" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsAccessToken" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtUltimoAcesso" Precision="3" />
+  </EntityType>
+  <EntityType Name="Contato_Tb">
+    <Key>
+      <PropertyRef Name="IdContato" />
+    </Key>
+    <Property Type="Int32" Name="IdContato" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsNome" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsEmail" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="IdCidade" />
+    <Property Type="String" Name="DsTelefone" MaxLength="15" FixedLength="true" Unicode="true" />
+    <Property Type="String" Name="DsMensagem" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCadastro" Precision="3" />
+    <Property Type="String" Name="DsAssunto" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_Contato_Tb_Cidade_Tb" FromRole="Contato_Tb" ToRole="Cidade_Tb" />
+  </EntityType>
+  <EntityType Name="Destaque_Tb">
+    <Key>
+      <PropertyRef Name="IdDestaque" />
+    </Key>
+    <Property Type="Int32" Name="IdDestaque" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioCadastro" Nullable="false" />
+    <Property Type="DateTime" Name="DtCadastro" Nullable="false" Precision="3" />
+    <Property Type="String" Name="DsTitulo" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsLink" MaxLength="400" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtEntrada" Nullable="false" Precision="3" />
+    <Property Type="DateTime" Name="DtSaida" Precision="3" />
+    <Property Type="String" Name="DsPathImagem" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="IdCidade" Nullable="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_DESTAQUE_TO_CIDADE" FromRole="Destaque_Tb" ToRole="Cidade_Tb" />
+  </EntityType>
+  <EntityType Name="ImagemNoticia_Tb">
+    <Key>
+      <PropertyRef Name="IdImagemNoticia" />
+    </Key>
+    <Property Type="Int32" Name="IdImagemNoticia" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdNoticia" Nullable="false" />
+    <Property Type="String" Name="DsPathImagem" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsRelease" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="NrOrdemImagem" />
+    <NavigationProperty Name="Noticia_Tb" Relationship="TurbaModel.FK_ImagemNoticia_Noticia_Tb" FromRole="ImagemNoticia_Tb" ToRole="Noticia_Tb" />
+  </EntityType>
+  <EntityType Name="LogException_Tb">
+    <Key>
+      <PropertyRef Name="IdLogException" />
+    </Key>
+    <Property Type="Int64" Name="IdLogException" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsMensagem" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsTipoException" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtException" Nullable="false" Precision="3" />
+    <Property Type="String" Name="DsInnerException" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Type="String" Name="DsSouce" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsTarget" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsStackTrace" Nullable="false" MaxLength="2000" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsServerVariables" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsSessionState" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Type="String" Name="DsCache" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Type="String" Name="DsQueryString" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsForms" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Noticia_Tb">
+    <Key>
+      <PropertyRef Name="IdNoticia" />
+    </Key>
+    <Property Type="Int32" Name="IdNoticia" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioCadastro" />
+    <Property Type="String" Name="DsTituloNoticia" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsRelease" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNoticia" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsAutor" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsUrlAmigavel" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtNoticia" Precision="3" />
+    <Property Type="DateTime" Name="DtCadastro" Precision="3" />
+    <Property Type="Int32" Name="IdCidade" Nullable="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_Noticia_Tb_Cidade_Tb" FromRole="Noticia_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="ImagemNoticia_Tb" Relationship="TurbaModel.FK_ImagemNoticia_Noticia_Tb" FromRole="Noticia_Tb" ToRole="ImagemNoticia_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_Noticia_Tb_Usuario_Tb" FromRole="Noticia_Tb" ToRole="Usuario_Tb" />
+    <Property Type="String" Name="DsUrlExterna" MaxLength="500" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Prefeitura_Tb">
+    <Key>
+      <PropertyRef Name="IdPrefeitura" />
+    </Key>
+    <Property Type="Int32" Name="IdPrefeitura" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdCidade" Nullable="false" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_Prefeitura_Tb_Cidade_Tb" FromRole="Prefeitura_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="UsuarioPrefeitura_Tb" Relationship="TurbaModel.FK_UsuarioPrefeitura_Tb_Prefeitura_Tb" FromRole="Prefeitura_Tb" ToRole="UsuarioPrefeitura_Tb" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_POLITICO_PREFEITURA" FromRole="Prefeitura_Tb" ToRole="UsuarioPolitico_Tb" />
+  </EntityType>
+  <EntityType Name="Segmento_Tb">
+    <Key>
+      <PropertyRef Name="IdSegmento" />
+    </Key>
+    <Property Type="Int32" Name="IdSegmento" Nullable="false" />
+    <Property Type="String" Name="DsSegmento" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TipoSolicitacao_Tb" Relationship="TurbaModel.FK_TipoSolicitacao_Tb_Segmento_Tb" FromRole="Segmento_Tb" ToRole="TipoSolicitacao_Tb" />
+    <NavigationProperty Name="AreaInteresse_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Segmento_Tb" FromRole="Segmento_Tb" ToRole="AreaInteresse_Tb" />
+    <Property Type="String" Name="DsIcone" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="FlTipoSegmento" Nullable="false" />
+    <Property Type="String" Name="DsIconeMapa" MaxLength="500" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Solicitacao_Tb">
+    <Key>
+      <PropertyRef Name="IdSolicitacao" />
+    </Key>
+    <Property Type="Int32" Name="IdSolicitacao" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdCidade" />
+    <Property Type="Int32" Name="IdBairro" />
+    <Property Type="String" Name="CdUF" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="Int32" Name="IdTipoSolicitacao" />
+    <Property Type="Int32" Name="IdUsuarioSolicitante" />
+    <Property Type="Int32" Name="IdStatusSolicitacao" />
+    <Property Type="String" Name="DsTituloSolicitacao" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CdCep" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsLogradouro" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="NrLogradouro" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsComplemento" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsUrlAmigavel" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCadastro" Nullable="false" Precision="3" />
+    <Property Type="String" Name="VrLatitude" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="VrLongitude" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="QtApoioPositivo" Nullable="false" />
+    <Property Type="Int32" Name="QtApoioNegativo" Nullable="false" />
+    <Property Type="DateTime" Name="DtUltimaInteracao" Nullable="false" Precision="3" />
+    <Property Type="Boolean" Name="FlSolicitacaoAprovada" />
+    <Property Type="String" Name="DsSolicitacao" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtResolucao" Precision="3" />
+    <Property Type="String" Name="DsRespostaSolicitacao" MaxLength="2000" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Bairro_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_Bairro_Tb" FromRole="Solicitacao_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_Cidade_Tb" FromRole="Solicitacao_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="StatusSolicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_StatusSolicitacao_Tb" FromRole="Solicitacao_Tb" ToRole="StatusSolicitacao_Tb" />
+    <NavigationProperty Name="TipoSolicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_TipoSolicitacao_Tb" FromRole="Solicitacao_Tb" ToRole="TipoSolicitacao_Tb" />
+    <NavigationProperty Name="UF_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_UF_Tb" FromRole="Solicitacao_Tb" ToRole="UF_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_Usuario_Tb" FromRole="Solicitacao_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="SolicitacaoApoio_Tb" Relationship="TurbaModel.FK_SolicitacaoApoio_Tb_Solicitacao_Tb" FromRole="Solicitacao_Tb" ToRole="SolicitacaoApoio_Tb" />
+    <NavigationProperty Name="SolicitacaoInteracao_Tb" Relationship="TurbaModel.FK_SolicitacaoInteracao_Tb_Solicitacao_Tb" FromRole="Solicitacao_Tb" ToRole="SolicitacaoInteracao_Tb" />
+    <Property Type="Int32" Name="VrNota" />
+    <Property Type="String" Name="DsComentarioNota" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsHashAvaliacaoUsuario" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsHashRespostaPrefeitura" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlReportada" Nullable="false" />
+    <Property Type="DateTime" Name="DtReportada" Precision="3" />
+    <Property Type="String" Name="DsMotivoCancelamento" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCancelamento" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioCancelamento" />
+    <NavigationProperty Name="Usuario_Tb1" Relationship="TurbaModel.FK_Solicitacao_Tb_Usuario_Tb1" FromRole="Solicitacao_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="SolicitacaoLogIp_Tb" Relationship="TurbaModel.FK_SolicitacaoLogIp_Tb_Solicitacao_Tb" FromRole="Solicitacao_Tb" ToRole="SolicitacaoLogIp_Tb" />
+    <Property Type="Int32" Name="QtLikes" Nullable="false" />
+    <Property Type="Int32" Name="FlEnviadoPrefeitura" />
+    <Property Type="Int32" Name="FlEnviadoUsuario" />
+    <Property Type="Int32" Name="IdUsuarioPolitico" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_SOLICITACAO_POLITICO" FromRole="Solicitacao_Tb" ToRole="UsuarioPolitico_Tb" />
+    <Property Type="Boolean" Name="FlApoioPolitico" />
+    <Property Type="DateTime" Name="DtApoioPolitico" Precision="3" />
+    <Property Type="Boolean" Name="FlEnviadoPolitico" Nullable="false" />
+    <Property Type="String" Name="DsHashPolitico" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsMotivoApoio" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlPublicadoFacebook" Nullable="false" />
+    <Property Type="Int32" Name="FlTipoSolicitacao" Nullable="false" />
+    <NavigationProperty Name="UsuarioAtividade_Tb" Relationship="TurbaModel.UsuarioAtividade2Atividade" FromRole="Solicitacao_Tb" ToRole="UsuarioAtividade_Tb" />
+    <Property Type="DateTime" Name="DataInicio" Precision="3" />
+    <Property Type="DateTime" Name="DataTermino" Precision="3" />
+    <Property Type="String" Name="DsCor" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="IdEleitor" />
+    <NavigationProperty Name="Eleitor_Tb" Relationship="TurbaModel.Fk_Solicitacao_DadosEleitor" FromRole="Solicitacao_Tb" ToRole="Eleitor_Tb" />
+    <NavigationProperty Name="AtividadeConviteExterno_Tb" Relationship="TurbaModel.Fk_AtividadeConvite_Solicitacao" FromRole="Solicitacao_Tb" ToRole="AtividadeConviteExterno_Tb" />
+  </EntityType>
+  <EntityType Name="SolicitacaoAnexo_Tb">
+    <Key>
+      <PropertyRef Name="IdSolicitacaoAnexo" />
+    </Key>
+    <Property Type="Int32" Name="IdSolicitacaoAnexo" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdSolicitacaoInteracao" />
+    <Property Type="String" Name="DsTitulo" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsPath" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FlTipoAnexo" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsExtensaoArquivo" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="Int64" Name="VrTamanhoArquivo" />
+    <NavigationProperty Name="SolicitacaoInteracao_Tb" Relationship="TurbaModel.FK_SolicitacaoAnexo_Tb_SolicitacaoInteracao_Tb" FromRole="SolicitacaoAnexo_Tb" ToRole="SolicitacaoInteracao_Tb" />
+  </EntityType>
+  <EntityType Name="SolicitacaoApoio_Tb">
+    <Key>
+      <PropertyRef Name="IdSolicitacaoApoio" />
+    </Key>
+    <Property Type="Int32" Name="IdSolicitacaoApoio" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioApoiante" />
+    <Property Type="Int32" Name="IdSolicitacao" />
+    <Property Type="Boolean" Name="FlApoio" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_SolicitacaoApoio_Tb_Solicitacao_Tb" FromRole="SolicitacaoApoio_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_SolicitacaoApoio_Tb_Usuario_Tb" FromRole="SolicitacaoApoio_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <EntityType Name="SolicitacaoInteracao_Tb">
+    <Key>
+      <PropertyRef Name="IdSolicitacaoInteracao" />
+    </Key>
+    <Property Type="Int32" Name="IdSolicitacaoInteracao" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdSolicitacao" />
+    <Property Type="Int32" Name="IdUsuarioInteracao" Nullable="false" />
+    <Property Type="Int32" Name="IdStatusSolicitacaoAnterior" />
+    <Property Type="Int32" Name="IdStatusSolicitacaoAtual" Nullable="false" />
+    <Property Type="String" Name="DsHistorico" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCadastro" Precision="3" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_SolicitacaoInteracao_Tb_Solicitacao_Tb" FromRole="SolicitacaoInteracao_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="SolicitacaoAnexo_Tb" Relationship="TurbaModel.FK_SolicitacaoAnexo_Tb_SolicitacaoInteracao_Tb" FromRole="SolicitacaoInteracao_Tb" ToRole="SolicitacaoAnexo_Tb" />
+    <NavigationProperty Name="StatusSolicitacao_Tb" Relationship="TurbaModel.FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb" FromRole="SolicitacaoInteracao_Tb" ToRole="StatusSolicitacao_Tb" />
+    <NavigationProperty Name="StatusSolicitacao_Tb1" Relationship="TurbaModel.FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb1" FromRole="SolicitacaoInteracao_Tb" ToRole="StatusSolicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_SolicitacaoHistorico_Tb_Usuario_Tb" FromRole="SolicitacaoInteracao_Tb" ToRole="Usuario_Tb" />
+    <Property Type="String" Name="DsInteracao" MaxLength="Max" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="StatusSolicitacao_Tb">
+    <Key>
+      <PropertyRef Name="IdStatusSolicitacao" />
+    </Key>
+    <Property Type="Int32" Name="IdStatusSolicitacao" Nullable="false" />
+    <Property Type="String" Name="DsStatusSolicitacao" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_StatusSolicitacao_Tb" FromRole="StatusSolicitacao_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="SolicitacaoInteracao_Tb" Relationship="TurbaModel.FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb" FromRole="StatusSolicitacao_Tb" ToRole="SolicitacaoInteracao_Tb" />
+    <NavigationProperty Name="SolicitacaoInteracao_Tb1" Relationship="TurbaModel.FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb1" FromRole="StatusSolicitacao_Tb" ToRole="SolicitacaoInteracao_Tb" />
+  </EntityType>
+  <EntityType Name="TipoSolicitacao_Tb">
+    <Key>
+      <PropertyRef Name="IdTipoSolicitacao" />
+    </Key>
+    <Property Type="Int32" Name="IdTipoSolicitacao" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdSegmento" />
+    <Property Type="String" Name="DsTipoSolicitacao" MaxLength="250" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Segmento_Tb" Relationship="TurbaModel.FK_TipoSolicitacao_Tb_Segmento_Tb" FromRole="TipoSolicitacao_Tb" ToRole="Segmento_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_TipoSolicitacao_Tb" FromRole="TipoSolicitacao_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="AreaInteresse_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_TipoSolicitacao_Tb" FromRole="TipoSolicitacao_Tb" ToRole="AreaInteresse_Tb" />
+  </EntityType>
+  <EntityType Name="UF_Tb">
+    <Key>
+      <PropertyRef Name="CdUF" />
+    </Key>
+    <Property Type="String" Name="CdUF" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsUF" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="VrLatitude" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="VrLongitude" MaxLength="10" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_Cidade_UF_Tb" FromRole="UF_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_UF_Tb" FromRole="UF_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_Usuario_Tb_UF_Tb" FromRole="UF_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="AreaInteresse_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_UF_Tb" FromRole="UF_Tb" ToRole="AreaInteresse_Tb" />
+    <NavigationProperty Name="Eleitor_Tb" Relationship="TurbaModel.FK_ELEITOR__REFERENCE_UF_TB" FromRole="UF_Tb" ToRole="Eleitor_Tb" />
+  </EntityType>
+  <EntityType Name="Usuario_Tb">
+    <Key>
+      <PropertyRef Name="IdUsuario" />
+    </Key>
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdCidade" />
+    <Property Type="Int32" Name="IdBairro" />
+    <Property Type="String" Name="NrCPF" MaxLength="11" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsEmail" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsSenha" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="IdFacebook" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsTokenAutenticacao" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="IdGoogleAccount" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtUltimaAlteracaoSenha" Precision="3" />
+    <Property Type="Int32" Name="QtAcesso" />
+    <Property Type="DateTime" Name="DtUltimoAcesso" Precision="3" />
+    <Property Type="Boolean" Name="FlForcarAlterarSenha" />
+    <Property Type="DateTime" Name="DtCadastro" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioCadastro" />
+    <Property Type="DateTime" Name="DtAlteracao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioAlteracao" />
+    <Property Type="DateTime" Name="DtDesativacao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioDesativacao" />
+    <Property Type="String" Name="NrRG" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtNascimento" Precision="3" />
+    <Property Type="String" Name="DsTelefone" MaxLength="11" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsLogradouro" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="NrLogradouro" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="NrCep" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsComplemento" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsBairro" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsCidade" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CdUF" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsPathImagem" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlFormularioPreenchido" />
+    <Property Type="String" Name="DsApelido" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlReceberEmailInteresse" />
+    <Property Type="String" Name="FlPeriodicidadeEnvioEmail" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="Boolean" Name="FlAceiteRegulamento" />
+    <Property Type="Boolean" Name="FlRecebimentoNewsletter" />
+    <Property Type="Int16" Name="FlTipoLogin" />
+    <Property Type="String" Name="DsHash" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsHashConfirmacaoEmail" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlEmailConfirmado" />
+    <Property Type="DateTime" Name="DtExpiracaoAcesso" Precision="3" />
+    <Property Type="String" Name="FlTipoUsuario" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <NavigationProperty Name="Bairro_Tb" Relationship="TurbaModel.Fk_Bairro_UsuarioAlteracao" FromRole="Usuario_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Bairro_Tb1" Relationship="TurbaModel.Fk_Bairro_UsuarioCadastro" FromRole="Usuario_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Bairro_Tb2" Relationship="TurbaModel.Fk_Bairro_UsuarioDesativacao" FromRole="Usuario_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Bairro_Tb3" Relationship="TurbaModel.FK_Usuario_Bairro_Tb" FromRole="Usuario_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.Fk_Cidade_UsuarioAlteracao" FromRole="Usuario_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Cidade_Tb1" Relationship="TurbaModel.Fk_Cidade_UsuarioCadastro" FromRole="Usuario_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Cidade_Tb2" Relationship="TurbaModel.Fk_Cidade_UsuarioDesativacao" FromRole="Usuario_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Cidade_Tb3" Relationship="TurbaModel.FK_Usuario_Cidade_Tb" FromRole="Usuario_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Noticia_Tb" Relationship="TurbaModel.FK_Noticia_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="Noticia_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_Solicitacao_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="SolicitacaoApoio_Tb" Relationship="TurbaModel.FK_SolicitacaoApoio_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="SolicitacaoApoio_Tb" />
+    <NavigationProperty Name="SolicitacaoInteracao_Tb" Relationship="TurbaModel.FK_SolicitacaoHistorico_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="SolicitacaoInteracao_Tb" />
+    <NavigationProperty Name="UF_Tb" Relationship="TurbaModel.FK_Usuario_Tb_UF_Tb" FromRole="Usuario_Tb" ToRole="UF_Tb" />
+    <NavigationProperty Name="Usuario_Tb1" Relationship="TurbaModel.Fk_UsuarioAlteracao_Usuario" FromRole="Usuario_Tb" ToRole="Usuario_Tb1" />
+    <NavigationProperty Name="Usuario_Tb2" Relationship="TurbaModel.Fk_UsuarioAlteracao_Usuario" FromRole="Usuario_Tb1" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb11" Relationship="TurbaModel.FK_UsuarioCadastro_Usuario_Tb" FromRole="Usuario_Tb" ToRole="Usuario_Tb1" />
+    <NavigationProperty Name="Usuario_Tb3" Relationship="TurbaModel.FK_UsuarioCadastro_Usuario_Tb" FromRole="Usuario_Tb1" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb12" Relationship="TurbaModel.Fk_UsuarioDesativacao_Usuario" FromRole="Usuario_Tb" ToRole="Usuario_Tb1" />
+    <NavigationProperty Name="Usuario_Tb4" Relationship="TurbaModel.Fk_UsuarioDesativacao_Usuario" FromRole="Usuario_Tb1" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="UsuarioPrefeitura_Tb" Relationship="TurbaModel.FK_UsuarioPrefeitura_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="UsuarioPrefeitura_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb1" Relationship="TurbaModel.FK_Solicitacao_Tb_Usuario_Tb1" FromRole="Usuario_Tb" ToRole="Solicitacao_Tb" />
+    <Property Type="DateTime" Name="DtProximoEnvioAreaInteresse" Precision="3" />
+    <Property Type="DateTime" Name="DtUltimoEnvioAreaInteresse" Precision="3" />
+    <Property Type="String" Name="DsEmailAlteracao" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsTokenAlteracaoEmail" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtAlteracaoEmail" Precision="3" />
+    <NavigationProperty Name="SolicitacaoLogIp_Tb" Relationship="TurbaModel.FK_SolicitacaoLogIp_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="SolicitacaoLogIp_Tb" />
+    <NavigationProperty Name="AreaInteresse_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Usuario_Tb" FromRole="Usuario_Tb" ToRole="AreaInteresse_Tb" />
+    <Property Type="String" Name="CdSexo" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsUrlAmigavel" MaxLength="300" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_USUARIOP_REFERENCE_USUARIO_" FromRole="Usuario_Tb" ToRole="UsuarioPolitico_Tb" />
+    <NavigationProperty Name="UsuarioPolitico_Tb_1" Relationship="TurbaModel.FK_USUARIOP_REF_USUARIO_ALT" FromRole="Usuario_Tb" ToRole="UsuarioPolitico_Tb" />
+    <Property Type="Int32" Name="IdUsuarioPoliticoAssessor" />
+    <NavigationProperty Name="UsuarioPolitico_Tb_Assessor" Relationship="TurbaModel.Fk_UsuarioPolitico_Acessor" FromRole="Usuario_Tb" ToRole="UsuarioPolitico_Tb" />
+    <NavigationProperty Name="GruposEleitor_Tb" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIO_CRIACAO" FromRole="Usuario_Tb" ToRole="GruposEleitor_Tb" />
+    <NavigationProperty Name="UsuarioAtividade_Tb" Relationship="TurbaModel.UsuarioAtividade2Uduario" FromRole="Usuario_Tb" ToRole="UsuarioAtividade_Tb" />
+    <Property Type="String" Name="VrLatitude" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="VrLongitude" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlPermiteLocalizacao" Nullable="false" />
+    <NavigationProperty Name="LogSms_Tb" Relationship="TurbaModel.Fk_LogSms_Usuario_Tb_IdUsuario" FromRole="Usuario_Tb" ToRole="LogSms_Tb" />
+    <NavigationProperty Name="AtividadeConviteExterno_Tb" Relationship="TurbaModel.Fk_AtividadeConvite_Usuario" FromRole="Usuario_Tb" ToRole="AtividadeConviteExterno_Tb" />
+    <NavigationProperty Name="ChatMensagem_Tb" Relationship="TurbaModel.Fk_ChatMensagem_UsuarioDe" FromRole="Usuario_Tb" ToRole="ChatMensagem_Tb" />
+    <NavigationProperty Name="ChatMensagem_Tb1" Relationship="TurbaModel.Fk_ChatMensagem_UsuarioPara" FromRole="Usuario_Tb" ToRole="ChatMensagem_Tb" />
+    <NavigationProperty Name="FacebookPost_Tb" Relationship="TurbaModel.Fk_FacebookPost_To_Usuario" FromRole="Usuario_Tb" ToRole="FacebookPost_Tb" />
+    <Property Type="String" Name="DsHashMobile" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtExpiracaoLoginMobile" Precision="3" />
+    <NavigationProperty Name="LocalizacaoTrecho_Tb" Relationship="TurbaModel.FkLocalizacaoTrecho" FromRole="Usuario_Tb" ToRole="LocalizacaoTrecho_Tb" />
+    <NavigationProperty Name="LocalizacaoUsuario_Tb" Relationship="TurbaModel.Fk_LocalizacaoUsuario_Usuario" FromRole="Usuario_Tb" ToRole="LocalizacaoUsuario_Tb" />
+    <NavigationProperty Name="Treinamento_Tb" Relationship="TurbaModel.fk_treinamento_usuario" FromRole="Usuario_Tb" ToRole="Treinamento_Tb" />
+    <NavigationProperty Name="TreinamentoParticipante_Tb" Relationship="TurbaModel.fk_participante_usuario" FromRole="Usuario_Tb" ToRole="TreinamentoParticipante_Tb" />
+  </EntityType>
+  <EntityType Name="UsuarioPrefeitura_Tb">
+    <Key>
+      <PropertyRef Name="IdUsuarioPrefeitura" />
+    </Key>
+    <Property Type="Int32" Name="IdUsuarioPrefeitura" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" />
+    <Property Type="Int32" Name="IdPrefeitura" />
+    <NavigationProperty Name="Prefeitura_Tb" Relationship="TurbaModel.FK_UsuarioPrefeitura_Tb_Prefeitura_Tb" FromRole="UsuarioPrefeitura_Tb" ToRole="Prefeitura_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_UsuarioPrefeitura_Tb_Usuario_Tb" FromRole="UsuarioPrefeitura_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="FK_Bairro_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Bairro_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Bairro_UsuarioAlteracao">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Bairro_Tb">
+        <PropertyRef Name="IdUsuarioAlteracao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Bairro_UsuarioCadastro">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Bairro_Tb">
+        <PropertyRef Name="IdUsuarioCadastro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Bairro_UsuarioDesativacao">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Bairro_Tb">
+        <PropertyRef Name="IdUsuarioDesativacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_Bairro_Tb">
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Bairro_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Usuario_Bairro_Tb">
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Bairro_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Principal>
+      <Dependent Role="Usuario_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CachePaginaQuerystring_Tb_CachePagina_Tb">
+    <End Type="TurbaModel.CachePagina_Tb" Role="CachePagina_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.CachePaginaQuerystring_Tb" Role="CachePaginaQuerystring_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CachePagina_Tb">
+        <PropertyRef Name="IdCachePagina" />
+      </Principal>
+      <Dependent Role="CachePaginaQuerystring_Tb">
+        <PropertyRef Name="IdCachePagina" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Cidade_UF_Tb">
+    <End Type="TurbaModel.UF_Tb" Role="UF_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UF_Tb">
+        <PropertyRef Name="CdUF" />
+      </Principal>
+      <Dependent Role="Cidade_Tb">
+        <PropertyRef Name="CdUF" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Cidade_UsuarioAlteracao">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Cidade_Tb">
+        <PropertyRef Name="IdUsuarioAlteracao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Cidade_UsuarioCadastro">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Cidade_Tb">
+        <PropertyRef Name="IdUsuarioCadastro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Cidade_UsuarioDesativacao">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Cidade_Tb">
+        <PropertyRef Name="IdUsuarioDesativacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Contato_Tb_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Contato_Tb" Role="Contato_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Contato_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Noticia_Tb_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Noticia_Tb" Role="Noticia_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Noticia_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Prefeitura_Tb_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Prefeitura_Tb" Role="Prefeitura_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Prefeitura_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Usuario_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Usuario_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ImagemNoticia_Noticia_Tb">
+    <End Type="TurbaModel.Noticia_Tb" Role="Noticia_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.ImagemNoticia_Tb" Role="ImagemNoticia_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Noticia_Tb">
+        <PropertyRef Name="IdNoticia" />
+      </Principal>
+      <Dependent Role="ImagemNoticia_Tb">
+        <PropertyRef Name="IdNoticia" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Noticia_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Noticia_Tb" Role="Noticia_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Noticia_Tb">
+        <PropertyRef Name="IdUsuarioCadastro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_UsuarioPrefeitura_Tb_Prefeitura_Tb">
+    <End Type="TurbaModel.Prefeitura_Tb" Role="Prefeitura_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.UsuarioPrefeitura_Tb" Role="UsuarioPrefeitura_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Prefeitura_Tb">
+        <PropertyRef Name="IdPrefeitura" />
+      </Principal>
+      <Dependent Role="UsuarioPrefeitura_Tb">
+        <PropertyRef Name="IdPrefeitura" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TipoSolicitacao_Tb_Segmento_Tb">
+    <End Type="TurbaModel.Segmento_Tb" Role="Segmento_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.TipoSolicitacao_Tb" Role="TipoSolicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Segmento_Tb">
+        <PropertyRef Name="IdSegmento" />
+      </Principal>
+      <Dependent Role="TipoSolicitacao_Tb">
+        <PropertyRef Name="IdSegmento" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_StatusSolicitacao_Tb">
+    <End Type="TurbaModel.StatusSolicitacao_Tb" Role="StatusSolicitacao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="StatusSolicitacao_Tb">
+        <PropertyRef Name="IdStatusSolicitacao" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdStatusSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_TipoSolicitacao_Tb">
+    <End Type="TurbaModel.TipoSolicitacao_Tb" Role="TipoSolicitacao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TipoSolicitacao_Tb">
+        <PropertyRef Name="IdTipoSolicitacao" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdTipoSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_UF_Tb">
+    <End Type="TurbaModel.UF_Tb" Role="UF_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UF_Tb">
+        <PropertyRef Name="CdUF" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="CdUF" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdUsuarioSolicitante" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoApoio_Tb_Solicitacao_Tb">
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.SolicitacaoApoio_Tb" Role="SolicitacaoApoio_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Solicitacao_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Principal>
+      <Dependent Role="SolicitacaoApoio_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoInteracao_Tb_Solicitacao_Tb">
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.SolicitacaoInteracao_Tb" Role="SolicitacaoInteracao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Solicitacao_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Principal>
+      <Dependent Role="SolicitacaoInteracao_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoAnexo_Tb_SolicitacaoInteracao_Tb">
+    <End Type="TurbaModel.SolicitacaoInteracao_Tb" Role="SolicitacaoInteracao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.SolicitacaoAnexo_Tb" Role="SolicitacaoAnexo_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SolicitacaoInteracao_Tb">
+        <PropertyRef Name="IdSolicitacaoInteracao" />
+      </Principal>
+      <Dependent Role="SolicitacaoAnexo_Tb">
+        <PropertyRef Name="IdSolicitacaoInteracao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoApoio_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.SolicitacaoApoio_Tb" Role="SolicitacaoApoio_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="SolicitacaoApoio_Tb">
+        <PropertyRef Name="IdUsuarioApoiante" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb">
+    <End Type="TurbaModel.StatusSolicitacao_Tb" Role="StatusSolicitacao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.SolicitacaoInteracao_Tb" Role="SolicitacaoInteracao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="StatusSolicitacao_Tb">
+        <PropertyRef Name="IdStatusSolicitacao" />
+      </Principal>
+      <Dependent Role="SolicitacaoInteracao_Tb">
+        <PropertyRef Name="IdStatusSolicitacaoAnterior" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoHistorico_Tb_StatusSolicitacao_Tb1">
+    <End Type="TurbaModel.StatusSolicitacao_Tb" Role="StatusSolicitacao_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.SolicitacaoInteracao_Tb" Role="SolicitacaoInteracao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="StatusSolicitacao_Tb">
+        <PropertyRef Name="IdStatusSolicitacao" />
+      </Principal>
+      <Dependent Role="SolicitacaoInteracao_Tb">
+        <PropertyRef Name="IdStatusSolicitacaoAtual" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoHistorico_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.SolicitacaoInteracao_Tb" Role="SolicitacaoInteracao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="SolicitacaoInteracao_Tb">
+        <PropertyRef Name="IdUsuarioInteracao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Usuario_Tb_UF_Tb">
+    <End Type="TurbaModel.UF_Tb" Role="UF_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UF_Tb">
+        <PropertyRef Name="CdUF" />
+      </Principal>
+      <Dependent Role="Usuario_Tb">
+        <PropertyRef Name="CdUF" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_UsuarioAlteracao_Usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb1" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Usuario_Tb1">
+        <PropertyRef Name="IdUsuarioAlteracao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_UsuarioCadastro_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb1" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Usuario_Tb1">
+        <PropertyRef Name="IdUsuarioCadastro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_UsuarioDesativacao_Usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb1" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Usuario_Tb1">
+        <PropertyRef Name="IdUsuarioDesativacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_UsuarioPrefeitura_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.UsuarioPrefeitura_Tb" Role="UsuarioPrefeitura_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="UsuarioPrefeitura_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Solicitacao_Tb_Usuario_Tb1">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdUsuarioCancelamento" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="SolicitacaoLogIp_Tb">
+    <Key>
+      <PropertyRef Name="IdLogSolicitacao" />
+    </Key>
+    <Property Type="Int32" Name="IdLogSolicitacao" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdSolicitacao" Nullable="false" />
+    <Property Type="Int32" Name="IdStatusLog" Nullable="false" />
+    <Property Type="String" Name="DsIp" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_SolicitacaoLogIp_Tb_Solicitacao_Tb" FromRole="SolicitacaoLogIp_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="StatusLogSolicitacao_Tb" Relationship="TurbaModel.FK_SolicitacaoLogIp_Tb_StatusLogSolicitacao_Tb" FromRole="SolicitacaoLogIp_Tb" ToRole="StatusLogSolicitacao_Tb" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_SolicitacaoLogIp_Tb_Usuario_Tb" FromRole="SolicitacaoLogIp_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <EntityType Name="StatusLogSolicitacao_Tb">
+    <Key>
+      <PropertyRef Name="IdStatusLog" />
+    </Key>
+    <Property Type="Int32" Name="IdStatusLog" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsStatusLog" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="SolicitacaoLogIp_Tb" Relationship="TurbaModel.FK_SolicitacaoLogIp_Tb_StatusLogSolicitacao_Tb" FromRole="StatusLogSolicitacao_Tb" ToRole="SolicitacaoLogIp_Tb" />
+  </EntityType>
+  <Association Name="FK_SolicitacaoLogIp_Tb_Solicitacao_Tb">
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.SolicitacaoLogIp_Tb" Role="SolicitacaoLogIp_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Solicitacao_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Principal>
+      <Dependent Role="SolicitacaoLogIp_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoLogIp_Tb_StatusLogSolicitacao_Tb">
+    <End Type="TurbaModel.StatusLogSolicitacao_Tb" Role="StatusLogSolicitacao_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.SolicitacaoLogIp_Tb" Role="SolicitacaoLogIp_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="StatusLogSolicitacao_Tb">
+        <PropertyRef Name="IdStatusLog" />
+      </Principal>
+      <Dependent Role="SolicitacaoLogIp_Tb">
+        <PropertyRef Name="IdStatusLog" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SolicitacaoLogIp_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.SolicitacaoLogIp_Tb" Role="SolicitacaoLogIp_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="SolicitacaoLogIp_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="AreaInteresse_Tb">
+    <Key>
+      <PropertyRef Name="IdAreaInteresse" />
+    </Key>
+    <Property Type="Int32" Name="IdAreaInteresse" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="Int32" Name="IdBairro" />
+    <Property Type="Int32" Name="IdCidade" Nullable="false" />
+    <Property Type="String" Name="CdUF" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="Int32" Name="IdTipoSolicitacao" />
+    <Property Type="Int32" Name="IdSegmento" />
+    <NavigationProperty Name="Bairro_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Bairro_Tb" FromRole="AreaInteresse_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Cidade_Tb" FromRole="AreaInteresse_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="Segmento_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Segmento_Tb" FromRole="AreaInteresse_Tb" ToRole="Segmento_Tb" />
+    <NavigationProperty Name="TipoSolicitacao_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_TipoSolicitacao_Tb" FromRole="AreaInteresse_Tb" ToRole="TipoSolicitacao_Tb" />
+    <NavigationProperty Name="UF_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_UF_Tb" FromRole="AreaInteresse_Tb" ToRole="UF_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_AreaInteresse_Tb_Usuario_Tb" FromRole="AreaInteresse_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="FK_AreaInteresse_Tb_Bairro_Tb">
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.AreaInteresse_Tb" Role="AreaInteresse_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Bairro_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Principal>
+      <Dependent Role="AreaInteresse_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_AreaInteresse_Tb_Cidade_Tb">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.AreaInteresse_Tb" Role="AreaInteresse_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="AreaInteresse_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_AreaInteresse_Tb_Segmento_Tb">
+    <End Type="TurbaModel.Segmento_Tb" Role="Segmento_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.AreaInteresse_Tb" Role="AreaInteresse_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Segmento_Tb">
+        <PropertyRef Name="IdSegmento" />
+      </Principal>
+      <Dependent Role="AreaInteresse_Tb">
+        <PropertyRef Name="IdSegmento" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_AreaInteresse_Tb_TipoSolicitacao_Tb">
+    <End Type="TurbaModel.TipoSolicitacao_Tb" Role="TipoSolicitacao_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.AreaInteresse_Tb" Role="AreaInteresse_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TipoSolicitacao_Tb">
+        <PropertyRef Name="IdTipoSolicitacao" />
+      </Principal>
+      <Dependent Role="AreaInteresse_Tb">
+        <PropertyRef Name="IdTipoSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_AreaInteresse_Tb_UF_Tb">
+    <End Type="TurbaModel.UF_Tb" Role="UF_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.AreaInteresse_Tb" Role="AreaInteresse_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UF_Tb">
+        <PropertyRef Name="CdUF" />
+      </Principal>
+      <Dependent Role="AreaInteresse_Tb">
+        <PropertyRef Name="CdUF" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_AreaInteresse_Tb_Usuario_Tb">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.AreaInteresse_Tb" Role="AreaInteresse_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="AreaInteresse_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="EscritorioPolitico_Tb">
+    <Key>
+      <PropertyRef Name="IdEscritorioPolitico" />
+    </Key>
+    <Property Type="Int32" Name="IdEscritorioPolitico" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioPolitico" Nullable="false" />
+    <Property Type="String" Name="DsEndereco" Nullable="false" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="FlEscritorioPrincipal" Nullable="false" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_ESCRITOR_REFERENCE_USUARIOP" FromRole="EscritorioPolitico_Tb" ToRole="UsuarioPolitico_Tb" />
+  </EntityType>
+  <EntityType Name="GabinetePolitico_Tb">
+    <Key>
+      <PropertyRef Name="IdGabinetePolitico" />
+    </Key>
+    <Property Type="Int32" Name="IdGabinetePolitico" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioPolitico" Nullable="false" />
+    <Property Type="String" Name="DsEndereco" Nullable="false" MaxLength="250" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_GABINETE_REFERENCE_USUARIOP" FromRole="GabinetePolitico_Tb" ToRole="UsuarioPolitico_Tb" />
+  </EntityType>
+  <EntityType Name="PartidoPolitico_Tb">
+    <Key>
+      <PropertyRef Name="IdPartidoPolitico" />
+    </Key>
+    <Property Type="Int32" Name="IdPartidoPolitico" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsNome" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsSigla" MaxLength="15" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_USUARIOP_REFERENCE_PARTIDOP" FromRole="PartidoPolitico_Tb" ToRole="UsuarioPolitico_Tb" />
+  </EntityType>
+  <EntityType Name="RedeSocialPolitico_Tb">
+    <Key>
+      <PropertyRef Name="IdRedeSocialPolitico" />
+    </Key>
+    <Property Type="Int32" Name="IdRedeSocialPolitico" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioPolitico" Nullable="false" />
+    <Property Type="String" Name="DsUrlPerfil" Nullable="false" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FlTipoRedeSocial" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_REDESOCI_REFERENCE_USUARIOP" FromRole="RedeSocialPolitico_Tb" ToRole="UsuarioPolitico_Tb" />
+  </EntityType>
+  <EntityType Name="TelefonePolitico_Tb">
+    <Key>
+      <PropertyRef Name="IdTelefonePolitico" />
+    </Key>
+    <Property Type="Int32" Name="IdTelefonePolitico" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioPolitico" Nullable="false" />
+    <Property Type="String" Name="NrTelefone" Nullable="false" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FlTipoTelefone" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_TELEFONE_REFERENCE_USUARIOP" FromRole="TelefonePolitico_Tb" ToRole="UsuarioPolitico_Tb" />
+  </EntityType>
+  <EntityType Name="UsuarioPolitico_Tb">
+    <Key>
+      <PropertyRef Name="IdUsuarioPolitico" />
+    </Key>
+    <Property Type="Int32" Name="IdUsuarioPolitico" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="Int32" Name="IdPartidoPolitico" Nullable="false" />
+    <Property Type="String" Name="FlTipoPolitico" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsSitePessoal" Nullable="false" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="IdCidadeNatal" Nullable="false" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_USUARIOP_REFERENCE_CIDADE_T" FromRole="UsuarioPolitico_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="EscritorioPolitico_Tb" Relationship="TurbaModel.FK_ESCRITOR_REFERENCE_USUARIOP" FromRole="UsuarioPolitico_Tb" ToRole="EscritorioPolitico_Tb" />
+    <NavigationProperty Name="GabinetePolitico_Tb" Relationship="TurbaModel.FK_GABINETE_REFERENCE_USUARIOP" FromRole="UsuarioPolitico_Tb" ToRole="GabinetePolitico_Tb" />
+    <NavigationProperty Name="PartidoPolitico_Tb" Relationship="TurbaModel.FK_USUARIOP_REFERENCE_PARTIDOP" FromRole="UsuarioPolitico_Tb" ToRole="PartidoPolitico_Tb" />
+    <NavigationProperty Name="RedeSocialPolitico_Tb" Relationship="TurbaModel.FK_REDESOCI_REFERENCE_USUARIOP" FromRole="UsuarioPolitico_Tb" ToRole="RedeSocialPolitico_Tb" />
+    <NavigationProperty Name="TelefonePolitico_Tb" Relationship="TurbaModel.FK_TELEFONE_REFERENCE_USUARIOP" FromRole="UsuarioPolitico_Tb" ToRole="TelefonePolitico_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_USUARIOP_REFERENCE_USUARIO_" FromRole="UsuarioPolitico_Tb" ToRole="Usuario_Tb" />
+    <Property Type="DateTime" Name="DtAlteracao" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioAlteracao" />
+    <Property Type="Int32" Name="IdPrefeitura" Nullable="false" />
+    <NavigationProperty Name="Prefeitura_Tb" Relationship="TurbaModel.FK_POLITICO_PREFEITURA" FromRole="UsuarioPolitico_Tb" ToRole="Prefeitura_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.FK_SOLICITACAO_POLITICO" FromRole="UsuarioPolitico_Tb" ToRole="Solicitacao_Tb" />
+    <Property Type="String" Name="DsUrlAmigavel" MaxLength="250" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Usuario_Tb_1" Relationship="TurbaModel.FK_USUARIOP_REF_USUARIO_ALT" FromRole="UsuarioPolitico_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb2" Relationship="TurbaModel.Fk_UsuarioPolitico_Acessor" FromRole="UsuarioPolitico_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="GruposEleitor_Tb" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOP" FromRole="UsuarioPolitico_Tb" ToRole="GruposEleitor_Tb" />
+    <NavigationProperty Name="UsuarioAtividade_Tb" Relationship="TurbaModel.UsuarioAtividade2PoliticoCriador" FromRole="UsuarioPolitico_Tb" ToRole="UsuarioAtividade_Tb" />
+  </EntityType>
+  <Association Name="FK_USUARIOP_REFERENCE_CIDADE_T">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdCidadeNatal" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ESCRITOR_REFERENCE_USUARIOP">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.EscritorioPolitico_Tb" Role="EscritorioPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="EscritorioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_GABINETE_REFERENCE_USUARIOP">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.GabinetePolitico_Tb" Role="GabinetePolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="GabinetePolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_USUARIOP_REFERENCE_PARTIDOP">
+    <End Type="TurbaModel.PartidoPolitico_Tb" Role="PartidoPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PartidoPolitico_Tb">
+        <PropertyRef Name="IdPartidoPolitico" />
+      </Principal>
+      <Dependent Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdPartidoPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REDESOCI_REFERENCE_USUARIOP">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.RedeSocialPolitico_Tb" Role="RedeSocialPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="RedeSocialPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TELEFONE_REFERENCE_USUARIOP">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.TelefonePolitico_Tb" Role="TelefonePolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="TelefonePolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_USUARIOP_REFERENCE_USUARIO_">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_POLITICO_PREFEITURA">
+    <End Type="TurbaModel.Prefeitura_Tb" Role="Prefeitura_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Prefeitura_Tb">
+        <PropertyRef Name="IdPrefeitura" />
+      </Principal>
+      <Dependent Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdPrefeitura" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SOLICITACAO_POLITICO">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DESTAQUE_TO_CIDADE">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Destaque_Tb" Role="Destaque_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Destaque_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_USUARIOP_REF_USUARIO_ALT">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioAlteracao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_UsuarioPolitico_Acessor">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuarioPoliticoAssessor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="Eleitor_Tb">
+    <Key>
+      <PropertyRef Name="IdEleitor" />
+    </Key>
+    <Property Type="Int32" Name="IdEleitor" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsEmail" Nullable="false" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtNascimento" Precision="3" />
+    <Property Type="String" Name="DsTelefone" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CdSexo" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="DsCep" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CdUF" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="Int32" Name="IdCidade" />
+    <Property Type="Int32" Name="IdBairro" />
+    <Property Type="String" Name="DsEndereco" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNumero" MaxLength="6" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsReferencia" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Bairro_Tb" Relationship="TurbaModel.FK_ELEITOR__REFERENCE_BAIRRO_T" FromRole="Eleitor_Tb" ToRole="Bairro_Tb" />
+    <NavigationProperty Name="Cidade_Tb" Relationship="TurbaModel.FK_ELEITOR__REFERENCE_CIDADE_T" FromRole="Eleitor_Tb" ToRole="Cidade_Tb" />
+    <NavigationProperty Name="UF_Tb" Relationship="TurbaModel.FK_ELEITOR__REFERENCE_UF_TB" FromRole="Eleitor_Tb" ToRole="UF_Tb" />
+    <Property Type="Int32" Name="IdGruposEleitor" />
+    <NavigationProperty Name="GruposEleitor_Tb" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOO" FromRole="Eleitor_Tb" ToRole="GruposEleitor_Tb" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.Fk_Solicitacao_DadosEleitor" FromRole="Eleitor_Tb" ToRole="Solicitacao_Tb" />
+  </EntityType>
+  <EntityType Name="GruposEleitor_Tb">
+    <Key>
+      <PropertyRef Name="IdGruposEleitor" />
+    </Key>
+    <Property Type="Int32" Name="IdGruposEleitor" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <Property Type="Int32" Name="IdUsuarioCriacao" Nullable="false" />
+    <Property Type="Int32" Name="IdUsuarioPolitico" Nullable="false" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIO_CRIACAO" FromRole="GruposEleitor_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOP" FromRole="GruposEleitor_Tb" ToRole="UsuarioPolitico_Tb" />
+    <NavigationProperty Name="GruposEleitor_Tb1" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOP2" FromRole="GruposEleitor_Tb" ToRole="GruposEleitor_Tb1" />
+    <NavigationProperty Name="GruposEleitor_Tb2" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOP2" FromRole="GruposEleitor_Tb1" ToRole="GruposEleitor_Tb" />
+    <NavigationProperty Name="Eleitor_Tb" Relationship="TurbaModel.FK_GRUPOSEL_REFERENCE_USUARIOO" FromRole="GruposEleitor_Tb" ToRole="Eleitor_Tb" />
+  </EntityType>
+  <Association Name="FK_ELEITOR__REFERENCE_BAIRRO_T">
+    <End Type="TurbaModel.Bairro_Tb" Role="Bairro_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Eleitor_Tb" Role="Eleitor_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Bairro_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Principal>
+      <Dependent Role="Eleitor_Tb">
+        <PropertyRef Name="IdBairro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ELEITOR__REFERENCE_CIDADE_T">
+    <End Type="TurbaModel.Cidade_Tb" Role="Cidade_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Eleitor_Tb" Role="Eleitor_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cidade_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Principal>
+      <Dependent Role="Eleitor_Tb">
+        <PropertyRef Name="IdCidade" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ELEITOR__REFERENCE_UF_TB">
+    <End Type="TurbaModel.UF_Tb" Role="UF_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Eleitor_Tb" Role="Eleitor_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UF_Tb">
+        <PropertyRef Name="CdUF" />
+      </Principal>
+      <Dependent Role="Eleitor_Tb">
+        <PropertyRef Name="CdUF" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_GRUPOSEL_REFERENCE_USUARIO_CRIACAO">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.GruposEleitor_Tb" Role="GruposEleitor_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="GruposEleitor_Tb">
+        <PropertyRef Name="IdUsuarioCriacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_GRUPOSEL_REFERENCE_USUARIOP">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.GruposEleitor_Tb" Role="GruposEleitor_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="GruposEleitor_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_GRUPOSEL_REFERENCE_USUARIOP2">
+    <End Type="TurbaModel.GruposEleitor_Tb" Role="GruposEleitor_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.GruposEleitor_Tb" Role="GruposEleitor_Tb1" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="GruposEleitor_Tb">
+        <PropertyRef Name="IdGruposEleitor" />
+      </Principal>
+      <Dependent Role="GruposEleitor_Tb1">
+        <PropertyRef Name="IdGruposEleitor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_GRUPOSEL_REFERENCE_USUARIOO">
+    <End Type="TurbaModel.GruposEleitor_Tb" Role="GruposEleitor_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Eleitor_Tb" Role="Eleitor_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="GruposEleitor_Tb">
+        <PropertyRef Name="IdGruposEleitor" />
+      </Principal>
+      <Dependent Role="Eleitor_Tb">
+        <PropertyRef Name="IdGruposEleitor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="UsuarioAtividade_Tb">
+    <Key>
+      <PropertyRef Name="IdUsuarioAtividade" />
+    </Key>
+    <Property Type="Int32" Name="IdUsuarioAtividade" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="Int32" Name="IdSolicitacao" Nullable="false" />
+    <Property Type="Int32" Name="IdUsuarioPoliticoCriacao" Nullable="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <Property Type="Int16" Name="FlStatusAtividade" Nullable="false" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.UsuarioAtividade2Atividade" FromRole="UsuarioAtividade_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.UsuarioAtividade2Uduario" FromRole="UsuarioAtividade_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="UsuarioPolitico_Tb" Relationship="TurbaModel.UsuarioAtividade2PoliticoCriador" FromRole="UsuarioAtividade_Tb" ToRole="UsuarioPolitico_Tb" />
+    <Property Type="String" Name="DsHashAtualizacao" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <Association Name="UsuarioAtividade2Atividade">
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioAtividade_Tb" Role="UsuarioAtividade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Solicitacao_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Principal>
+      <Dependent Role="UsuarioAtividade_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="UsuarioAtividade2Uduario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioAtividade_Tb" Role="UsuarioAtividade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="UsuarioAtividade_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="UsuarioAtividade2PoliticoCriador">
+    <End Type="TurbaModel.UsuarioPolitico_Tb" Role="UsuarioPolitico_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.UsuarioAtividade_Tb" Role="UsuarioAtividade_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UsuarioPolitico_Tb">
+        <PropertyRef Name="IdUsuarioPolitico" />
+      </Principal>
+      <Dependent Role="UsuarioAtividade_Tb">
+        <PropertyRef Name="IdUsuarioPoliticoCriacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="LogSms_Tb">
+    <Key>
+      <PropertyRef Name="IdLogSms" />
+    </Key>
+    <Property Type="Int32" Name="IdLogSms" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="String" Name="DsMensagem" Nullable="false" MaxLength="160" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <Property Type="String" Name="DsNomeDestinatario" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsNumeroDestino" Nullable="false" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtEnvio" Nullable="true" Precision="3" />
+    <Property Type="Boolean" Name="FlSmsEnviado" Nullable="false" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.Fk_LogSms_Usuario_Tb_IdUsuario" FromRole="LogSms_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="Fk_LogSms_Usuario_Tb_IdUsuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.LogSms_Tb" Role="LogSms_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="LogSms_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_Solicitacao_DadosEleitor">
+    <End Type="TurbaModel.Eleitor_Tb" Role="Eleitor_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Eleitor_Tb">
+        <PropertyRef Name="IdEleitor" />
+      </Principal>
+      <Dependent Role="Solicitacao_Tb">
+        <PropertyRef Name="IdEleitor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="AtividadeConviteExterno_Tb">
+    <Key>
+      <PropertyRef Name="IdAtividadeConviteExterno" />
+    </Key>
+    <Property Type="Int32" Name="IdAtividadeConviteExterno" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdSolicitacao" Nullable="false" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="60" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsEmail" Nullable="false" MaxLength="90" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtConvite" Nullable="false" Precision="3" />
+    <Property Type="Boolean" Name="FlConviteAceito" Nullable="true" />
+    <NavigationProperty Name="Solicitacao_Tb" Relationship="TurbaModel.Fk_AtividadeConvite_Solicitacao" FromRole="AtividadeConviteExterno_Tb" ToRole="Solicitacao_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.Fk_AtividadeConvite_Usuario" FromRole="AtividadeConviteExterno_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="Fk_AtividadeConvite_Solicitacao">
+    <End Type="TurbaModel.Solicitacao_Tb" Role="Solicitacao_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.AtividadeConviteExterno_Tb" Role="AtividadeConviteExterno_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Solicitacao_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Principal>
+      <Dependent Role="AtividadeConviteExterno_Tb">
+        <PropertyRef Name="IdSolicitacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_AtividadeConvite_Usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.AtividadeConviteExterno_Tb" Role="AtividadeConviteExterno_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="AtividadeConviteExterno_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="ConfigFacebook_Tb">
+    <Key>
+      <PropertyRef Name="IdConfigFacebook" />
+    </Key>
+    <Property Type="Int32" Name="IdConfigFacebook" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsLogin" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsSenha" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsCodeLogin" Nullable="false" MaxLength="400" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsState" Nullable="false" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsAccessToken" Nullable="false" MaxLength="300" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtValidade" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="ChatMensagem_Tb">
+    <Key>
+      <PropertyRef Name="IdChatMensagem" />
+    </Key>
+    <Property Type="Int32" Name="IdChatMensagem" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuarioDe" Nullable="false" />
+    <Property Type="Int32" Name="IdUsuarioPara" Nullable="false" />
+    <Property Type="String" Name="DsMensagem" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <Property Type="DateTime" Name="DtLeitura" Precision="3" />
+    <NavigationProperty Name="Usuario_Tb_De" Relationship="TurbaModel.Fk_ChatMensagem_UsuarioDe" FromRole="ChatMensagem_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="Usuario_Tb_Para" Relationship="TurbaModel.Fk_ChatMensagem_UsuarioPara" FromRole="ChatMensagem_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="Fk_ChatMensagem_UsuarioDe">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.ChatMensagem_Tb" Role="ChatMensagem_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="ChatMensagem_Tb">
+        <PropertyRef Name="IdUsuarioDe" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_ChatMensagem_UsuarioPara">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.ChatMensagem_Tb" Role="ChatMensagem_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="ChatMensagem_Tb">
+        <PropertyRef Name="IdUsuarioPara" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="FacebookPost_Tb">
+    <Key>
+      <PropertyRef Name="IdFacebookPost" />
+    </Key>
+    <Property Type="Int32" Name="IdFacebookPost" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="String" Name="DsMensagem" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCriacao" Precision="3" Nullable="false" />
+    <Property Type="Boolean" Name="FlPublicada" Nullable="false" />
+    <Property Type="String" Name="DsIdRetornoFacebook" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtPublicacao" Precision="3" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.Fk_FacebookPost_To_Usuario" FromRole="FacebookPost_Tb" ToRole="Usuario_Tb" />
+    <Property Type="String" Name="DsCaption" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsName" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsPicture" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsDescription" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsLink" MaxLength="550" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <Association Name="Fk_FacebookPost_To_Usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.FacebookPost_Tb" Role="FacebookPost_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="FacebookPost_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="LocalizacaoTrecho_Tb">
+    <Key>
+      <PropertyRef Name="IdLocalizacaoTrecho" />
+    </Key>
+    <Property Type="Int32" Name="IdLocalizacaoTrecho" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.FkLocalizacaoTrecho" FromRole="LocalizacaoTrecho_Tb" ToRole="Usuario_Tb" />
+    <NavigationProperty Name="LocalizacaoUsuario_Tb" Relationship="TurbaModel.FkLocalizacaoPontoTrecho" FromRole="LocalizacaoTrecho_Tb" ToRole="LocalizacaoUsuario_Tb" />
+  </EntityType>
+  <Association Name="FkLocalizacaoTrecho">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.LocalizacaoTrecho_Tb" Role="LocalizacaoTrecho_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="LocalizacaoTrecho_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="LocalizacaoUsuario_Tb">
+    <Key>
+      <PropertyRef Name="IdLocalizacaoUsuario" />
+    </Key>
+    <Property Type="Int32" Name="IdLocalizacaoUsuario" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="Int32" Name="IdUsuario" Nullable="false" />
+    <Property Type="String" Name="VrLatitude" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="VrLongitude" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <Property Type="Decimal" Name="VrAccuracy" Precision="8" Scale="0" />
+    <Property Type="Int32" Name="IdLocalizacaoTrecho" />
+    <NavigationProperty Name="LocalizacaoTrecho_Tb" Relationship="TurbaModel.FkLocalizacaoPontoTrecho" FromRole="LocalizacaoUsuario_Tb" ToRole="LocalizacaoTrecho_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.Fk_LocalizacaoUsuario_Usuario" FromRole="LocalizacaoUsuario_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="FkLocalizacaoPontoTrecho">
+    <End Type="TurbaModel.LocalizacaoTrecho_Tb" Role="LocalizacaoTrecho_Tb" Multiplicity="0..1" />
+    <End Type="TurbaModel.LocalizacaoUsuario_Tb" Role="LocalizacaoUsuario_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LocalizacaoTrecho_Tb">
+        <PropertyRef Name="IdLocalizacaoTrecho" />
+      </Principal>
+      <Dependent Role="LocalizacaoUsuario_Tb">
+        <PropertyRef Name="IdLocalizacaoTrecho" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Fk_LocalizacaoUsuario_Usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.LocalizacaoUsuario_Tb" Role="LocalizacaoUsuario_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="LocalizacaoUsuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="Treinamento_Tb">
+    <Key>
+      <PropertyRef Name="IdTreinamento" />
+    </Key>
+    <Property Type="Int32" Name="IdTreinamento" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="DateTime" Name="DtTreinamento" Nullable="false" Precision="0" />
+    <Property Type="Int32" Name="IdTreinamentoConfiguracaoHorario" Nullable="false" />
+    <Property Type="Int32" Name="IdUsuarioCriacao" Nullable="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <NavigationProperty Name="TreinamentoParticipante_Tb" Relationship="TurbaModel.fk_participante_treinamento" FromRole="Treinamento_Tb" ToRole="TreinamentoParticipante_Tb" />
+    <NavigationProperty Name="TreinamentoConfiguracaoHorario_Tb" Relationship="TurbaModel.fk_treinamento_horario" FromRole="Treinamento_Tb" ToRole="TreinamentoConfiguracaoHorario_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.fk_treinamento_usuario" FromRole="Treinamento_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <EntityType Name="TreinamentoConfiguracaoHorario_Tb">
+    <Key>
+      <PropertyRef Name="IdTreinamentoConfiguracaoHorario" />
+    </Key>
+    <Property Type="Int32" Name="IdTreinamentoConfiguracaoHorario" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsHora" Nullable="false" MaxLength="6" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Treinamento_Tb" Relationship="TurbaModel.fk_treinamento_horario" FromRole="TreinamentoConfiguracaoHorario_Tb" ToRole="Treinamento_Tb" />
+    <Property Type="Boolean" Name="FlAtivo" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TreinamentoParticipante_Tb">
+    <Key>
+      <PropertyRef Name="IdTreinamentoParticipante" />
+    </Key>
+    <Property Type="Int32" Name="IdTreinamentoParticipante" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsNome" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DsEmail" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="IdTreinamento" Nullable="false" />
+    <Property Type="Int32" Name="IdUsuarioCriacao" Nullable="false" />
+    <Property Type="DateTime" Name="DtCriacao" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Treinamento_Tb" Relationship="TurbaModel.fk_participante_treinamento" FromRole="TreinamentoParticipante_Tb" ToRole="Treinamento_Tb" />
+    <NavigationProperty Name="Usuario_Tb" Relationship="TurbaModel.fk_participante_usuario" FromRole="TreinamentoParticipante_Tb" ToRole="Usuario_Tb" />
+  </EntityType>
+  <Association Name="fk_participante_treinamento">
+    <End Type="TurbaModel.Treinamento_Tb" Role="Treinamento_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.TreinamentoParticipante_Tb" Role="TreinamentoParticipante_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Treinamento_Tb">
+        <PropertyRef Name="IdTreinamento" />
+      </Principal>
+      <Dependent Role="TreinamentoParticipante_Tb">
+        <PropertyRef Name="IdTreinamento" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="fk_treinamento_horario">
+    <End Type="TurbaModel.TreinamentoConfiguracaoHorario_Tb" Role="TreinamentoConfiguracaoHorario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Treinamento_Tb" Role="Treinamento_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TreinamentoConfiguracaoHorario_Tb">
+        <PropertyRef Name="IdTreinamentoConfiguracaoHorario" />
+      </Principal>
+      <Dependent Role="Treinamento_Tb">
+        <PropertyRef Name="IdTreinamentoConfiguracaoHorario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="fk_treinamento_usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.Treinamento_Tb" Role="Treinamento_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="Treinamento_Tb">
+        <PropertyRef Name="IdUsuarioCriacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="fk_participante_usuario">
+    <End Type="TurbaModel.Usuario_Tb" Role="Usuario_Tb" Multiplicity="1" />
+    <End Type="TurbaModel.TreinamentoParticipante_Tb" Role="TreinamentoParticipante_Tb" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Usuario_Tb">
+        <PropertyRef Name="IdUsuario" />
+      </Principal>
+      <Dependent Role="TreinamentoParticipante_Tb">
+        <PropertyRef Name="IdUsuarioCriacao" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="Feriado_Tb">
+    <Key>
+      <PropertyRef Name="IdFeriado" />
+    </Key>
+    <Property Type="Int32" Name="IdFeriado" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="DsFeriado" MaxLength="75" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DtFeriado" Nullable="false" Precision="0" />
+    <Property Type="Boolean" Name="FlComercial" Nullable="false" />
+  </EntityType>
+</Schema>

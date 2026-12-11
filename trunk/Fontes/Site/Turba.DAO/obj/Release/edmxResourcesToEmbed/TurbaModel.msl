@@ -1,0 +1,632 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="TurbaModelStoreContainer" CdmEntityContainer="TurbaEntities">
+    <EntitySetMapping Name="Bairro_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Bairro_Tb">
+        <MappingFragment StoreEntitySet="Bairro_Tb">
+          <ScalarProperty Name="DsEmailRepresentanteLegal" ColumnName="DsEmailRepresentanteLegal" />
+          <ScalarProperty Name="DsNomeRepresentanteLegal" ColumnName="DsNomeRepresentanteLegal" />
+          <ScalarProperty Name="DsTelefoneRepresentanteLegal" ColumnName="DsTelefoneRepresentanteLegal" />
+          <ScalarProperty Name="IdUsuarioDesativacao" ColumnName="IdUsuarioDesativacao" />
+          <ScalarProperty Name="DtDesativacao" ColumnName="DtDesativacao" />
+          <ScalarProperty Name="IdUsuarioAlteracao" ColumnName="IdUsuarioAlteracao" />
+          <ScalarProperty Name="DtAlteracao" ColumnName="DtAlteracao" />
+          <ScalarProperty Name="IdUsuarioCadastro" ColumnName="IdUsuarioCadastro" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="DsApelido" ColumnName="DsApelido" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="IdBairro" ColumnName="IdBairro" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CachePagina_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.CachePagina_Tb">
+        <MappingFragment StoreEntitySet="CachePagina_Tb">
+          <ScalarProperty Name="DsPathVirtualRelativo" ColumnName="DsPathVirtualRelativo" />
+          <ScalarProperty Name="IdCachePagina" ColumnName="IdCachePagina" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CachePaginaQuerystring_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.CachePaginaQuerystring_Tb">
+        <MappingFragment StoreEntitySet="CachePaginaQuerystring_Tb">
+          <ScalarProperty Name="FlGerar" ColumnName="FlGerar" />
+          <ScalarProperty Name="DtUltimaCriacao" ColumnName="DtUltimaCriacao" />
+          <ScalarProperty Name="DsQuerystring" ColumnName="DsQuerystring" />
+          <ScalarProperty Name="IdCachePagina" ColumnName="IdCachePagina" />
+          <ScalarProperty Name="IdCachePaginaQuerystring" ColumnName="IdCachePaginaQuerystring" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Cidade_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Cidade_Tb">
+        <MappingFragment StoreEntitySet="Cidade_Tb">
+          <ScalarProperty Name="FlCidadeAtivada" ColumnName="FlCidadeAtivada" />
+          <ScalarProperty Name="VrZoom" ColumnName="VrZoom" />
+          <ScalarProperty Name="VrLongitude" ColumnName="VrLongitude" />
+          <ScalarProperty Name="VrLatitude" ColumnName="VrLatitude" />
+          <ScalarProperty Name="IdUsuarioDesativacao" ColumnName="IdUsuarioDesativacao" />
+          <ScalarProperty Name="DtDesativacao" ColumnName="DtDesativacao" />
+          <ScalarProperty Name="IdUsuarioAlteracao" ColumnName="IdUsuarioAlteracao" />
+          <ScalarProperty Name="DtAlteracao" ColumnName="DtAlteracao" />
+          <ScalarProperty Name="IdUsuarioCadastro" ColumnName="IdUsuarioCadastro" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="DsAbreviacao" ColumnName="DsAbreviacao" />
+          <ScalarProperty Name="CdUF" ColumnName="CdUF" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ConfigYoutube_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.ConfigYoutube_Tb">
+        <MappingFragment StoreEntitySet="ConfigYoutube_Tb">
+          <ScalarProperty Name="DtUltimoAcesso" ColumnName="DtUltimoAcesso" />
+          <ScalarProperty Name="DsAccessToken" ColumnName="DsAccessToken" />
+          <ScalarProperty Name="DsRefreshToken" ColumnName="DsRefreshToken" />
+          <ScalarProperty Name="DsAccessCode" ColumnName="DsAccessCode" />
+          <ScalarProperty Name="IdConfigYoutube" ColumnName="IdConfigYoutube" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Contato_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Contato_Tb">
+        <MappingFragment StoreEntitySet="Contato_Tb">
+          <ScalarProperty Name="DsAssunto" ColumnName="DsAssunto" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="DsMensagem" ColumnName="DsMensagem" />
+          <ScalarProperty Name="DsTelefone" ColumnName="DsTelefone" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="DsEmail" ColumnName="DsEmail" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdContato" ColumnName="IdContato" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Destaque_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Destaque_Tb">
+        <MappingFragment StoreEntitySet="Destaque_Tb">
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="DsPathImagem" ColumnName="DsPathImagem" />
+          <ScalarProperty Name="DtSaida" ColumnName="DtSaida" />
+          <ScalarProperty Name="DtEntrada" ColumnName="DtEntrada" />
+          <ScalarProperty Name="DsLink" ColumnName="DsLink" />
+          <ScalarProperty Name="DsTitulo" ColumnName="DsTitulo" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="IdUsuarioCadastro" ColumnName="IdUsuarioCadastro" />
+          <ScalarProperty Name="IdDestaque" ColumnName="IdDestaque" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ImagemNoticia_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.ImagemNoticia_Tb">
+        <MappingFragment StoreEntitySet="ImagemNoticia_Tb">
+          <ScalarProperty Name="NrOrdemImagem" ColumnName="NrOrdemImagem" />
+          <ScalarProperty Name="DsRelease" ColumnName="DsRelease" />
+          <ScalarProperty Name="DsPathImagem" ColumnName="DsPathImagem" />
+          <ScalarProperty Name="IdNoticia" ColumnName="IdNoticia" />
+          <ScalarProperty Name="IdImagemNoticia" ColumnName="IdImagemNoticia" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LogException_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.LogException_Tb">
+        <MappingFragment StoreEntitySet="LogException_Tb">
+          <ScalarProperty Name="DsForms" ColumnName="DsForms" />
+          <ScalarProperty Name="DsQueryString" ColumnName="DsQueryString" />
+          <ScalarProperty Name="DsCache" ColumnName="DsCache" />
+          <ScalarProperty Name="DsSessionState" ColumnName="DsSessionState" />
+          <ScalarProperty Name="DsServerVariables" ColumnName="DsServerVariables" />
+          <ScalarProperty Name="DsStackTrace" ColumnName="DsStackTrace" />
+          <ScalarProperty Name="DsTarget" ColumnName="DsTarget" />
+          <ScalarProperty Name="DsSouce" ColumnName="DsSouce" />
+          <ScalarProperty Name="DsInnerException" ColumnName="DsInnerException" />
+          <ScalarProperty Name="DtException" ColumnName="DtException" />
+          <ScalarProperty Name="DsTipoException" ColumnName="DsTipoException" />
+          <ScalarProperty Name="DsMensagem" ColumnName="DsMensagem" />
+          <ScalarProperty Name="IdLogException" ColumnName="IdLogException" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Noticia_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Noticia_Tb">
+        <MappingFragment StoreEntitySet="Noticia_Tb">
+          <ScalarProperty Name="DsUrlExterna" ColumnName="DsUrlExterna" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="DtNoticia" ColumnName="DtNoticia" />
+          <ScalarProperty Name="DsUrlAmigavel" ColumnName="DsUrlAmigavel" />
+          <ScalarProperty Name="DsAutor" ColumnName="DsAutor" />
+          <ScalarProperty Name="DsNoticia" ColumnName="DsNoticia" />
+          <ScalarProperty Name="DsRelease" ColumnName="DsRelease" />
+          <ScalarProperty Name="DsTituloNoticia" ColumnName="DsTituloNoticia" />
+          <ScalarProperty Name="IdUsuarioCadastro" ColumnName="IdUsuarioCadastro" />
+          <ScalarProperty Name="IdNoticia" ColumnName="IdNoticia" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Prefeitura_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Prefeitura_Tb">
+        <MappingFragment StoreEntitySet="Prefeitura_Tb">
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="IdPrefeitura" ColumnName="IdPrefeitura" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Segmento_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Segmento_Tb">
+        <MappingFragment StoreEntitySet="Segmento_Tb">
+          <ScalarProperty Name="DsIconeMapa" ColumnName="DsIconeMapa" />
+          <ScalarProperty Name="FlTipoSegmento" ColumnName="FlTipoSegmento" />
+          <ScalarProperty Name="DsIcone" ColumnName="DsIcone" />
+          <ScalarProperty Name="DsSegmento" ColumnName="DsSegmento" />
+          <ScalarProperty Name="IdSegmento" ColumnName="IdSegmento" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Solicitacao_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Solicitacao_Tb">
+        <MappingFragment StoreEntitySet="Solicitacao_Tb">
+          <ScalarProperty Name="IdEleitor" ColumnName="IdEleitor" />
+          <ScalarProperty Name="DsCor" ColumnName="DsCor" />
+          <ScalarProperty Name="DataTermino" ColumnName="DataTermino" />
+          <ScalarProperty Name="DataInicio" ColumnName="DataInicio" />
+          <ScalarProperty Name="FlTipoSolicitacao" ColumnName="FlTipoSolicitacao" />
+          <ScalarProperty Name="FlPublicadoFacebook" ColumnName="FlPublicadoFacebook" />
+          <ScalarProperty Name="DsMotivoApoio" ColumnName="DsMotivoApoio" />
+          <ScalarProperty Name="DsHashPolitico" ColumnName="DsHashPolitico" />
+          <ScalarProperty Name="FlEnviadoPolitico" ColumnName="FlEnviadoPolitico" />
+          <ScalarProperty Name="DtApoioPolitico" ColumnName="DtApoioPolitico" />
+          <ScalarProperty Name="FlApoioPolitico" ColumnName="FlApoioPolitico" />
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+          <ScalarProperty Name="FlEnviadoUsuario" ColumnName="FlEnviadoUsuario" />
+          <ScalarProperty Name="FlEnviadoPrefeitura" ColumnName="FlEnviadoPrefeitura" />
+          <ScalarProperty Name="QtLikes" ColumnName="QtLikes" />
+          <ScalarProperty Name="IdUsuarioCancelamento" ColumnName="IdUsuarioCancelamento" />
+          <ScalarProperty Name="DtCancelamento" ColumnName="DtCancelamento" />
+          <ScalarProperty Name="DsMotivoCancelamento" ColumnName="DsMotivoCancelamento" />
+          <ScalarProperty Name="DtReportada" ColumnName="DtReportada" />
+          <ScalarProperty Name="FlReportada" ColumnName="FlReportada" />
+          <ScalarProperty Name="DsHashRespostaPrefeitura" ColumnName="DsHashRespostaPrefeitura" />
+          <ScalarProperty Name="DsHashAvaliacaoUsuario" ColumnName="DsHashAvaliacaoUsuario" />
+          <ScalarProperty Name="DsComentarioNota" ColumnName="DsComentarioNota" />
+          <ScalarProperty Name="VrNota" ColumnName="VrNota" />
+          <ScalarProperty Name="DsRespostaSolicitacao" ColumnName="DsRespostaSolicitacao" />
+          <ScalarProperty Name="DtResolucao" ColumnName="DtResolucao" />
+          <ScalarProperty Name="DsSolicitacao" ColumnName="DsSolicitacao" />
+          <ScalarProperty Name="FlSolicitacaoAprovada" ColumnName="FlSolicitacaoAprovada" />
+          <ScalarProperty Name="DtUltimaInteracao" ColumnName="DtUltimaInteracao" />
+          <ScalarProperty Name="QtApoioNegativo" ColumnName="QtApoioNegativo" />
+          <ScalarProperty Name="QtApoioPositivo" ColumnName="QtApoioPositivo" />
+          <ScalarProperty Name="VrLongitude" ColumnName="VrLongitude" />
+          <ScalarProperty Name="VrLatitude" ColumnName="VrLatitude" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="DsUrlAmigavel" ColumnName="DsUrlAmigavel" />
+          <ScalarProperty Name="DsComplemento" ColumnName="DsComplemento" />
+          <ScalarProperty Name="NrLogradouro" ColumnName="NrLogradouro" />
+          <ScalarProperty Name="DsLogradouro" ColumnName="DsLogradouro" />
+          <ScalarProperty Name="CdCep" ColumnName="CdCep" />
+          <ScalarProperty Name="DsTituloSolicitacao" ColumnName="DsTituloSolicitacao" />
+          <ScalarProperty Name="IdStatusSolicitacao" ColumnName="IdStatusSolicitacao" />
+          <ScalarProperty Name="IdUsuarioSolicitante" ColumnName="IdUsuarioSolicitante" />
+          <ScalarProperty Name="IdTipoSolicitacao" ColumnName="IdTipoSolicitacao" />
+          <ScalarProperty Name="CdUF" ColumnName="CdUF" />
+          <ScalarProperty Name="IdBairro" ColumnName="IdBairro" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="IdSolicitacao" ColumnName="IdSolicitacao" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SolicitacaoAnexo_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.SolicitacaoAnexo_Tb">
+        <MappingFragment StoreEntitySet="SolicitacaoAnexo_Tb">
+          <ScalarProperty Name="VrTamanhoArquivo" ColumnName="VrTamanhoArquivo" />
+          <ScalarProperty Name="DsExtensaoArquivo" ColumnName="DsExtensaoArquivo" />
+          <ScalarProperty Name="FlTipoAnexo" ColumnName="FlTipoAnexo" />
+          <ScalarProperty Name="DsPath" ColumnName="DsPath" />
+          <ScalarProperty Name="DsTitulo" ColumnName="DsTitulo" />
+          <ScalarProperty Name="IdSolicitacaoInteracao" ColumnName="IdSolicitacaoInteracao" />
+          <ScalarProperty Name="IdSolicitacaoAnexo" ColumnName="IdSolicitacaoAnexo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SolicitacaoApoio_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.SolicitacaoApoio_Tb">
+        <MappingFragment StoreEntitySet="SolicitacaoApoio_Tb">
+          <ScalarProperty Name="FlApoio" ColumnName="FlApoio" />
+          <ScalarProperty Name="IdSolicitacao" ColumnName="IdSolicitacao" />
+          <ScalarProperty Name="IdUsuarioApoiante" ColumnName="IdUsuarioApoiante" />
+          <ScalarProperty Name="IdSolicitacaoApoio" ColumnName="IdSolicitacaoApoio" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SolicitacaoInteracao_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.SolicitacaoInteracao_Tb">
+        <MappingFragment StoreEntitySet="SolicitacaoInteracao_Tb">
+          <ScalarProperty Name="DsInteracao" ColumnName="DsInteracao" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="DsHistorico" ColumnName="DsHistorico" />
+          <ScalarProperty Name="IdStatusSolicitacaoAtual" ColumnName="IdStatusSolicitacaoAtual" />
+          <ScalarProperty Name="IdStatusSolicitacaoAnterior" ColumnName="IdStatusSolicitacaoAnterior" />
+          <ScalarProperty Name="IdUsuarioInteracao" ColumnName="IdUsuarioInteracao" />
+          <ScalarProperty Name="IdSolicitacao" ColumnName="IdSolicitacao" />
+          <ScalarProperty Name="IdSolicitacaoInteracao" ColumnName="IdSolicitacaoInteracao" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="StatusSolicitacao_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.StatusSolicitacao_Tb">
+        <MappingFragment StoreEntitySet="StatusSolicitacao_Tb">
+          <ScalarProperty Name="DsStatusSolicitacao" ColumnName="DsStatusSolicitacao" />
+          <ScalarProperty Name="IdStatusSolicitacao" ColumnName="IdStatusSolicitacao" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TipoSolicitacao_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.TipoSolicitacao_Tb">
+        <MappingFragment StoreEntitySet="TipoSolicitacao_Tb">
+          <ScalarProperty Name="DsTipoSolicitacao" ColumnName="DsTipoSolicitacao" />
+          <ScalarProperty Name="IdSegmento" ColumnName="IdSegmento" />
+          <ScalarProperty Name="IdTipoSolicitacao" ColumnName="IdTipoSolicitacao" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UF_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.UF_Tb">
+        <MappingFragment StoreEntitySet="UF_Tb">
+          <ScalarProperty Name="VrLongitude" ColumnName="VrLongitude" />
+          <ScalarProperty Name="VrLatitude" ColumnName="VrLatitude" />
+          <ScalarProperty Name="DsUF" ColumnName="DsUF" />
+          <ScalarProperty Name="CdUF" ColumnName="CdUF" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Usuario_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Usuario_Tb">
+        <MappingFragment StoreEntitySet="Usuario_Tb">
+          <ScalarProperty Name="DtExpiracaoLoginMobile" ColumnName="DtExpiracaoLoginMobile" />
+          <ScalarProperty Name="DsHashMobile" ColumnName="DsHashMobile" />
+          <ScalarProperty Name="FlPermiteLocalizacao" ColumnName="FlPermiteLocalizacao" />
+          <ScalarProperty Name="VrLongitude" ColumnName="VrLongitude" />
+          <ScalarProperty Name="VrLatitude" ColumnName="VrLatitude" />
+          <ScalarProperty Name="IdUsuarioPoliticoAssessor" ColumnName="IdUsuarioPoliticoAssessor" />
+          <ScalarProperty Name="DsUrlAmigavel" ColumnName="DsUrlAmigavel" />
+          <ScalarProperty Name="CdSexo" ColumnName="CdSexo" />
+          <ScalarProperty Name="DtAlteracaoEmail" ColumnName="DtAlteracaoEmail" />
+          <ScalarProperty Name="DsTokenAlteracaoEmail" ColumnName="DsTokenAlteracaoEmail" />
+          <ScalarProperty Name="DsEmailAlteracao" ColumnName="DsEmailAlteracao" />
+          <ScalarProperty Name="DtUltimoEnvioAreaInteresse" ColumnName="DtUltimoEnvioAreaInteresse" />
+          <ScalarProperty Name="DtProximoEnvioAreaInteresse" ColumnName="DtProximoEnvioAreaInteresse" />
+          <ScalarProperty Name="FlTipoUsuario" ColumnName="FlTipoUsuario" />
+          <ScalarProperty Name="DtExpiracaoAcesso" ColumnName="DtExpiracaoAcesso" />
+          <ScalarProperty Name="FlEmailConfirmado" ColumnName="FlEmailConfirmado" />
+          <ScalarProperty Name="DsHashConfirmacaoEmail" ColumnName="DsHashConfirmacaoEmail" />
+          <ScalarProperty Name="DsHash" ColumnName="DsHash" />
+          <ScalarProperty Name="FlTipoLogin" ColumnName="FlTipoLogin" />
+          <ScalarProperty Name="FlRecebimentoNewsletter" ColumnName="FlRecebimentoNewsletter" />
+          <ScalarProperty Name="FlAceiteRegulamento" ColumnName="FlAceiteRegulamento" />
+          <ScalarProperty Name="FlPeriodicidadeEnvioEmail" ColumnName="FlPeriodicidadeEnvioEmail" />
+          <ScalarProperty Name="FlReceberEmailInteresse" ColumnName="FlReceberEmailInteresse" />
+          <ScalarProperty Name="DsApelido" ColumnName="DsApelido" />
+          <ScalarProperty Name="FlFormularioPreenchido" ColumnName="FlFormularioPreenchido" />
+          <ScalarProperty Name="DsPathImagem" ColumnName="DsPathImagem" />
+          <ScalarProperty Name="CdUF" ColumnName="CdUF" />
+          <ScalarProperty Name="DsCidade" ColumnName="DsCidade" />
+          <ScalarProperty Name="DsBairro" ColumnName="DsBairro" />
+          <ScalarProperty Name="DsComplemento" ColumnName="DsComplemento" />
+          <ScalarProperty Name="NrCep" ColumnName="NrCep" />
+          <ScalarProperty Name="NrLogradouro" ColumnName="NrLogradouro" />
+          <ScalarProperty Name="DsLogradouro" ColumnName="DsLogradouro" />
+          <ScalarProperty Name="DsTelefone" ColumnName="DsTelefone" />
+          <ScalarProperty Name="DtNascimento" ColumnName="DtNascimento" />
+          <ScalarProperty Name="NrRG" ColumnName="NrRG" />
+          <ScalarProperty Name="IdUsuarioDesativacao" ColumnName="IdUsuarioDesativacao" />
+          <ScalarProperty Name="DtDesativacao" ColumnName="DtDesativacao" />
+          <ScalarProperty Name="IdUsuarioAlteracao" ColumnName="IdUsuarioAlteracao" />
+          <ScalarProperty Name="DtAlteracao" ColumnName="DtAlteracao" />
+          <ScalarProperty Name="IdUsuarioCadastro" ColumnName="IdUsuarioCadastro" />
+          <ScalarProperty Name="DtCadastro" ColumnName="DtCadastro" />
+          <ScalarProperty Name="FlForcarAlterarSenha" ColumnName="FlForcarAlterarSenha" />
+          <ScalarProperty Name="DtUltimoAcesso" ColumnName="DtUltimoAcesso" />
+          <ScalarProperty Name="QtAcesso" ColumnName="QtAcesso" />
+          <ScalarProperty Name="DtUltimaAlteracaoSenha" ColumnName="DtUltimaAlteracaoSenha" />
+          <ScalarProperty Name="IdGoogleAccount" ColumnName="IdGoogleAccount" />
+          <ScalarProperty Name="DsTokenAutenticacao" ColumnName="DsTokenAutenticacao" />
+          <ScalarProperty Name="IdFacebook" ColumnName="IdFacebook" />
+          <ScalarProperty Name="DsSenha" ColumnName="DsSenha" />
+          <ScalarProperty Name="DsEmail" ColumnName="DsEmail" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="NrCPF" ColumnName="NrCPF" />
+          <ScalarProperty Name="IdBairro" ColumnName="IdBairro" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsuarioPrefeitura_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.UsuarioPrefeitura_Tb">
+        <MappingFragment StoreEntitySet="UsuarioPrefeitura_Tb">
+          <ScalarProperty Name="IdPrefeitura" ColumnName="IdPrefeitura" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdUsuarioPrefeitura" ColumnName="IdUsuarioPrefeitura" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SolicitacaoLogIp_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.SolicitacaoLogIp_Tb">
+        <MappingFragment StoreEntitySet="SolicitacaoLogIp_Tb">
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="DsIp" ColumnName="DsIp" />
+          <ScalarProperty Name="IdStatusLog" ColumnName="IdStatusLog" />
+          <ScalarProperty Name="IdSolicitacao" ColumnName="IdSolicitacao" />
+          <ScalarProperty Name="IdLogSolicitacao" ColumnName="IdLogSolicitacao" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="StatusLogSolicitacao_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.StatusLogSolicitacao_Tb">
+        <MappingFragment StoreEntitySet="StatusLogSolicitacao_Tb">
+          <ScalarProperty Name="DsStatusLog" ColumnName="DsStatusLog" />
+          <ScalarProperty Name="IdStatusLog" ColumnName="IdStatusLog" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AreaInteresse_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.AreaInteresse_Tb">
+        <MappingFragment StoreEntitySet="AreaInteresse_Tb">
+          <ScalarProperty Name="IdSegmento" ColumnName="IdSegmento" />
+          <ScalarProperty Name="IdTipoSolicitacao" ColumnName="IdTipoSolicitacao" />
+          <ScalarProperty Name="CdUF" ColumnName="CdUF" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="IdBairro" ColumnName="IdBairro" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdAreaInteresse" ColumnName="IdAreaInteresse" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EscritorioPolitico_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.EscritorioPolitico_Tb">
+        <MappingFragment StoreEntitySet="EscritorioPolitico_Tb">
+          <ScalarProperty Name="FlEscritorioPrincipal" ColumnName="FlEscritorioPrincipal" />
+          <ScalarProperty Name="DsEndereco" ColumnName="DsEndereco" />
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+          <ScalarProperty Name="IdEscritorioPolitico" ColumnName="IdEscritorioPolitico" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GabinetePolitico_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.GabinetePolitico_Tb">
+        <MappingFragment StoreEntitySet="GabinetePolitico_Tb">
+          <ScalarProperty Name="DsEndereco" ColumnName="DsEndereco" />
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+          <ScalarProperty Name="IdGabinetePolitico" ColumnName="IdGabinetePolitico" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PartidoPolitico_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.PartidoPolitico_Tb">
+        <MappingFragment StoreEntitySet="PartidoPolitico_Tb">
+          <ScalarProperty Name="DsSigla" ColumnName="DsSigla" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdPartidoPolitico" ColumnName="IdPartidoPolitico" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="RedeSocialPolitico_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.RedeSocialPolitico_Tb">
+        <MappingFragment StoreEntitySet="RedeSocialPolitico_Tb">
+          <ScalarProperty Name="FlTipoRedeSocial" ColumnName="FlTipoRedeSocial" />
+          <ScalarProperty Name="DsUrlPerfil" ColumnName="DsUrlPerfil" />
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+          <ScalarProperty Name="IdRedeSocialPolitico" ColumnName="IdRedeSocialPolitico" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TelefonePolitico_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.TelefonePolitico_Tb">
+        <MappingFragment StoreEntitySet="TelefonePolitico_Tb">
+          <ScalarProperty Name="FlTipoTelefone" ColumnName="FlTipoTelefone" />
+          <ScalarProperty Name="NrTelefone" ColumnName="NrTelefone" />
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+          <ScalarProperty Name="IdTelefonePolitico" ColumnName="IdTelefonePolitico" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsuarioPolitico_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.UsuarioPolitico_Tb">
+        <MappingFragment StoreEntitySet="UsuarioPolitico_Tb">
+          <ScalarProperty Name="DsUrlAmigavel" ColumnName="DsUrlAmigavel" />
+          <ScalarProperty Name="IdPrefeitura" ColumnName="IdPrefeitura" />
+          <ScalarProperty Name="IdUsuarioAlteracao" ColumnName="IdUsuarioAlteracao" />
+          <ScalarProperty Name="DtAlteracao" ColumnName="DtAlteracao" />
+          <ScalarProperty Name="IdCidadeNatal" ColumnName="IdCidadeNatal" />
+          <ScalarProperty Name="DsSitePessoal" ColumnName="DsSitePessoal" />
+          <ScalarProperty Name="FlTipoPolitico" ColumnName="FlTipoPolitico" />
+          <ScalarProperty Name="IdPartidoPolitico" ColumnName="IdPartidoPolitico" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Eleitor_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Eleitor_Tb">
+        <MappingFragment StoreEntitySet="Eleitor_Tb">
+          <ScalarProperty Name="IdGruposEleitor" ColumnName="IdGruposEleitor" />
+          <ScalarProperty Name="DsReferencia" ColumnName="DsReferencia" />
+          <ScalarProperty Name="DsNumero" ColumnName="DsNumero" />
+          <ScalarProperty Name="DsEndereco" ColumnName="DsEndereco" />
+          <ScalarProperty Name="IdBairro" ColumnName="IdBairro" />
+          <ScalarProperty Name="IdCidade" ColumnName="IdCidade" />
+          <ScalarProperty Name="CdUF" ColumnName="CdUF" />
+          <ScalarProperty Name="DsCep" ColumnName="DsCep" />
+          <ScalarProperty Name="CdSexo" ColumnName="CdSexo" />
+          <ScalarProperty Name="DsTelefone" ColumnName="DsTelefone" />
+          <ScalarProperty Name="DtNascimento" ColumnName="DtNascimento" />
+          <ScalarProperty Name="DsEmail" ColumnName="DsEmail" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdEleitor" ColumnName="IdEleitor" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GruposEleitor_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.GruposEleitor_Tb">
+        <MappingFragment StoreEntitySet="GruposEleitor_Tb">
+          <ScalarProperty Name="IdUsuarioPolitico" ColumnName="IdUsuarioPolitico" />
+          <ScalarProperty Name="IdUsuarioCriacao" ColumnName="IdUsuarioCriacao" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdGruposEleitor" ColumnName="IdGruposEleitor" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UsuarioAtividade_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.UsuarioAtividade_Tb">
+        <MappingFragment StoreEntitySet="UsuarioAtividade_Tb">
+          <ScalarProperty Name="DsHashAtualizacao" ColumnName="DsHashAtualizacao" />
+          <ScalarProperty Name="FlStatusAtividade" ColumnName="FlStatusAtividade" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="IdUsuarioPoliticoCriacao" ColumnName="IdUsuarioPoliticoCriacao" />
+          <ScalarProperty Name="IdSolicitacao" ColumnName="IdSolicitacao" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdUsuarioAtividade" ColumnName="IdUsuarioAtividade" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LogSms_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.LogSms_Tb">
+        <MappingFragment StoreEntitySet="LogSms_Tb">
+          <ScalarProperty Name="FlSmsEnviado" ColumnName="FlSmsEnviado" />
+          <ScalarProperty Name="DtEnvio" ColumnName="DtEnvio" />
+          <ScalarProperty Name="DsNumeroDestino" ColumnName="DsNumeroDestino" />
+          <ScalarProperty Name="DsNomeDestinatario" ColumnName="DsNomeDestinatario" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="DsMensagem" ColumnName="DsMensagem" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdLogSms" ColumnName="IdLogSms" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AtividadeConviteExterno_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.AtividadeConviteExterno_Tb">
+        <MappingFragment StoreEntitySet="AtividadeConviteExterno_Tb">
+          <ScalarProperty Name="FlConviteAceito" ColumnName="FlConviteAceito" />
+          <ScalarProperty Name="DtConvite" ColumnName="DtConvite" />
+          <ScalarProperty Name="DsEmail" ColumnName="DsEmail" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdSolicitacao" ColumnName="IdSolicitacao" />
+          <ScalarProperty Name="IdAtividadeConviteExterno" ColumnName="IdAtividadeConviteExterno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ConfigFacebook_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.ConfigFacebook_Tb">
+        <MappingFragment StoreEntitySet="ConfigFacebook_Tb">
+          <ScalarProperty Name="DtValidade" ColumnName="DtValidade" />
+          <ScalarProperty Name="DsAccessToken" ColumnName="DsAccessToken" />
+          <ScalarProperty Name="DsState" ColumnName="DsState" />
+          <ScalarProperty Name="DsCodeLogin" ColumnName="DsCodeLogin" />
+          <ScalarProperty Name="DsSenha" ColumnName="DsSenha" />
+          <ScalarProperty Name="DsLogin" ColumnName="DsLogin" />
+          <ScalarProperty Name="IdConfigFacebook" ColumnName="IdConfigFacebook" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ChatMensagem_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.ChatMensagem_Tb">
+        <MappingFragment StoreEntitySet="ChatMensagem_Tb">
+          <ScalarProperty Name="DtLeitura" ColumnName="DtLeitura" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="DsMensagem" ColumnName="DsMensagem" />
+          <ScalarProperty Name="IdUsuarioPara" ColumnName="IdUsuarioPara" />
+          <ScalarProperty Name="IdUsuarioDe" ColumnName="IdUsuarioDe" />
+          <ScalarProperty Name="IdChatMensagem" ColumnName="IdChatMensagem" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="FacebookPost_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.FacebookPost_Tb">
+        <MappingFragment StoreEntitySet="FacebookPost_Tb">
+          <ScalarProperty Name="DsLink" ColumnName="DsLink" />
+          <ScalarProperty Name="DsDescription" ColumnName="DsDescription" />
+          <ScalarProperty Name="DsPicture" ColumnName="DsPicture" />
+          <ScalarProperty Name="DsName" ColumnName="DsName" />
+          <ScalarProperty Name="DsCaption" ColumnName="DsCaption" />
+          <ScalarProperty Name="DtPublicacao" ColumnName="DtPublicacao" />
+          <ScalarProperty Name="DsIdRetornoFacebook" ColumnName="DsIdRetornoFacebook" />
+          <ScalarProperty Name="FlPublicada" ColumnName="FlPublicada" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="DsMensagem" ColumnName="DsMensagem" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdFacebookPost" ColumnName="IdFacebookPost" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LocalizacaoTrecho_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.LocalizacaoTrecho_Tb">
+        <MappingFragment StoreEntitySet="LocalizacaoTrecho_Tb">
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="IdLocalizacaoTrecho" ColumnName="IdLocalizacaoTrecho" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LocalizacaoUsuario_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.LocalizacaoUsuario_Tb">
+        <MappingFragment StoreEntitySet="LocalizacaoUsuario_Tb">
+          <ScalarProperty Name="IdLocalizacaoTrecho" ColumnName="IdLocalizacaoTrecho" />
+          <ScalarProperty Name="VrAccuracy" ColumnName="VrAccuracy" />
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="VrLongitude" ColumnName="VrLongitude" />
+          <ScalarProperty Name="VrLatitude" ColumnName="VrLatitude" />
+          <ScalarProperty Name="IdUsuario" ColumnName="IdUsuario" />
+          <ScalarProperty Name="IdLocalizacaoUsuario" ColumnName="IdLocalizacaoUsuario" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Treinamento_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Treinamento_Tb">
+        <MappingFragment StoreEntitySet="Treinamento_Tb">
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="IdUsuarioCriacao" ColumnName="IdUsuarioCriacao" />
+          <ScalarProperty Name="IdTreinamentoConfiguracaoHorario" ColumnName="IdTreinamentoConfiguracaoHorario" />
+          <ScalarProperty Name="DtTreinamento" ColumnName="DtTreinamento" />
+          <ScalarProperty Name="IdTreinamento" ColumnName="IdTreinamento" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TreinamentoConfiguracaoHorario_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.TreinamentoConfiguracaoHorario_Tb">
+        <MappingFragment StoreEntitySet="TreinamentoConfiguracaoHorario_Tb">
+          <ScalarProperty Name="FlAtivo" ColumnName="FlAtivo" />
+          <ScalarProperty Name="DsHora" ColumnName="DsHora" />
+          <ScalarProperty Name="IdTreinamentoConfiguracaoHorario" ColumnName="IdTreinamentoConfiguracaoHorario" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TreinamentoParticipante_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.TreinamentoParticipante_Tb">
+        <MappingFragment StoreEntitySet="TreinamentoParticipante_Tb">
+          <ScalarProperty Name="DtCriacao" ColumnName="DtCriacao" />
+          <ScalarProperty Name="IdUsuarioCriacao" ColumnName="IdUsuarioCriacao" />
+          <ScalarProperty Name="IdTreinamento" ColumnName="IdTreinamento" />
+          <ScalarProperty Name="DsEmail" ColumnName="DsEmail" />
+          <ScalarProperty Name="DsNome" ColumnName="DsNome" />
+          <ScalarProperty Name="IdTreinamentoParticipante" ColumnName="IdTreinamentoParticipante" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Feriado_Tb">
+      <EntityTypeMapping TypeName="TurbaModel.Feriado_Tb">
+        <MappingFragment StoreEntitySet="Feriado_Tb">
+          <ScalarProperty Name="FlComercial" ColumnName="FlComercial" />
+          <ScalarProperty Name="DtFeriado" ColumnName="DtFeriado" />
+          <ScalarProperty Name="DsFeriado" ColumnName="DsFeriado" />
+          <ScalarProperty Name="IdFeriado" ColumnName="IdFeriado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

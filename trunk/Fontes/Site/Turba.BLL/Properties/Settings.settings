@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Turba.BLL.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Turba_BLL_br_com_crocservices_sms_sms_webservices" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://sms.crocservices.com.br/ws/wsEnviaSms.php</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

@@ -1,0 +1,5 @@
+Falha na transação. A resposta do servidor foi: 5.7.1 <wandergontijo@gmail.com>: Relay access denied
+   em Turba.BLL.Utilitarios.Email.EnviaEmail() na E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\Turba.BLL\Utilitarios\Email.cs:linha 106
+   em Turba.BLL.Utilitarios.LogException.EnviarEmail(String destinatario, LogException_Tb logException) na E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\Turba.BLL\Utilitarios\LogException.cs:linha 174
+   em Turba.BLL.Utilitarios.LogException.GravaLogException(Exception ex) na E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\Turba.BLL\Utilitarios\LogException.cs:linha 137
+Turba.BLL

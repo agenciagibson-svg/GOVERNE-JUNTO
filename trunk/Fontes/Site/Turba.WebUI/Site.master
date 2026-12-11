@@ -1,0 +1,248 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="SiteMaster" %>
+
+<%@ Register Src="Includes/BoxLoginUC.ascx" TagName="BoxLoginUC" TagPrefix="uc1" %>
+<!doctype html>
+<html xmlns:fb="http://www.facebook.com/2008/fbml" lang="pt-BR" xmlns:og="http://opengraphprotocol.org/schema/">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="viewport" content="width=device-width">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-startup-image" href="Images/splash.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="Images/icon.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="Images/icon4.png">
+    <link rel="stylesheet" type="text/css" runat="server" id="CssApplication" href="~/css/application.css" />
+    <link rel="stylesheet" type="text/css" href="css/mobile.css" media="screen and (max-width:480px)" />
+    <link rel="stylesheet" type="text/css" href="css/tablet.css" media="screen and (min-device-width : 768px) and (max-device-width : 1024px)" />
+    <link rel="canonical" runat="server" id="lnkRelCanonical" visible="false" href="http://www.http://governe.precisatecnologia.net.br" />
+    <link rel="icon" href="Images/icon.png" />
+    <link rel="shortcut icon" href="Images/icon4.png" />
+    <title>OSUberlandia</title>
+    <script type="text/javascript" src="Scripts/jquery-1.7.2.min.js"></script>
+    <script type="text/javascript" src='Scripts/Utilitario.js?v=<asp:literal runat="server" ID="ltrUtilitarioJs" />'></script>
+    <script type="text/javascript" src='Scripts/main.js?v=<asp:literal runat="server" ID="ltrMainJs" />'></script>
+    <script type="text/javascript" src="Scripts/Json2.js"></script>
+    <script type="text/javascript" src='Scripts/ApiLogin.js?v=<asp:literal runat="server" ID="ltrApiLoginJs" />'></script>
+    <script type="text/javascript">
+
+        var _gaq = _gaq || [];
+        _gaq.push(['_setAccount', 'UA-70134627-1']);
+        _gaq.push(['_setDomainName', 'http://governe.precisatecnologia.net.br']);
+        _gaq.push(['_setAllowLinker', true]);
+        _gaq.push(['_trackPageview']);
+
+        (function () {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();
+
+    </script>
+    <asp:ContentPlaceHolder runat="server" ID="HeaderContent">
+    </asp:ContentPlaceHolder>
+    <div id="fb-root">
+    </div>
+    <script>
+        window.fbAsyncInit = function () {
+            FB.init({
+                appId: '<%= Turba.BLL.Constantes.AppSettings.FacebookAppId %>', // App ID
+                channelURL: '<%= Turba.BLL.Constantes.AppSettings.URLAcessoSite %>channel.html', // Channel File
+                status: true, // check login status
+                cookie: true, // enable cookies to allow the server to access the session
+                oauth: true, // enable OAuth 2.0
+                xfbml: true,  // parse XFBML
+                frictionlessRequests: true
+            });
+        };
+
+        // Load the SDK Asynchronously
+        (function (d) {
+            var js, id = 'facebook-jssdk'; if (d.getElementById(id)) { return; }
+            js = d.createElement('script'); js.id = id; js.async = true;
+            js.src = "//connect.facebook.net/pt_BR/all.js";
+            d.getElementsByTagName('head')[0].appendChild(js);
+        } (document));
+
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            atualizaPosicaoGPS();
+            setInterval(atualizaPosicaoGPS, 5 * 1000 * 60);
+        });
+    </script>
+</head>
+<body>
+    <form runat="server">
+    <div class="wrap">
+        <header class="main-header" id="topoMaster" runat="server">
+            <uc1:BoxLoginUC ID="BoxLoginUC" runat="server" />
+            <hgroup id="group" runat="server">
+                <h1>
+                    <a href="Default.aspx">OSUberlandia</a></h1>
+                <p class="description">
+                    Portal Cidadania</p>
+                <div id="divAvisoLoginExpirar" runat="server" visible="false">
+                    <p>
+                        Atenção, faltam
+                        <asp:Literal runat="server" ID="ltrDiasRestantes" />
+                        dias para seu cadastro ser bloqueado.</p>
+                    <p>
+                        <strong>Valide seu e-mail acessando o link abaixo:</strong></p>
+                    <p class="button">
+                        <asp:HyperLink ID="lnkValidarEmail" CssClass="button orange" runat="server" /></p>
+                </div>
+            </hgroup>
+            <nav id="links" runat="server">
+                <h2 class="mobileItem mobileIcon">
+                    <a href="javascript:;">Navegação</a></h2>
+                <ul>
+                    <li class="home"><a href="Default.aspx">Início</a></li>
+                    <%--<li class="about"><a href="QuemSomos.aspx">Quem somos</a></li>--%>
+                    <li class="howWorks"><a href="ComoFunciona.aspx">Como funciona</a></li>
+                    <%--<li class="news"><a href="Noticias.aspx">Notícias</a></li>--%>
+                    <%--<li class="compare"><a href="Comparador.aspx">Comparador</a></li>--%>
+                    <li class="contact"><a href="Contato.aspx">Contato</a></li>
+                    <li id="liCadastrarSolicitacao" runat="server" class="cadastrarSolicitacao"><a id="lkCadastrarSolicitacao"
+                        href="CadastrarSolicitacao.aspx">Cadastrar Solicitação</a></li>
+                    <li id="liMapaAssessores" style="margin-right: 10px;" runat="server" class="cadastrarSolicitacao" visible="false">
+                        <a href="MapaAssessores.aspx">Mapa Assessores</a></li>
+                    <li id="liCadastrarAtividade" style="margin-right: 10px;" runat="server" class="cadastrarSolicitacao" visible="false">
+                        <a href="CadastrarAtividade.aspx">Cadastrar Atividade</a></li>
+                    <li id="liCadastrarGrupo" style="margin-right: 10px;" runat="server" class="cadastrarSolicitacao" visible="false">
+                                            <a href="ListarGrupos.aspx">Eleitores</a></li>
+                    <li id="li1" style="margin-right: 10px;" runat="server" class="cadastrarSolicitacao" visible="false">
+                                            <a href="CadastrarTreinamento.aspx">Treinamento</a></li>
+                </ul>
+            </nav>
+            <%-- <fieldset class="search">
+                <label for="primarySearch">
+                    Buscar por:</label>
+                <input type="text" class="txtField" id="primarySearch" value="Buscar por:">
+                <button>
+                    Buscar</button>
+            </fieldset>--%>
+        </header>
+        <!--/.top-->
+        <asp:ContentPlaceHolder runat="server" ID="MainContent">
+        </asp:ContentPlaceHolder>
+    </div>
+    <!--/.wrap-->
+    <footer id="rodapemaster" runat="server">
+        <h1>
+            <a href="/">OSUberlandia - Seu Direito de Agir</a>
+        </h1>
+        <nav>
+            <h3>
+                Todas as categorias:</h3>
+            <ul>
+                <asp:Repeater ID="rptTipos" runat="server">
+                    <ItemTemplate>
+                        <li class="mudar-filtro filtro-adicional fakeLink"><a href="Default.aspx#idTipoSolicitacao=&idSegmento=<%# Eval("IdSegmento") %>">
+                            -
+                            <%# Eval("DsSegmento") %></a></li>
+                    </ItemTemplate>
+                </asp:Repeater>
+            </ul>
+        </nav>
+        <nav class="mod2">
+            <h3>
+                Participe você também:</h3>
+            <ul>
+                <%--<li><a href="/QuemSomos.aspx">- Quem somos</a></li>--%>
+                <li><a href="/ComoFunciona.aspx">- Como funciona</a></li>
+                <li><a href="/Cadastrar.aspx">- Cadastre-se</a></li>
+                <li><a href="/CadastrarSolicitacao.aspx">- Crie sua solicitação</a></li>
+                <li><a href="/Contato.aspx">- Fale conosco</a></li>
+            </ul>
+        </nav>
+        <div class="like-box-facebook">
+            <iframe src="//www.facebook.com/plugins/likebox.php?href=https%3A%2F%2Fwww.facebook.com%2Fosuberlandia&amp;width=292&amp;height=258&amp;show_faces=true&amp;colorscheme=light&amp;stream=false&amp;border_color&amp;header=false&amp;appId=1119979264699585"
+                scrolling="no" frameborder="0" style="border: none; background: #fff; overflow: hidden;
+                width: 292px; height: 258px;" allowtransparency="true"></iframe>
+        </div>
+        <span class="direitos">2015 © <strong>OSUberlandia</strong> - Todos os direitos reservados
+            <a href="http://www.http://governe.precisatecnologia.net.br">Criado pelo <strong>OSUberlandia</strong></a></span>
+        <%--<nav>
+            <ul>
+                <li><a runat="server" href="~/QuemSomos.aspx">Quem somos</a> </li>
+                <li><a href="~/Cadastrar.aspx">Cadastrar</a></li>
+                <li><a href="~/ComoFunciona.aspx">Como Funciona</a></li>
+                <li><a runat="server" href="~/PoliticaDeTrabalho.aspx">Política de Trabalho</a> </li>
+                <li><a runat="server" href="~/Ranking.aspx">Ranking</a></li>
+                <li><a runat="server" href="~/Noticias.aspx">Notícias</a></li>
+                <li><a href="~/Contato.aspx">Contato</a></li>
+                <li><a href="~/RecuperarSenha.aspx">Esqueci minha senha</a></li>
+                <li><a runat="server" href="~/Login.aspx">Logar</a> </li>
+            </ul>
+        </nav>--%>
+        <%--<p class="banner">
+            <a href="#">
+                <img runat="server" src="~/images/banner.gif" alt="Publicidade" />
+            </a>
+        </p>--%>
+        <div class="wrap">
+            <%--
+            ToDo: Arrumar o box do facebook na HOME do site.
+            <div class="limitarbox"><div class="fb-like-box" data-href="http://www.facebook.com/osuberlandia" data-width="260" data-height="350" data-show-faces="true" data-colorscheme="dark" data-stream="false" data-header="false" data-border-color="#292526"></div></div>
+            <div class="fb-like" data-href="http://www.facebook.com/osuberlandia" data-send="true" data-layout="button_count" data-width="213" data-show-faces="false" data-colorscheme="dark" data-action="like"></div>--%>
+        </div>
+        <!--/.banner-->
+    </footer>
+    <!--/.bottom-->
+    <div id="loading" class="semTransition" style="display: none">
+        <div class="ajax-loading">
+        </div>
+        <div class="fundoBranco">
+            <img src="Images/ajax-loader.gif" class="loaderGifImg" alt="carregando..." />
+        </div>
+    </div>
+    <div id="divModalBox" class="modal-termos">
+    </div>
+    </form>
+    <div id="divChats" runat="server">
+        <div class="chat-window" style="bottom: -227px">
+            <div class="chat-title">
+                Usuários</div>
+            <div class="users-content">
+                <ul id="ulUsuarios">
+                    <asp:Repeater ID="rptUsuariosSite" runat="server" OnItemDataBound="rptUsuariosSite_ItemDataBound">
+                        <ItemTemplate>
+                            <li data-userid='<%# Eval("IdUsuario") %>'>
+                                <asp:Image ID="imgUsuarioOnline" runat="server" />
+                                <%# Eval("DsNome") %></li>
+                        </ItemTemplate>
+                    </asp:Repeater>
+                </ul>
+            </div>
+            <input class="chat-buscausuario" id="txtNomeUsuarioBuscaChat" placeholder="Nome..." />
+        </div>
+        <asp:Repeater ID="rptChatsAbertos" runat="server" OnItemDataBound="rptChatsAbertos_ItemDataBound">
+            <ItemTemplate>
+                <div class="chat-window showing" data-userid="<%# Eval("IdSender") %>">
+                    <div class="chat-title">
+                        <%# Eval("NomeSender")%></div>
+                    <span class="chat-btnclose">X</span>
+                    <div class="chat-content">
+                        <ul>
+                            <asp:Repeater ID="rptMensagens" runat="server">
+                                <ItemTemplate>
+                                    <li><span class="username">
+                                        <%# Eval("Nome") %></span><br />
+                                        <%# Eval("Message")%></li>
+                                </ItemTemplate>
+                            </asp:Repeater>
+                        </ul>
+                    </div>
+                    <input type="text" class="chat-input" placeholder="Digite sua mensagem..." />
+                </div>
+            </ItemTemplate>
+        </asp:Repeater>
+    </div>
+    <!--div id="dialog-modal" title="Basic modal dialog" style:"display:none;>
+        <p>Adding the modal overlay screen makes the dialog look more prominent because it dims out the page content.</p>
+    </div-->
+</body>
+</html>

@@ -1,0 +1,78 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Turba.WebUI", "Turba.WebUI\", "{6FA57622-1898-4415-AF81-45DD5B4B659F}"
+	ProjectSection(WebsiteProperties) = preProject
+		SccProjectName = "Svn"
+		SccAuxPath = "Svn"
+		SccLocalPath = "Svn"
+		SccProvider = "SubversionScc"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+		ProjectReferences = "{CAE74B98-F2AC-4B75-9A13-9E2C86656795}|Turba.BLL.dll;{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}|Turba.DAO.dll;{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}|Turba.SessionController.dll;{03418C77-807C-431F-BEC6-057F27283F2C}|WdCalendar.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/Turba"
+		Debug.AspNetCompiler.PhysicalPath = "Turba.WebUI\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\Turba\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/Turba"
+		Release.AspNetCompiler.PhysicalPath = "Turba.WebUI\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\Turba\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "2550"
+		VWDDynamicPort = "false"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+	ProjectSection(SvnOrigin) = preProject
+		@Keys = Enlist,Svn.Uri
+		Enlist = Required
+		Svn.Uri = Turba.WebUI/
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Turba.DAO", "Turba.DAO\Turba.DAO.csproj", "{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Turba.BLL", "Turba.BLL\Turba.BLL.csproj", "{CAE74B98-F2AC-4B75-9A13-9E2C86656795}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Turba.SessionController", "Turba.SessionController\Turba.SessionController.csproj", "{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WdCalendar", "WdCalendar\WdCalendar.csproj", "{03418C77-807C-431F-BEC6-057F27283F2C}"
+EndProject
+Global
+	GlobalSection(SubversionScc) = preSolution
+		Svn-Managed = True
+		Manager = AnkhSVN - Subversion Support for Visual Studio
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6FA57622-1898-4415-AF81-45DD5B4B659F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FA57622-1898-4415-AF81-45DD5B4B659F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FA57622-1898-4415-AF81-45DD5B4B659F}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FA57622-1898-4415-AF81-45DD5B4B659F}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAE74B98-F2AC-4B75-9A13-9E2C86656795}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAE74B98-F2AC-4B75-9A13-9E2C86656795}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAE74B98-F2AC-4B75-9A13-9E2C86656795}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAE74B98-F2AC-4B75-9A13-9E2C86656795}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03418C77-807C-431F-BEC6-057F27283F2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03418C77-807C-431F-BEC6-057F27283F2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03418C77-807C-431F-BEC6-057F27283F2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03418C77-807C-431F-BEC6-057F27283F2C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

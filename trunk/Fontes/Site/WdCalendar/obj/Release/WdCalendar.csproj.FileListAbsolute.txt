@@ -1,0 +1,11 @@
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\WdCalendar\bin\Release\WdCalendar.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\WdCalendar\bin\Release\WdCalendar.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\WdCalendar\obj\Release\WdCalendar.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\WdCalendar\obj\Release\WdCalendar.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\WdCalendar\obj\Release\WdCalendar.pdb
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\bin\Release\WdCalendar.dll
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\bin\Release\WdCalendar.pdb
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Release\WdCalendar.csproj.AssemblyReference.cache
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Release\WdCalendar.csproj.CoreCompileInputs.cache
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Release\WdCalendar.dll
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Release\WdCalendar.pdb

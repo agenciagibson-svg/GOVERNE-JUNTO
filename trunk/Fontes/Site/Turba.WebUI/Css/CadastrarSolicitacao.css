@@ -1,0 +1,20 @@
+﻿#wizard 
+{
+    overflow:hidden;
+    padding:0;
+    position:relative;
+    width: 100%;
+}
+
+#wizard .wizard-underlay 
+{
+    position:relative;
+    width:2000px;
+}
+
+#wizard .internal-wizard
+{
+    display: block;
+    float:left;
+    margin:0;
+}

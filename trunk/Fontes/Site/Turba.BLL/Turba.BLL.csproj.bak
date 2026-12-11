@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CAE74B98-F2AC-4B75-9A13-9E2C86656795}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Turba.BLL</RootNamespace>
+    <AssemblyName>Turba.BLL</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Facebook">
+      <HintPath>..\packages\Facebook.6.4.2\lib\net40-client\Facebook.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Entity.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Extensions.Design" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AbstractBLLContexto.cs" />
+    <Compile Include="AbstractBLLPersistencia.cs" />
+    <Compile Include="AbstractBLLTurbaModel.cs" />
+    <Compile Include="Autenticacao\BLLUsuarioPersistencia.cs" />
+    <Compile Include="Autenticacao\TipoLogin.cs" />
+    <Compile Include="Autenticacao\TipoUsuario.cs" />
+    <Compile Include="Autenticacao\Usuario.cs" />
+    <Compile Include="Cadastro\BLLEscritorioPolitico.cs" />
+    <Compile Include="Cadastro\BLLFacebookPost.cs" />
+    <Compile Include="Cadastro\BLLGabinetePolitico.cs" />
+    <Compile Include="Cadastro\BLLPartidoPolitico.cs" />
+    <Compile Include="Cadastro\BLLPrefeitura.cs" />
+    <Compile Include="Cadastro\BLLRedeSocial.cs" />
+    <Compile Include="Cadastro\BLLTelefonePolitico.cs" />
+    <Compile Include="Cadastro\BLLUsuarioPolitico.cs" />
+    <Compile Include="Cadastro\BLLUsuarioPrefeitura.cs" />
+    <Compile Include="Cadastro\BLLDestaque.cs" />
+    <Compile Include="Eleitor\BLLEleitor.cs" />
+    <Compile Include="Eleitor\BLLGrupoEleitor.cs" />
+    <Compile Include="Performance\BLLCachePaginaQuerystringPersistencia.cs" />
+    <Compile Include="Performance\NoCacheControlAttribute.cs" />
+    <Compile Include="Performance\ContentMinifyStream.cs" />
+    <Compile Include="Cadastro\BLLAreaInteresse.cs" />
+    <Compile Include="Cadastro\BLLBairro.cs" />
+    <Compile Include="Cadastro\BLLContato.cs" />
+    <Compile Include="Autorizacao\FormBase.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Performance\CacheControler.cs" />
+    <Compile Include="Performance\ICacheControl.cs" />
+    <Compile Include="Cadastro\BLLCidade.cs" />
+    <Compile Include="Cadastro\BLLEstado.cs" />
+    <Compile Include="Cadastro\BLLImagemNoticia.cs" />
+    <Compile Include="Cadastro\BLLNoticia.cs" />
+    <Compile Include="Cadastro\BLLSegmento.cs" />
+    <Compile Include="Cadastro\BLLTipoSolicitacao.cs" />
+    <Compile Include="Constantes\AppSettings.cs" />
+    <Compile Include="Constantes\Cache.cs" />
+    <Compile Include="Constantes\ErrorCode.cs" />
+    <Compile Include="Constantes\Geral.cs" />
+    <Compile Include="Constantes\Pagina.cs" />
+    <Compile Include="Constantes\HttpContextVariable.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Resources\AutenticacaoResource.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AutenticacaoResource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Resources\ConstantesResource.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ConstantesResource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Resources\SolicitacaoResource.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SolicitacaoResource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Serializer.cs" />
+    <Compile Include="Servicos\ServicoFacebook.cs" />
+    <Compile Include="Servicos\ServicoDisparoSMS.cs" />
+    <Compile Include="Servicos\ServicosSiteMap.cs" />
+    <Compile Include="Servicos\SolicitacoesMeuInteresse.cs" />
+    <Compile Include="Sms\BLLSms.cs" />
+    <Compile Include="Solicitacao\BLLAtividade.cs" />
+    <Compile Include="Solicitacao\BLLAtividadeConvite.cs" />
+    <Compile Include="Solicitacao\BLLSolicitacao.cs" />
+    <Compile Include="Solicitacao\BLLSolicitacaoInteracao.cs" />
+    <Compile Include="Solicitacao\BLLTipoSolicitacao.cs" />
+    <Compile Include="Solicitacao\BLLSolicitacaoAnexo.cs" />
+    <Compile Include="Solicitacao\BLLSolicitacaoApoio.cs" />
+    <Compile Include="Solicitacao\BLLStatusSolicitacao.cs" />
+    <Compile Include="Solicitacao\FlTipoSolicitacao.cs" />
+    <Compile Include="Solicitacao\StatusSolicitacao.cs" />
+    <Compile Include="Solicitacao\TipoSegmento.cs" />
+    <Compile Include="Utilitarios\BLLChat.cs" />
+    <Compile Include="Utilitarios\Email.cs" />
+    <Compile Include="Utilitarios\Endereco.cs" />
+    <Compile Include="Utilitarios\Facebook.cs" />
+    <Compile Include="Utilitarios\Formatar.cs" />
+    <Compile Include="Utilitarios\GeraThumb.cs" />
+    <Compile Include="Utilitarios\GoogleMaps.cs" />
+    <Compile Include="Utilitarios\LogException.cs" />
+    <Compile Include="Utilitarios\Mobile.cs" />
+    <Compile Include="Utilitarios\SiteMap.cs" />
+    <Compile Include="Utilitarios\Utilitario.cs" />
+    <Compile Include="Utilitarios\Validacao.cs" />
+    <Compile Include="Utilitarios\Youtube.cs" />
+    <Compile Include="Web References\br.com.crocservices.sms\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Turba.DAO\Turba.DAO.csproj">
+      <Project>{B4C328AA-E1D9-4EA9-BBC2-999396240AF5}</Project>
+      <Name>Turba.DAO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Turba.SessionController\Turba.SessionController.csproj">
+      <Project>{FC2468F9-2F49-4B23-8A9F-D229C0E543D0}</Project>
+      <Name>Turba.SessionController</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WdCalendar\WdCalendar.csproj">
+      <Project>{03418C77-807C-431F-BEC6-057F27283F2C}</Project>
+      <Name>WdCalendar</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\AutenticacaoResource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>AutenticacaoResource.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\ConstantesResource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>ConstantesResource.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\SolicitacaoResource.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>SolicitacaoResource.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://sms.crocservices.com.br/ws/wsEnviaSms.php%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\br.com.crocservices.sms\</RelPath>
+      <UpdateFromURL>http://sms.crocservices.com.br/ws/wsEnviaSms.php%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Turba_BLL_br_com_crocservices_sms_sms_webservices</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\br.com.crocservices.sms\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\br.com.crocservices.sms\resposta.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\br.com.crocservices.sms\wsEnviaSms.wsdl" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,1 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="ConfirmarConviteAtividade.aspx.cs" Inherits="ConfirmarConviteAtividade" %>

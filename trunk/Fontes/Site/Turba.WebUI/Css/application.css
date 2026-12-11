@@ -1,0 +1,942 @@
+
+
+/*  RESET ------------------------------------------------------------------------------------------------------ */
+
+	html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, abbr, address, cite, code, del, dfn, em, img, ins, kbd, q, samp, small, strong, sub, sup, var, b, i, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, figcaption, figure, footer, header, hgroup, menu, nav, section, summary, time, mark, audio, video { background:transparent; border:0; font-size:100%; margin:0; outline:0; padding:0; }
+	* 						{ outline:none; }
+	body 					{ line-height:1; }
+	article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display:block; }
+
+ul 						{ list-style:none; }
+	blockquote, q 			{ quotes:none; }
+
+	lockquote:before, q:before, blockquote:after, q:after { content:""; content:none; }
+
+	input, textarea, select { vertical-align:middle; }
+	a 						{ text-decoration:none;	cursor:pointer; }
+	table 					{ border-collapse: collapse; border-spacing: 0; }
+
+
+/*  STRUCTURE ------------------------------------------------------------------------------------------------------ */
+
+	body, html 		{ min-height:100%; }
+	body 			{ background:#ffffff url("../images/bg_body.jpg") repeat-x; color:#555252; font:normal 14px Verdana, Geneva, sans-serif; }
+
+	.wrap 			{ margin:0 4%; }
+	.mobileItem 	{ display:none; }
+
+	/* Sections */
+	section a 		{ color: #1EA450; text-decoration: none; }
+	section label 	{ display: none; }
+	section input.txtField, section select, section textarea { color: #5b5454; border: none; }
+	section .miniSearch button 	{ float: right; padding:0.5em 1em; position: absolute; right: 5px; top: 5px; }
+	section .legend { font-size: 13px; font-weight: lighter; font-style: italic; color: #b1afaf; padding: 0 0 0 40px; }
+
+	.contentHeader.wrapContent section.content article { padding: 2%; }
+
+
+	button.orange, p.orange a 	{ background-color: #A5CF3A; border: none; border-radius: 0.4em; color: white; cursor: pointer; display: block; font: bold 1em "Trebuchet Ms", Arial, sans-serif; padding: 0.5em 0.8em; }
+
+	/* Buttons */
+	.btOrange a, .btWhite a 	{ background-color:#A5CF3A; border-radius:0.4em; color:white; font-size:0.9em; padding:0.5em 1em; }
+	.btOrange a:hover	 		{ background-color:white; color:#A5CF3A; }
+
+	.btWhite a 					{ background-color:white; color:#1EA450; cursor:pointer; }
+	.btWhite a:hover 			{ color:white; background-color:#1EA450; }
+
+	section .legend { font-size: 13px; font-weight: lighter; font-style: italic; color: #b1afaf; padding: 0 0 0 40px; }
+
+
+	.menu-passos-cadastro-solicitacao { display: none; }
+
+
+/*  BOXES ------------------------------------------------------------------------------------------------------ */
+
+	.greyBox 		{ background-color: white; border: 1px solid #bdacac; border-right-width: 3px; border-bottom-width: 3px; border-radius: 0.7em; display: block; float: left; padding: 0.8em; }
+
+	setion .blockBox 		{ clear: both; display: block; overflow: hidden; width: 100%; }
+	section .blockBox .box 	{ display: block; float: left; margin: 0 2% 2% 0; padding: 0.9%; width: 29.85%; height: 500px; }
+	section .blockBox .box:nth-child(3n+3) { margin-right: 0; }
+
+	secion .blockBox .box h2 { color: #837979; font-size: 1.5em; font-weight: bold; padding: 0 0 0 0.5em; }
+	section .blockBox .box h2 span { display: block; font-size: 0.8em; }
+
+
+	/* Classificated */
+
+	section ul.classificated li { display:block; float:left; margin:2%; overflow:hidden; width:46%; }
+	section .blockBox article ul.classificated li  { width: 98%; }
+
+	section ul.classificated li ul li 	{ float:none; margin:0; width:auto; }
+	section ul.classificated li ul li:last-child a { border-bottom:none; }
+	section ul.classificated li a 			{ border-bottom:1px solid #d8d8d8; display:block; overflow:hidden; padding:0.65em 0; }
+	section ul.classificated li a .pos 		{ width:23px; font-size:15px; float:left; }
+	section ul.classificated li a .points 	{ width:55px; display:block; float:left; text-align:center; border:1px solid #1EA450; border-radius:0.5em; color:#8e8383;	font-size:0.9em; font-weight:bold; letter-spacing:-0.1em; margin:0 10px; padding:0.2em 0.5em; }
+	section ul.classificated li a .city 	{ color:#605d5b; font-size:1em; float:left; }
+	section .legend 						{ font-size:13px; font-weight:lighter; font-style:italic; color:#b1afaf; padding:0 0 0 40px; }
+
+	section ul.classificated li a:hover * 	{ color:#1EA450; }
+	section ul.classificated h3 			{ font-size:1.1em; }
+
+
+	/* Classificated - Request */
+
+	section .requestFull li 				{ border-bottom:1px solid #d9d9d9; display:block; margin:2.5%; overflow:hidden; padding:5px 0 10px 0; }
+
+	section .requestFull li .thumb 			{ float:left; margin-right:10px; }
+	section .requestFull li img 			{ float:left; width:67px; height:50px; }
+	section .requestFull li img.homeUserImg { width:50px; }
+
+
+	section .requestFull li h2 		{ float:left; width:70%; padding-left:0 !important; }
+
+	section .requestFull li h2 a 	{ display:block; float:left; font-size:1em; margin-top:-0.2em; padding-bottom:0.2em; width:76%; height:13px; overflow:hidden; }
+	section .requestFull li .data 	{ font-size:13px; color:#a29f9f; font-style:italic; font-weight:lighter; display:block; padding:0 0 5px 0; }
+	secton .requestFull li .likes 	{ min-width:100px; text-align:center; border-radius:5px; border:1px solid #1EA450 ; padding:3px; background:#fff; color:#1EA450; font-size:13px; font-weight:lighter; font-style:italic; float:left; }
+
+	sectin .requestFull li .likes a 		{ color:#a29f9f; }
+	section .requestFull li .likes strong 	{ color:#1EA450; font-style:normal !important; }
+
+	section .requestFull li .text 		{ float:left; width:70%; }
+	section .requestFull li .text a 	{ color:#605d5b; display:block; float:left; font-size:1em; line-height:1.4em; width:76%; height:12px; overflow:hidden; padding:0 0 5px 0; }
+	section .requestFull li:last-child 	{ border:none; }
+
+
+/*  HEADER ------------------------------------------------------------------------------------------------------ */
+
+	.main-header 				{ display:block; overflow:hidden; }
+	.main-header hgroup	 		{ clear:both; display:block; overflow:hidden; padding-top:20px; }
+	.main-header h1 span 		{ font-size:11px; font-weight:lighter; color:#fff; position:absolute; margin:25px 0 0 150px; }
+	.main-header h1 a 			{ background:transparent url("../images/sprite.png") no-repeat; display:block; float:left; width:366px; height:101px; margin-top:20px; margin-bottom:20px; overflow:hidden; text-indent:-9999em; }
+	.main-header h1 a 			{ background:transparent url("../images/sprite.png") no-repeat; display:block; float:left; width:273
+	px; height:101px; margin-top:20px; margin-bottom:20px; overflow:hidden; text-indent:-9999em; }
+
+	.main-header .description 	 { color:#FFF; display:block; float:left; font-size:2.2em; padding:50px 0 0 7%;  font-size: 25px; }
+
+	#divAvisoLoginExpirar        	{ float:right; margin-left:20px; width:22%; font-size:12px; background-color:#FFF; padding:1%; border-radius:7px; font-weight:bold; }
+	#divAvisoLoginExpirar p 	 	{ padding-bottom:5px; font-size:15px; color:#1EA450; }
+	#divAvisoLoginExpirar p strong 	{ font-size:12px; color:#555252; }
+
+	#divAvisoLoginExpirar p.button  	{ padding-bottom:0; padding-top:5px; }
+	#divAvisoLoginExpirar p.button a 	{ background-color:#1EA450; border:1px solid #1EA450; display:block; border-radius:5px; margin:0 auto; padding:8px 5px; font-size:12px; text-align:center; width:120px; color:#FFF; }
+
+
+	/* HEADER - LOGIN -------------------------------------------------------------------------------- */
+
+	/* Button */
+	.main-header .login p.button a 		{ color:white; font-weight:bold; background-color:#A5CF3A; padding:10px 15px; border-radius:5px; display:block; float:right; font-size:13px; }
+	.main-header .login p.button a span { color: rgba(255, 255, 255, 0.5); }
+
+	/* Fieldset */
+	.main-header .login fieldset 		{ background-color:white; border:1px solid #A5CF3A; border-right-width:3px; border-bottom-width:3px; border-radius:0.7em; display:none; height:275px; margin:50px 6% 0 0; padding:10px 13px 0 13px;	position:absolute; right:0; width:255px; z-index:44; }
+	.main-header .login fieldset .arrow { background:url("../images/bg_loginArrow.gif") no-repeat; display:block; height:7px; margin:-17px 0 0 200px; position:absolute; width:11px; }
+	.main-header .login fieldset label  { color:#555252; display:block; font-size:0.85em; font-weight:bold; }
+
+	.main-header .login fieldset .txtField 				{ border:1px solid #A5CF3A ; border-radius:0.5em; color:#555252; display:block; font-size:0.8em; font-weight:normal; margin-bottom:1em; padding:0.8em; width:230px; }
+	.main-header .login fieldset span.checkbox 			{ display:block; padding-top:3px; }
+	.main-header .login fieldset span.checkbox input 	{ float:left; margin-right:5px; }
+	.main-header .login fieldset span.checkbox label 	{ cursor:pointer; }
+	.main-header .login fieldset .join 					{ border:1px solid #CCC; border-right:none; border-left:none; clear:both; display:block; margin:10px 0; padding:5px 0; }
+	.main-header .login fieldset .join h3 				{ font-size:0.85em; padding:0 0 1px 0; }
+	.main-header .login fieldset .join ul 				{ display:block; overflow:hidden; padding-top:3px; padding-bottom:2px; }
+	.main-header .login fieldset .join li a 			{ background:#A5CF3A  url("../images/bg_socialLogin.png") 5px 2px no-repeat; border-radius:0.4em; color:white; display:block; float:left; font-size:0.85em; font-weight:bold; margin-right:3px; padding:3px 10px 3px 24px; }
+	.main-header .login fieldset .join li a:hover 		{ background-color:#A5CF3A; }
+	.main-header .login fieldset .join li.facebook a 	{ background-position: 5px -18px; }
+	.main-header .login fieldset button 				{ background-color:#A5CF3A; float:right; font-size:0.85em; font-weight:bold; padding:5px 14px; }
+	.main-header .login fieldset button.sign 			{ margin:0 4px 7px 0; }
+	.main-header .login fieldset .create.orange 		{ float:right; }
+
+
+	/* Login - Footer */
+	.main-header .login .forgot					{ float:left; font-size:10px; }
+	.main-header .login .forgot a 				{ color:#A5CF3A; display:block; font-weight:bold; line-height:15px; }
+	.main-header .login .forgot a.bt-reenviar 	{ position:absolute; left:13px; bottom:7px; }
+	.main-header .login .forgot a, .main-header .login .create a { font-size:11px; }
+
+
+	/* Logado */
+
+	.logado 		{ width:auto; height:30px; float:right; padding:0 10px; background-color:#A5CF3A; font-size:11px; font-weight:bold; line-height:30px; color:#FFFFFF; text-align:center; border-radius:0 0 5px 5px; margin-bottom:5px; }
+	.logado a 		{ color: white; background-color:#A5CF3A; padding:3px 8px 3px 8px; border-radius:3px; }
+	.logado a:hover { background-color:#1EA450; }
+
+
+
+	/* HEADER - NAV -------------------------------------------------------------------------------- */
+
+	.main-header nav  							{ display: block; float: left; overflow: hidden; position: relative; width: 100%; margin-top:40px; }
+	.main-header nav ul 						{ display:block; width:100%; }
+	.main-header nav ul li a 					{ background-color:#A5CF3A; color:white; display:block; float:left; padding:1em 0; text-align:center; width:11%; }
+
+	.main-header nav ul li.home a 				{ border-radius:5px 0 0 5px; }
+	.main-header nav ul li.contact a 			{ border-radius:0 5px 5px 0; }
+
+	.main-header nav ul li.cadastrarSolicitacao 	{ float:right; }
+	.main-header nav ul li.cadastrarSolicitacao	a 	{ width:auto; font-weight:bold; padding:1em; border-radius:5px; }
+
+	.main-header nav ul li a:hover { background-color:#9ec340; }
+
+
+	/* BREADCRUMB -------------------------------------------------------------------------------- */
+
+	.breadcrumb { border-bottom:1px solid #ccc; clear:both; display:none; font-size:0.85em; overflow:hidden; }
+	.breadcrumb li { display:block; float:left; padding:0.3em; }
+	.breadcrumb li a { margin-right:0.3em; font-weight:bold; }
+	.banners.list3 { border:1px solid #ccc; border-right:none; border-left:none; clear:both; display:block; margin:10px 0; overflow:hidden; padding:15px 0; width:99.5%; }
+
+
+	/* CONTENT -------------------------------------------------------------------------------- */
+
+	.contentHeader.wrapContent section.content.hasColumn article 						{ float:right; width:71%; }
+	.contentHeader.wrapContent section.content.hasColumn article .breadcrumb 			{ margin-left:-36%; position:relative; }
+	.contentHeader.wrapContent section.content.hasColumn article fieldset.city 			{ margin:-12px 0 0 -35.7%; padding:0; }
+	.contentHeader.wrapContent section.content.hasColumn article fieldset.city select 	{ width:30%; }
+
+
+	/* TEXT */
+	.contentHeader.wrapContent section.content article h1, .contentHeader.wrapContent section.content article h2, .contentHeader.wrapContent section.content article h3 { color: #1EA450; display: block; font-size: 25px; letter-spacing: -0.075em; padding:0.1em 0 0.7em 0; }
+	.contentHeader.wrapContent section.content article h2 { font-size:20px; padding-bottom:12px; }
+	.contentHeader.wrapContent section.content article h3 { font-size:18px; padding-bottom:12px; }
+	.contentHeader.wrapContent section.content article p  { line-height:22px; padding-bottom:2em; font-size:12px; }
+
+
+	/* SECTION FILTER */
+	.contentHeader.wrapContent section.filter 						{ float:left; font-size:12px; margin:0 0 0 1.5%; width:22%; }
+	.contentHeader.wrapContent section.filter article 				{ background-color:#f7f7f7; border:1px solid #d5d7dB; border-radius:0.6em; margin:6em 0 0 0; padding:1.4em; }
+	.contentHeader.wrapContent section.filter article h1 			{ display:none; }
+
+	.contentHeader.wrapContent section.filter article ul.allow 		{ display:block; padding:0 0 1.5em 0.7em; }
+	.contentHeader.wrapContent section.filter article ul.allow li 	{ padding:0.2em 0; }
+	.contentHeader.wrapContent section.filter article ul.allow li a { background:url("../images/bg_closeColumn.png") no-repeat center left; padding-left:1.3em; }
+	.contentHeader.wrapContent section.filter article ul.allow li a:hover { text-decoration:underline; }
+
+	.contentHeader.wrapContent section.filter article ul.nav li a 		{ border-bottom:1px solid #d5d7dB; display:block; padding:0.6em 0.5em; }
+	.contentHeader.wrapContent section.filter article ul.nav li:last-child a { border-bottom:none; }
+	.contentHeader.wrapContent section.filter article fieldset 			{ border-bottom:1px solid #c4c7cF; margin-bottom:1.5em; padding:0 0 1em 0.5em; }
+	.contentHeader.wrapContent section.filter article fieldset label 	{ cursor:pointer; margin-left:-0.2em; }
+	.contentHeader.wrapContent section.filter article fieldset select, .contentHeader.wrapContent section.filter article fieldset input.txtField { background-color:white; border:1px solid #ff8e3d; border-radius:0.5em; display:block; margin-bottom:0.5em; padding:0.4em; width:95%; }
+	.contentHeader.wrapContent section.filter article fieldset select { font-size:0.9em; width:100%; }
+	.contentHeader.wrapContent section.filter article fieldset button.insert { float:right; font-size:0.95em; font-weight:bold; }
+
+
+	/* HEADER */
+	.contentHeader 					{ background: #ffffff url("../images/sprite.png") repeat-x 0 -101px; border: 1px solid white; border-radius: 0.5em; box-shadow: 0 0 1em rgba(0, 0, 0, 0.1); display: block; margin: 2em 0 2em; overflow: hidden; padding-bottom: 0.8em; width: 99.6%; }
+	.contentHeader fieldset 		{ display: block; padding: 1.1em 1.2em; padding-bottom: 0.5em; }
+	.contentHeader fieldset label 	{ display:inline; padding:0 0.7em 0 0.4em; }
+	.contentHeader fieldset select 	{ width:280px; }
+
+	section { font-size: 0.9em;}
+
+	section select.borderGray 	{ background-color: white; border: 1px solid #cecccc; border-right-width: 2px; border-bottom-width: 2px; border-radius: 0.5em; color: #1EA450; font-size: 1.1em; font-weight: bold; padding: 0.8em; width: 200px; }
+	section .boxEvolucao 		{ margin-left: 1%; padding: 0.7%; width: 47.5%; }
+	section .boxRanking 		{ margin-left: 0.5%; padding: 0.7%; width: 47%; }
+
+
+	/* PENDECY BOX */
+	.contentHeader.wrapContent section.content article .pendency { border:1px solid #d5d7dB; background-color:#f7f7f7; border-radius:0.5em; padding:1em 1.5em; }
+	.contentHeader.wrapContent section.content article .pendency h3 { border-bottom:1px solid #A5CF3A; margin-bottom:1em; padding:0; }
+
+	.contentHeader.wrapContent section.content article .userInteraction 			{ clear:both; display:table; margin:1em auto; width:60%; }
+	.contentHeader.wrapContent section.content article .userInteraction li a 		{ background-color:white; border:1px solid #A5CF3A; border-radius:0.5em; color:#A5CF3A; display:block; float:left; font-weight:bold; margin:0 0.8%; padding:1em 3%; text-align:center; width:40.6%; }
+	.contentHeader.wrapContent section.content article .userInteraction li a span  	{ font-size:0.95em; font-weight:normal; }
+	.contentHeader.wrapContent section.content article .userInteraction li a:hover 	{ background-color:#1EA450 ; border-color:white; color:white; text-decoration:none; }
+
+
+	.contentHeader.wrapContent section.content article fieldset.city { margin-top: -15px; padding: 0; }
+	#divRankingExplicacao { display:none; } /* temporário */
+
+
+	/* Painel Home */
+	section.panel nav.primary 					{ display:block; overflow:hidden; padding-top:0.5em; }
+	section.panel section.panel header select	{ display:none; }
+	section.panel nav.primary li a 				{ display:block; float:left; font-size:12px; font-weight: normal; padding:1.7em 0.50em 0 0.50em; }
+	section.panel nav.primary li a span 		{ font-size:0.8em; font-weight:normal; }
+	section.panel nav.primary li.active a 		{ background-color:#333; border-radius:0.4em 0.4em 0 0; color:white; font-size:12px; padding: 1.2em 0.7em; }
+	section.panel nav.primary li.active a span 	{ display:none; }
+
+	/* TEMPORÁRIO */
+	section.panel nav.primary li a span { display:none; }
+
+	section.panel article nav.filter 		{ color:white; display:block; float:right; margin-top:20px; }
+	section.panel article nav.filter h2, section.panel article nav.filter ul, section.panel article nav.filter li, section.panel article nav.filter li a { display:block; float:left; }
+	section.panel article nav.filter h2 		{ line-height:2.4em; padding-right:0.7em; }
+	section.panel article nav.filter ul li a 	{ margin:0 1px; }
+
+	section.panel .wrapContent 				{ background-color:#333; border-radius:0 0.7em 0.7em 0.7em; display:block; margin-bottom:2em; margin-top:-2px; padding:1.5em; }
+
+	section.panel article 					{ overflow:hidden; }
+	section.panel article .miniSearch 		{ float:left; position:relative; }
+
+	section.panel .filterDefault 			{ display:none; }
+
+	div.boxEstrelasAvaliacaoHome
+	{
+	    background: url(../Images/SpriteEstrelas_PequenasHome.png) no-repeat 0 0;
+	    bottom:17px;
+	    display:block;
+	    height: 10px;
+	    margin-top: 4px;
+	    position:absolute;
+	    right:0;
+	    width: 85px;
+	}
+
+	.boxEstrelasAvaliacaoHome.nota0 { background-position:0 0px; }
+	.boxEstrelasAvaliacaoHome.nota1 { background-position:0 -10px; }
+	.boxEstrelasAvaliacaoHome.nota2 { background-position:0 -20px; }
+	.boxEstrelasAvaliacaoHome.nota3 { background-position:0 -30px; }
+	.boxEstrelasAvaliacaoHome.nota4 { background-position:0 -40px; }
+	.boxEstrelasAvaliacaoHome.nota5 { background-position:0 -50px; }
+
+	.positionRelative { position: relative; }
+
+
+
+	/* Painel Home - Mapa */
+	.mapa-solicitacao-home 		{ background-color: white; padding: 3px 3px 3px 3px; border-radius: 0.9em; float: left; height: 345px; width: 64%; }
+	.mapa-solicitacao-home-div 	{ height:100%; width:100%; }
+
+
+	.infoBoxMapaHome 	{ width:280px; }
+	.infoBoxMapaHome h3 { margin-bottom: 5px; font-size: 1.1em; }
+	.infoBoxMapaHome a 	{ display: block; }
+	.infoBoxMapaHome p 	{ clear: both; font-size: 0.9em; }
+	.infoBoxMapaHome p.primeiroP { margin-top: 15px; }
+
+	.infoBoxMapaHomeBody img 	 { float: left; margin: 0 15px 0 0; border: 2px solid; display: block; }
+	.infoBoxMapaHomeBodyPApoio 	 { margin-top: 15px; }
+	.infoBoxMapaHomeBodyApoio 	 { color:green; }
+	.infoBoxMapaHomeBodyNaoApoio { color:red; }
+	.bt-detalhe-mapa			 { background: #1EA450; border-radius:0.4em; color: white; cursor: pointer; margin-top: 5px; text-align: center; width: 35%; padding: 5px; }
+
+
+	/* Painel Home - Filtro */
+	.filtrosSolicitacaoHome { color:white; float:left; margin-top:0.4em; margin-left: 1.5em; }
+	.filtrosSolicitacaoHome h2, .filtrosSolicitacaoHome ul, .filtrosSolicitacaoHome li, .filtrosSolicitacaoHome a { display:block; float:left; }
+	.filtrosSolicitacaoHome h2 { line-height:2.4em; padding-right:0.7em; }
+	.filtrosSolicitacaoHome a { margin:0 1px; padding-left: 1.5em; background: url("../images/bg_closeColumn.png") no-repeat 5px center; background-color:white; }
+	.filtrosSolicitacaoHome a:hover { background: url("../images/bg_closeColumn-hover.png") no-repeat 5px center; background-color:#A5CF3A }
+
+
+	/* Painel Home - Search */
+	section.panel header 				{ border-bottom: 1px solid #a89e9e; margin-bottom: 1em; overflow: hidden; padding-bottom: 0.7em; }
+	section .miniSearch input.txtField 	{ border-radius: 0.5em; font-weight: bold; padding: 0.8em; width: 230px; }
+
+
+	/* Painel Home -Requests */
+	section.panel article div.requests 	{ display: block; float: left; height: 355px; overflow-y: scroll; width: 35%; }
+
+	section.panel article ul.requests li { font-size:0.9em; margin:0 10px 1.6em 1.5em; }
+	section.panel article ul.requests li a { color:white; }
+	section.panel article ul.requests li .category 		{ background-color:#404040; clear:both;	display:block; margin-bottom:0.7em; padding:0.4em 0; }
+	section.panel article ul.requests li .category .pos { background-color:#404040; color:white; margin-right:0.8em; padding:0.4em 8px; font-weight:bold; }
+	section.panel article ul.requests li .text 			{ display:block; font-size:1.1em; line-height:1.2em;	min-height:50px; }
+	section.panel article ul.requests li .thumb a 		{ border:1px solid white; display:block; float:left; margin-right:0.8em; overflow:hidden; }
+	section.panel article ul.requests li .thumb a img 	{ float:left; height:65px; padding:1px; width:93px; }
+	section.panel article ul.requests li .btOrange a 	{ background-color:#404040; float:right; margin-right:0; }
+
+
+
+	/* Utilidade Pública - Home - Box */
+	.utilidadePublica 		{ border:1px solid #ccc; border-right:none; border-left:none; clear:both; display:block; margin:10px 0; overflow:hidden; padding:15px 0; width:99.5%; }
+	.utilidadePublica li 	{ position:relative; width:29.85%; float:left; margin:0 0 0 4.5%; display:inline-block; }
+	.utilidadePublica li:first-child { margin:0; }
+	.utilidadePublica li img { width:100%; height:247px; display:block; }
+	.utilidadePublica li div { position:absolute; bottom:0; width:100%; height:124px; display:block; background:url(../Images/bg_degrade.png) repeat-x }
+	.utilidadePublica li div a { position:absolute; bottom:0; padding:20px; font-size:17px; font-weight:bold; color:#fff; }
+	.utilidadePublica li div a span { font-size:12px; font-weight:lighter; color:#929292; font-style:italic; display:block; padding:4px 0 0 0; }
+
+
+	/* WrapSlider */
+
+	.flex-container a:active, .flexslider a:active, .flex-container a:focus, .flexslider a:focus { outline:none; }
+	.slides, .flex-control-nav, .flex-direction-nav { list-style:none; margin:0; padding:0; }
+	.flexslider { margin:0; padding:0; position:relative; zoom:1; height:145px; overflow:hidden; margin:0 0 0 25px; }
+	.flexslider .slides { zoom:1; width: 100%; }
+	.flexslider .slides>li { width:30.8%; display:inline-block; margin-bottom:10px; margin-right:0.8%; }
+	.flexslider .slides img { display:block; width:100%; }
+	.slides li {  }
+	.slides li a { border:1px solid #1EA450; border-radius:0.5em; display:block; padding:2px; z-index:99999999; position:relative; }
+	.slides li a img { border-radius:0.5em; }
+	.slides li a:hover { background-color:#1EA450; }
+
+	.flexslider .slides li:hover .hover { width:98%; height:133px; border-radius:5px; display:block; position:absolute; background:url(../Images/bg_video.png) no-repeat center center; }
+
+
+	/* Pugin jQuery Gallery Rotate */
+	html[xmlns] .slides { display:block; }
+	* html .slides { height:1%; }
+
+	.slides:after { clear:both; content:"."; display:block; height:0; line-height:0; visibility:hidden; }
+
+	.no-js .slides>li:first-child { display:block; }
+	.flex-viewport { margin-right:30px; margin-left:30px; max-height:2000px; -webkit-transition:all 1s ease; -moz-transition:all 1s ease; transition:all 1s ease; }
+	.loading .flex-viewport { max-height:300px; }
+	.carousel li { margin-right:5px; }
+
+	.flex-direction-nav { *height:0; position:relative; height: 140px; margin-top: -145px; }
+	.flex-direction-nav a { background:#1EA450 url(../images/bg_direction_nav.png) no-repeat; border-radius:0.3em; cursor:pointer; display:block; height:auto; min-height:100%; position:absolute; text-indent:-9999px; top:0; width:20px; }
+	.flex-direction-nav a:hover { background-color:#ff7700; }
+	.flex-direction-nav .flex-prev { background-position:left center; left:0; }
+	.flex-direction-nav .flex-next { background-position:right center; right:0; }
+	.flex-direction-nav .flex-disabled, .flex-direction-nav .flex-disabled:hover { cursor:default; filter:alpha(opacity=20); opacity:0.2 !important; }
+
+
+	/* Wrap Slider */
+	div.wrapSlider { display:block; margin:30px 0 40px 0; width:47%; }
+	div.wrapSlider h2 { display:block; font-size:1.5em; padding:0.5em 0 1em 0.3em; }
+	div.wrapSlider ul.featureSlider { display:block; float:left; overflow:hidden; width:93.3%; }
+	div.wrapSlider ul.featureSlider li a { border:1px solid #1EA450; border-radius:0.5em; display:block; float:left; margin:0 0.6%; padding:2px; width:31%; }
+	div.wrapSlider ul.featureSlider li a img { border-radius:0.5em; display:block; width:100%; }
+	div.wrapSlider ul.featureSlider li a:hover { border-color:#eb5600; }
+	div.wrapSlider p.nav a { background-color:#1EA450; border-radius:0.3em; color:white; display:block; float:left; font-size:1.1em; font-weight:bold; height:auto; min-height:100%; padding:8.76% 0; text-align:center; width:3%; }
+	div.wrapSlider p.nav a:hover { background-color:#ff7700; }
+	div.wrapSlider p.nav.prev a { margin-right:0.4em; }
+	div.wrapSlider p.nav.desactive a, div.wrapSlider p.nav.desactive a:hover { background-color:#ffbc66; cursor:default; }
+	div.wrapSlider.right { float:right; }
+
+
+
+	/* FORM ------------------------------------------------------------------------------------ */
+
+	.wrapContent .content fieldset.simpleForm 			{ padding:0; margin:0; }
+	.wrapContent .content fieldset.simpleForm li 		{ display:block; overflow:hidden; margin-bottom:0.8em; }
+	.wrapContent .content fieldset.simpleForm li img 	{ display:block; float:left; margin:0.4em 1.5em 0 0; }
+	.wrapContent .content fieldset.simpleForm li label, .wrapContent .content fieldset.simpleForm li h3 { display:block; font-weight:bold; padding-bottom:0.2em; }
+	.wrapContent .content fieldset.simpleForm li h3 	{ color:#555252; font-size:1em; padding-top:1em; padding-bottom:0.8em; }
+	.wrapContent .content fieldset.simpleForm li.checkBox { padding-top:1em;}
+	.wrapContent .content fieldset.simpleForm li.checkBox label { display:inline; }
+	.wrapContent .content fieldset.simpleForm .txtField, .txtFieldPolitico { border:1px solid #1EA450; background-color:white;	border-radius:0.5em; padding:1em; width:30%; display:block;	}
+	.wrapContent .content fieldset.simpleForm .txtField.mini { width:16%; }
+	.wrapContent .content fieldset.simpleForm textarea.txtField, .txtFieldPolitico { height:100px; }
+	.wrapContent .content fieldset.simpleForm .info { display:block; padding-top:0.8em; }
+	.wrapContent .content fieldset.simpleForm .infoPassword { display:block; font-size:0.9em; margin:-29px 0 0 20%; position:absolute; }
+	.wrapContent .content fieldset.simpleForm .infoPassword ol { display:block; overflow:hidden; padding-bottom:0.4em; }
+	.wrapContent .content fieldset.simpleForm .infoPassword li { background-color:white; border:1px solid #1EA450; border-radius: 4px; color:transparent; display:block; float:left; height:12px; margin-right:0.1em; padding:0; width:12px; }
+	.wrapContent .content fieldset.simpleForm .infoPassword li.active { background-color:#A5CF3A; }
+	.wrapContent .content fieldset.simpleForm button.orange { /* margin:0 auto; */ margin:0 0 8px;  padding:1em 4em; }
+
+	.wrapContent .content .reenviar-email { padding-top:10px; }
+
+	.wrapContent .content fieldset.simpleForm button.orange.noMarginLeft   	{ margin-left:0; }
+	.wrapContent .content fieldset.simpleForm button.orange.no-margin-left 	{ margin-left:0; }
+	.wrapContent .content fieldset.simpleForm.create 						{ padding:5em 0 0 0; }
+	.wrapContent .content fieldset.simpleForm.create ul li { background-color:transparent; display:block; margin:0 auto; overflow:hidden; padding-bottom:30px !important; }
+	.wrapContent .content fieldset.simpleForm.create ul li .txtField, .txtFieldPolitico { float:left; padding:1em 1.5%; width:96.6%; }
+
+	.size6em { width:6em !important; }
+
+	.simpleForm .formBox { width:29%; float:left; display:inline-block; }
+	.simpleForm .formBox input[type="text"] { width:80% !important; }
+	.simpleForm .formBox select { width: 90% !important; padding: 10px !important; }
+
+	#htmlLiSexo 		{ padding-top:10px; }
+	#htmlLiSexo label 	{ display:inline; }
+
+	.wrapContent .content fieldset.simpleForm.create ul li select.txtField { padding:1em 2%; width:100%; }
+	.wrapContent .content fieldset.simpleForm.create ul li .validate 	{ background:#ffffff url("../images/validate.gif") 0 center no-repeat; color:#6e9323; display:block; float:left; font-weight:bold; margin-left:2%; padding:1.2em; }
+	.wrapContent .content fieldset.simpleForm.create ul li .invalidate 	{ background:#ffffff url("../images/invalidate.gif") 0 center no-repeat; color:red; display:block; float:left; font-weight:bold; margin-left:2%; padding:1.2em; }
+	.wrapContent .content fieldset.simpleForm.create ul li.rightButton  { margin-top:-2em; position:relative; }
+	.wrapContent .content fieldset.simpleForm.create ul li.rightButton button { float:right; font-size:0.85em; margin:0 2% 0 0; padding:1% 2%; }
+
+	.wrapContent .content fieldset.simpleForm.create li.multiLines 						{ clear:both; display:block; }
+	.wrapContent .content fieldset.simpleForm.create li.multiLines span.block 			{ display:block; float:left; margin:0 2.3% 0 0; width:31%; }
+	.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 	{ display:block; float:left; margin:0 1.5% 0 0; width:48.5%; }
+	.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 .txtField { width:95.1%; }
+	.wrapContent .content fieldset.simpleForm.create li.multiLines span.block.letters2 .txtField.halfField { float:left; width:50% !important; }
+
+	.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField 			{ margin-right:1.5%; width:25%; }
+	.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear .txtField.pwdField 	{ width:92.4%; }
+
+	.wrapContent .content fieldset.simpleForm.create li.halfMiddleClear button 	{ font-size:0.85em; margin:3px 0 0 0; padding:1.3em 1.5%;	}
+	.wrapContent .content fieldset.simpleForm.create iframe 					{ height:20em; margin:0 auto; width:100%; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao 			{ padding:0; width:100%; overflow:hidden; }
+
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload 		{ clear:both; overflow:hidden; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li 	{ float:left; margin-right:2%; margin-bottom:0; padding-bottom:0.5em !important; width:31%; background-image:none !important; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li a 	{ background:url("../images/bg_closeColumn.png") no-repeat 0 6px; padding:0; width:100%; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li, #tbImagensAnexos li{ margin-right:2.6%; width:14%; }
+
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li a img { width:100%; margin-bottom:8px; }
+
+	.wrapContent .content fieldset.simpleForm.touch 				{ /* width:50%;max-width:700px;  margin:30px auto 0 auto; background-color:#FAFAFA; border:1px solid #DCDCE0; padding:30px; border-radius:8px; */ }
+	.wrapContent .content fieldset.simpleForm.touch .txtField 		{ width:50%; /* width:95%; */ font:normal 14px "Trebuchet Ms", Arial, sans-serif; }
+	.wrapContent .content fieldset.simpleForm.touch select.txtField { width:52.5%; /* width:100%; */ }
+
+
+	/* MULTILINES */
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.fullsize li, .wrapContent .content fieldset.simpleForm.create.criarSolicitacao .headerFields.fullsize { width:100%; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.fullsize li img.fotoUsuario  { position:absolute; width:150px; height:150px; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.fullsize li.halfMiddleClear .spanSenha { display:block; width:50%; float:left; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao .headerFields { margin:0 auto; }
+	.wrapContent .content fieldset.simpleForm.touch .txtField { width:50%; }
+	.wrapContent .content fieldset.simpleForm.touch .txtField.halfHalf, .wrapContent .content fieldset.simpleForm.touch .txtField.half { width:15%; }
+	.wrapContent .content fieldset.simpleForm.touch select.txtField 		 		{ width:53%; }
+
+	.wrapContent .content fieldset.simpleForm.touch li.multiLines 			 				{ display:block; float:left; width:100%; }
+	.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block 				{ display:block; float:left; padding-right:0.6em; width:53%; }
+	.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block select 		{ width:100%; }
+	.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block.block.letters2 { width:8.5%; }
+	.wrapContent .content fieldset.simpleForm.touch li.multiLines span.block.tripleHalf 	{ width:21.5%; }
+
+
+	/* SOLICITACAO */
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao { padding:0; width:100%; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload	 { clear:both; overflow:hidden; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li { float:left; margin-right:2%; margin-bottom:0; padding-bottom:0.5em !important; width:31%; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload li a { background:url("../images/bg_closeColumn.png") no-repeat 0 6px; padding:0 !important; width:100%; text-indent:15px; }
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li, #tbImagensAnexos li{ margin-right:2.6%;  width:14%; }
+
+
+	/* ORDER TABLE */
+	.contentHeader.wrapContent section.content article .orderTable 		 				{ border:1px solid #d5d7dB; border-radius:0.5em; clear:both; display:block; font-size:0.95em; margin:0 0 2em 0;	overflow:hidden; padding:0.7em 1em; }
+	.contentHeader.wrapContent section.content article .orderTable ul, .contentHeader.wrapContent section.content article .orderTable div { display:block; float:left; width:33.3%; }
+	.contentHeader.wrapContent section.content article .orderTable label 				{ display:block; float:left; line-height:2.7em; margin-right:0.5em; }
+
+
+	.contentHeader.wrapContent section.content article .orderTable ul.pagination 		{ overflow:hidden; display:block; }
+	.contentHeader.wrapContent section.content article .orderTable ul.pagination li 	{ display:block; float:left; margin:2px 0.1em 0 0.1em; }
+	.contentHeader.wrapContent section.content article .orderTable ul.pagination li a 	{ padding:5px 10px; border-radius:0.3em; display:block; float:left; }
+	.contentHeader.wrapContent section.content article .orderTable ul.pagination li a:hover { background-color:#1EA450; color:white; text-decoration:none; }
+	.contentHeader.wrapContent section.content article .orderTable ul.pagination li.active a { background-color:#1EA450; color:white; text-decoration:none; }
+
+	.contentHeader.wrapContent section.content article .orderTable select    	 { background-color:white;	border:1px solid #1EA450; border-radius:0.4em; padding:0.3em; }
+	.contentHeader.wrapContent section.content article .orderTable .perPage 	 { float:right; text-align:right; width:14.5%; }
+
+	.contentHeader.wrapContent section.content article .orderTable.subscribe p   { float:left; margin:0 !important; padding:0 !important; }
+	.contentHeader.wrapContent section.content article .orderTable.subscribe p a { color:white; float:left; }
+	.contentHeader.wrapContent section.content article .orderTable.subscribe p a:hover { text-decoration:none; }
+	.contentHeader.wrapContent section.content article .orderTable.subscribe p fieldset { float:right; margin:0 !important; padding:0; width:40%; }
+	.contentHeader.wrapContent section.content article .orderTable.subscribe p fieldset .txtField { float:left; margin:0 0.7em 0 0; padding:0.5em 0.8em; width:70%; }
+	.contentHeader.wrapContent section.content article .orderTable.subscribe p fieldset button.orange { float:left; padding:0.5em 0.8em; margin:0 0 0 0; width:20%; }
+
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm ul { float:left; width:90%; }
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li  { float:left; width:33%; }
+
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm.formFilterNoticias ul li { float:left; width:25%; }
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li label 			{ display:block; line-height:1em; padding:0.5em 0; width:100%; }
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li .txtField 		{ margin:0 !important; padding:4%; width:90% !important; }
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm ul li select.txtField { margin-left:1% !important; padding:3.6% 2%; width:98% !important; }
+	.contentHeader.wrapContent section.content article .orderTable.simpleForm button { font-size:11px; padding:1.2%; width:10%; position: relative; top: 22px; }
+
+
+	/* BOX SOCIAL */
+	section.content article .boxRanking.greyBox.other 		{ float: right; width: 20%; }
+	section.content article .boxRanking.greyBox.other h2 	{ font-size:15px; font-weight: bold; letter-spacing:0; padding-bottom:4px; }
+	section.content article .boxRanking.greyBox.other p 	{ font-size:13px; line-height:17px; padding-bottom:10px; }
+
+	ul.openSocial 				{ border:1px solid #1EA450; border-radius:0.5em; display:block; margin:0 auto 10px auto; overflow:hidden; padding:0.5em; width:73px; }
+	ul.openSocial li  			{ float:left; margin-bottom:0 !important; padding-bottom:0 !important; }
+	ul.openSocial li a 			{ background:url("../images/bg_openSocial.gif") no-repeat; display:block; float:left; height:24px;margin:0 0.5em; overflow:hidden; text-indent:-9999em; width:23px; }
+	ul.openSocial li.gplus a 	{ background-position:0 0; }
+	ul.openSocial li.facebook a { background-position:-24px 0; }
+	ul.openSocial li.openID a 	{ background-position:right 0; }
+
+
+	/* TABLE ------------------------------------------------------------------------------------ */
+
+	.contentHeader.wrapContent section.content article table 				{ width:100%; margin-bottom:2em; }
+	.contentHeader.wrapContent section.content article table th, .contentHeader.wrapContent section.content article table td { border:1px solid #d5d7dB; padding:0.6em; }
+	.contentHeader.wrapContent section.content article table th 			{ background-color:#6a6c73; border:1px solid #868891; border-top:0; color:white; }
+	.contentHeader.wrapContent section.content article table th:first-child { border-radius:0.5em 0 0 0; border-left:0; }
+	.contentHeader.wrapContent section.content article table th:last-child 	{ border-radius:0 0.5em 0 0; border-right:0;	}
+	.contentHeader.wrapContent section.content article table td 			{ font-size:12px; text-align:center; padding:15px 0; }
+	.contentHeader.wrapContent section.content article table td span 		{ font-weight:bold; display:block; }
+	.contentHeader.wrapContent section.content article table tr.odd td 		{ background-color:#f0f0f0; }
+	.contentHeader.wrapContent section.content article table tr:hover td 	{ background-color:#e3e3e6; }
+	.contentHeader.wrapContent section.content article table tr td.vencido  { background-color: Red; color: #FFF; }
+
+
+	/* SOLICITAÇÃO ------------------------------------------------------------------------------------ */
+
+	.headerSolicitacao .tituloSolicitacao { margin-bottom: 0; }
+
+	.autor-solicitacao		{ width: 50%;  margin: 0 0 15px 0; overflow: hidden;}
+	.autor-solicitacao img 	{ border: solid 1px #1EA450; float: left; margin-right: 5px; width: 33px; height: 33px; }
+	.autor-solicitacao a 	{ color: #1EA450; font-weight: bold;  }
+	.autor-solicitacao span { color: #999; font-size:11px; }
+
+	section .sharebar 				{ background-color:#dad1d1;  border-radius:0.5em; float:left; margin:0 20px 0 0; }
+	section .sharebar .wrapAddThis 	{ height:28px; padding-top:0.8em; }
+	section .sharebar p 			{ float:left; padding-right:1em; line-height:20px !important; font-size:12px !important; padding:0 22px; }
+	section .sharebar div 			{ float:left; margin-right:5px; }
+	section .sharebar .imgReportar 	{ cursor:pointer; margin-right:22px; }
+
+	.divisoria						{ display: block; margin: 1px 23px 0 -15px; float: left; }
+
+	.autor-solicitacao				{ width: 50%;  margin:2px 0 15px 0; overflow: hidden;}
+	.autor-solicitacao img 			{ border: solid 1px #1EA450; float: left; margin-right: 5px; width: 33px; height: 33px; }
+	.autor-solicitacao a 			{ color: #1EA450; font-weight: bold; font-size:14px; }
+	.autor-solicitacao span 		{ color: #999; font-size: .9em; }
+
+	.box-reposta 						{ float: left; width:49%; margin:0 0.5%; }
+	.box-reposta .media 				{ padding-left:0 !important; }
+	.box-reposta .request .media 		{ width:100%  !important; }
+
+	/* Avaliação */
+	.notaAvaliacao { height: 22px; width:150px; margin-top:10px; background: url(../Images/SpriteEstrelas.png) no-repeat 0 0; }
+
+	.estrelas0 { background-position: 0 0px; }
+	.estrelas1 { background-position: 0 -22px; }
+	.estrelas2 { background-position: 0 -44px; }
+	.estrelas3 { background-position: 0 -66px; }
+	.estrelas4 { background-position: 0 -88px; }
+	.estrelas5 { background-position: 0 -110px; }
+
+
+
+	/* CADASTRAR SOLICITAÇÃO ------------------------------------------------------------------------------------ */
+
+	.menu-passos-cadastro-solicitacao	 		{ background: url(../Images/SpriteCadastroSolicitacaoPassos.png) no-repeat 0 0; height: 58px; margin:0 auto 30px auto; width: 813px; }
+	.menu-passos-cadastro-solicitacao.passo1 	{ background-position: 0 -232px; }
+	.menu-passos-cadastro-solicitacao.passo2 	{ background-position:0 -174px; }
+	.menu-passos-cadastro-solicitacao.passo3 	{ background-position:0 -116px; }
+	.menu-passos-cadastro-solicitacao.passo4 	{ background-position:0 -58px; }
+	.menu-passos-cadastro-solicitacao.passo5 	{ background-position:0 0px; }
+
+	.cadastrar-solicitacao.external-box 			{ padding: 15px; background: #dad1d1; width: 96%; float: left; border-radius: 5px; }
+	.cadastrar-solicitacao .internal-option 		{ background: #8e8888 /*url('../Images/icones_cadastro.png') 10px 10px no-repeat*/; font-weight:bold; float: left; margin: 0 4px 5px; padding: 10px 0 10px 10px; width: 31%; border-radius: 5px; color: #FFF; display: table-cell; vertical-align: middle; cursor: pointer; line-height:20px; height:20px; }
+	.cadastrar-solicitacao .internal-option:hover 	{ background-color: #1EA450; }
+	.cadastrar-solicitacao .internal-option img 	{ float:left; margin-right:10px; }
+
+    /*
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Educação'] { background-position:10px -35px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Meio Ambiente'] { background-position:10px -125px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Saúde'] { background-position:10px -170px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Trânsito e Transporte'] { background-position:10px -215px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Água e Esgoto'] { background-position:10px -440px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Esporte e Lazer'] { background-position:10px -260px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Obras'] { background-position:10px -350px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Segurança'] { background-position:10px -305px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Cultura'] { background-position:10px -80px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Habitação'] { background-position:10px -485px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Orçamento'] { background-position:10px -530px; }
+	.cadastrar-solicitacao .internal-option[data-nomesegmento='Serviços Urbanos'] { background-position:10px -395px; }
+    */
+
+	#wizard .internal-wizard 				{ visibility:hidden; }
+	#wizard .internal-wizard.active-step 	{ visibility:visible; }
+
+	#wizard .wizard-control 			{ display: block; width:24%; margin: auto; position: relative; padding: 30px; clear: both; }
+	#wizard .internal-wizard h2  		{ line-height: 35px; padding-bottom:30px; }
+	#wizard .internal-wizard h2 span 	{ color: #FFF; height: 38px; width: 38px; display: block; line-height: 38px; text-align: center; float: left; margin: 0 10px 0 0; font-size: 22px; font-weight: bold; background-color:#1EA450; border-radius:6px; }
+	#wizard .wizard-control img 		{ cursor: pointer; }
+	#wizard .wizard-control.final 		{ width: 40%; }
+
+	.confirmar-cadastro 				{ color: #fff; float:right; bottom: 6px; position:relative; font-size: 16px; font-weight: bold; border-radius: 0.5em; width: auto !important; padding: 1em; background: #1EA450; cursor:pointer; border:none; }
+
+	.tipo-solicitacao-wizard 							{ width: 29%; display: inline-block; float: left; margin: 0 5px 5px 0; background: #dad1d1; border-radius: 5px; margin-bottom: 10px; padding: 8px 10px; cursor: pointer; }
+	.tipo-solicitacao-wizard span.radio-check 			{ display: block; width: 15px; height: 15px; background: url(../Images/CircleRadio.png) no-repeat 0 0 transparent; float: left; position: relative; top: 1px; margin-right: 5px; }
+	.active span.radio-check, span.radio-check:hover 	{ background-position: 0 -15px; }
+
+
+	.contentHeader.wrapContent section.content article .downloads 					{ margin-top:3em; padding-bottom:2.3em; margin-bottom:10px; }
+	.contentHeader.wrapContent section.content article .downloads li a 				{ background:url("../images/bg_documentsIcons.gif") no-repeat; border-bottom:1px solid #ccc; display:block; float:left; margin:0 1.3em 0 0; padding:0.5em 0.5em 0.5em 1.5em; }
+	.contentHeader.wrapContent section.content article .downloads li.word a 		{ background-position:0 6px; }
+	.contentHeader.wrapContent section.content article .downloads li.excel a 		{ background-position:0 -21px; }
+	.contentHeader.wrapContent section.content article .downloads li.powerpoint a 	{ background-position:0 -47px; }
+	.contentHeader.wrapContent section.content article .downloads li.pdf a 			{ background-position:0 -74px; }
+
+
+	.wrapContent .content fieldset.simpleForm.create.criarSolicitacao ul.downloads.upload.images li, #tbImagensAnexos li{ margin-right:2.6%; width:14%; }
+
+	#lblImagensInseridas  ul			{ width:100%; }
+	#tbImagensAnexos li a 				{ padding:0; }
+	#tbImagensAnexos .delete-arquivo 	{ }
+	#tbImagensAnexos li img 			{ height:auto; width:100%; }
+
+	#tbImagensAnexos h4 				{ font-size: 40px; }
+
+	.previsualizacao br 				{ display:none; }
+	.previsualizacao li 				{ display:block; clear:both; overflow:hidden; font-size:13px; line-height:25px ;padding-bottom:15px; margin-bottom:15px; border-bottom:1px solid #F1F1F1; }
+	.previsualizacao li strong 			{ font-weight:bold; padding-right:20px; display:block; clear:both; font-size:14px; }
+
+	.previsualizacao #mapaLocalizacao 	{ margin:0 auto; width:100% !important; }
+
+	/* VEREADOR */
+	#selecao-vereador			{ width: 99%; border-top:1px solid #F1F1F1; padding-top:15px; }
+	#selecao-vereador li  		{ float: left; width: 27.3%; height:50px; display:block; margin-bottom:15px; margin-left:5%; }
+	#selecao-vereador li > img 	{ margin-right:4px; }
+	#selecao-vereador li > img, #selecao-vereador li > div  { display:inline-block; vertical-align:middle; }
+	#selecao-vereador li > div.nome { width:60%; }
+
+
+	/* FACEBOOK ------------------------------------------------------------------------------------------------- */
+
+	.coment-facebook 				{ clear:both; }
+	.fb-comments.fb_iframe_widget  	{ width:100%; }
+	.contentHeader.wrapContent section.content article .fb-comments, .contentHeader.wrapContent section.content article .fb-comments *, .fb-comments iframe { width:100% !important; }
+
+
+	.contentHeader.wrapContent section.content article .requestDetails 					{ margin:0 0 15px 0; }
+	.contentHeader.wrapContent section.content article .requestDetails h2 				{ border-bottom:1px solid #A5CF3A; font-size:20px; margin-bottom:10px; padding:1em 0 0.2em 0; }
+
+	.contentHeader.wrapContent section.content article .requestDetails div.local 		{ float:left; overflow:hidden; width:49%; margin:0 0.5%; }
+	.contentHeader.wrapContent section.content article .requestDetails div.local iframe { display:block; float:left; height:20em; margin-right:10px; width:100%;	}
+	.contentHeader.wrapContent section.content article .requestDetails div.local span 	{ font-weight:bold;	}
+	.contentHeader.wrapContent section.content article .requestDetails div.local p 		{ font-size:12px; padding-bottom:5px; }
+
+	.contentHeader.wrapContent section.content article .requestDetails div.request 		{ clear:both; display:block; overflow:hidden; padding:0 0 1em 0; }
+	.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction 			{ padding-top:4em;	width:31.5em; }
+	.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li a 		{ background:#A5CF3A url("../images/bgLikeDontLike.png") no-repeat 2em 0.7em; border:none; color:white; padding:1.2em 2.5em 1.2em 6.4em; text-align:left; width:5.2em; }
+	.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li a span 	{ display:block; }
+	.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li a:hover  { background-color:#ff9b1a; }
+	.contentHeader.wrapContent section.content article .requestDetails div.request .userInteraction li.no a 	{ background-position:1.2em -4em; width:7.1em !important; }
+
+	.contentHeader.wrapContent section.content article .requestDetails div.request #mapaSolicitacao { width:100% !important; height:190px !important; }
+	.contentHeader.wrapContent section.content article .requestDetails div.media  		{ display:block; float:left; overflow:hidden; width:49%; margin:0 0.5% 0 0.5%; }
+
+	.contentHeader.wrapContent section.content article .requestDetails div.thumbs 			 { display:block; overflow:hidden; }
+	.contentHeader.wrapContent section.content article .requestDetails div.thumbs li a 		 { border:1px solid #A5CF3A; border-radius:0.4em; display:block; float:left; margin:0 0.5% 7px 0.5%; padding:0.3%; width:23.05%; }
+	.contentHeader.wrapContent section.content article .requestDetails div.thumbs li a img 	 { border-radius:0.4em; display:block; float:left; height:auto; margin:0 auto; width:100%; }
+	.contentHeader.wrapContent section.content article .requestDetails div.thumbs li a:hover { border-color:#1EA450; }
+	.contentHeader.wrapContent section.content article .requestDetails div.thumbs .allPosts a { display:block; float:right; font-size:0.85em; font-weight:bold; margin-top:0.5em; }
+	.contentHeader.wrapContent section.content article .requestDetails .thumbs 				  { display:block; float:left; width:100%; }
+
+	.contentHeader.wrapContent section.content article .requestDetails hr 	{ display:none; }
+	.contentHeader.wrapContent section.content article .downloads 		 	{ margin-top:0; margin-bottom:25px; }
+
+
+	/* Detalhe Solicitação / Comentários ------------------------------------------------------------------------------------------------- */
+
+	.contentHeader.wrapContent section.content article .mapaTotal 						{ width:100% !important; }
+	.contentHeader.wrapContent section.content article .requestDetails div.local.total 	{ width:50%; float:right; margin-bottom:15px; }
+
+	.contentHeader.wrapContent section.content article .requestDetails.comments 						{ background-color:#F7F7F7; border-top:1px solid #EEEEEE; border-bottom:2px solid #E4E8E9; border-radius:7px; padding:10px; overflow:hidden; margin-bottom:20px !important; }
+	.contentHeader.wrapContent section.content article .requestDetails.comments .autor-solicitacao 		{ width:100%; padding-bottom:10px; border-bottom:1px solid #E2E2E2; }
+	.contentHeader.wrapContent section.content article .requestDetails.comments .autor-solicitacao a	{ font-size:12px; display:block; }
+	.contentHeader.wrapContent section.content article .requestDetails.comments .autor-solicitacao br	{ display:none; }
+	.contentHeader.wrapContent section.content article .requestDetails.comments .autor-solicitacao img	{ margin-right:10px; }
+	.contentHeader.wrapContent section.content article .requestDetails.comments p 						{ font-size:12px; padding-bottom:5px; }
+
+	.contentHeader.wrapContent section.content article .box-info-solicitacao 	{ float:left; width:50%; }
+	.contentHeader.wrapContent section.content article .box-info-solicitacao p	{ font-size:12px; line-height:17px; }
+	.contentHeader.wrapContent section.content article .box-info-solicitacao .autor-solicitacao a { font-size:12px; }
+	.contentHeader.wrapContent section.content article .box-info-solicitacao .sharebar { width:90%; }
+
+	.contentHeader.wrapContent section.content article .box-info-solicitacao .autor-solicitacao 				{ float:left; }
+	.contentHeader.wrapContent section.content article .box-info-solicitacao .autor-solicitacao.apoio-politico 	{ float:right; width:40%; }
+	.contentHeader.wrapContent section.content article .box-info-solicitacao #lblSolicitacao 					{ clear:both; display:block; height:148px; }
+
+
+	/* Resposta */
+	#divResposta 					{ background-color:#ECECEC; border:1px solid #D0D6DA; border-top-width:2px; border-bottom-width:2px; padding:10px 15px; border-radius:7px; margin-bottom:20px; clear:both; }
+	#divResposta p 					{ font-size:12px; }
+	#divResposta textarea.txtField 	{ margin:4px 0; width:97.5%; font:normal 12px "Trebuchet Ms", Arial, sans-serif; }
+	#btCadastrar 	{ float:right; }
+
+
+
+	/* PERFIL USUARIO -------------------------------------------------------------------------------- */
+
+	.perfilUsuario 					{ padding:25px 25px 10px 25px; display:block; border-bottom:1px solid #F1F1F1; }
+	.perfilUsuario h1 				{ font-size:30px; color:#1EA450; }
+	.perfilUsuario .segmento_tipo 	{ font-size:14px; color:#1EA450; margin:0 0 7px 0; display:block; }
+	.perfilUsuario .titDefault 		{ font-size:16px; color:#5a5858; display:block; margin:0 0 10px 0; }
+
+	.perfilUsuario .alingleft 		{ float:left; margin:0 25px 0 0; }
+	.perfilUsuario ul li 			{ display:block; margin:0 0 0px 0; }
+	.perfilUsuario ul li a 			{ font-size:14px; color:#555252 !important; padding:0 0 0 10px; text-decoration:underline; background:url(../Images/marcador-default.png) no-repeat 0; }
+
+	.perfilSolicitacoes h2 						{ font-size:20px; color:#1EA450; padding:0 0 5px 0; margin:0 0 20px 0; border-bottom:1px solid #1EA450 }
+	.perfilSolicitacoes ul li 					{ display:block; overflow:hidden; margin:0 0 20px 0; padding:0 0 20px 0; border-bottom:1px solid #d9d9d9 }
+	.perfilSolicitacoes ul li .alingleft 		{ float:left; margin:0 25px 0 0; }
+	.perfilSolicitacoes ul li .titDefault 		{ font-size:17px; font-weight:bold; color:#1EA450; display:block; }
+	.perfilSolicitacoes ul li .segmento_tipo 	{ font-size:13px; color:#555252; margin:5px 0 10px 0; font-weight:lighter; }
+	.perfilSolicitacoes ul li p 				{ font-size:14px; line-height:20px; font-weight:lighter; }
+	.simplemodal-container 						{ width:960px; height:500px; }
+
+	.perfilUsuario .infoVereador 				{ display:block; float:left; }
+	.perfilUsuario .infoVereador p 				{ float:left; padding:0 50px 6px 0; }
+	.perfilUsuario .infoVereador p strong 		{ display:block; }
+
+	.perfilUsuario ul.infoVereadorSocial 		{ float:left; width:500px; padding-top:5px; }
+	.perfilUsuario ul.infoVereadorSocial li 	{ float:left; display:block; width:32px; height:32px; margin-right:10px; list-style: none; color:transparent; }
+	.perfilUsuario ul.infoVereadorSocial li a  	{ background-image:none; padding:0; }
+
+	.infoVereadorExtra 							{ display:block; clear:both; width:80%; margin:0 auto 0 auto; }
+	.infoVereadorExtra div 						{ width:50%; float:left; }
+	.infoVereadorExtra div h5 					{ padding-top:30px; }
+	.infoVereadorExtra div ul li 				{ margin-bottom:0; }
+
+
+	/* PERFIL VEREADOR -------------------------------------------------------------------------------- */
+
+	ul.info-vereadores-resumido 			{ display:block; float:left; overflow:hidden; padding-top:5px; }
+	ul.info-vereadores-resumido li 			{ display:block; float:left; width:50%; padding-bottom:8px; }
+	ul.info-vereadores-resumido li strong 	{ display:block; line-height:14px; }
+
+	.info-vereador-total 					{ display:block; clear:both; padding-top:30px; }
+	.info-vereador-total h2 				{ font-size: 20px; color: #FA5B00; padding: 0 0 2px 0; margin: 0 0 10px 0; border-bottom: 1px solid #FDC8AA; }
+	.info-vereador-total ul 				{ display:block; padding-bottom:20px; font-size:13px; }
+
+
+
+	/* FOOTER -------------------------------------------------------------------------------- */
+
+	footer 				{ background-color:#333; margin-top:60px; overflow:hidden; padding:3em 100px; }
+	footer .direitos 	{ clear:both; width:100%; float:left; display:block; font-size:13px; font-weight:lighter; color:#fff; border-top:1px dotted #877979; margin:35px 0 0 0; padding:10px 0 0 0; }
+	footer .direitos a  { color:#fff; float:right; }
+
+	footer h1 a 	{ background:url("../images/bg_footer.gif") no-repeat; display:block; float:left; height:70px; overflow:hidden; text-indent:-9999em; width:173px; margin:0 70px 0 0; }
+	footer nav h3 	{ font-size:16px; color:#fff; margin:0 0 5px 0; }
+
+	footer nav 			{ display:block; float:left; width:24%; }
+	footer nav ul 		{ }
+	footer nav ul li 	{ display:inline-block; min-width:175px; height:20px; padding:0 0 0 0; }
+
+	footer nav ul li a 			{ color:#d7d2d2; display:block; float:left; font-size:13px; font-weight:lighter; }
+	footer nav ul li a:hover 	{ text-decoration:underline; }
+	footer .banner a 			{ display:block; float:right; }
+
+
+	@media only screen and (max-device-width: 320px){
+
+		.main-header h1 a { float:none; margin-left:auto; margin-right:auto; }
+
+		.main-header .description { display:none; }
+	}
+
+.clearfix:before,
+.clearfix:after {
+content: " "; /* 1 */
+display: table; /* 2 */
+}
+
+.clearfix:after {
+clear: both;
+}
+
+/*
+* For IE 6/7 only
+* Include this rule to trigger hasLayout and contain floats.
+*/
+
+.clearfix {
+*zoom: 1;
+}
+
+.fRight { float: right !important; }
+.fLeft { float:left !important; }
+
+.notification_bubble {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    padding: 0px 3px 0px 2px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+    border-radius: 30px;
+    box-shadow: 1px 1px 1px gray;
+    height: 17px;
+    line-height: 17px;
+
+    /* The following is CSS3, but isn't crucial for this technique to work. */
+    /* Keep in mind that if a browser doesn't support CSS3, it's fine! They just won't have rounded borders and won't have a box shadow effect. */
+    /* You can always use a background image to produce the same effect if you want to, and you can use both together so browsers without CSS3 still have the rounded/shadow look. */
+    border-radius:30px;
+    box-shadow:1px 1px 1px gray;
+}
+
+#divChats
+{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+}
+
+#divChats .chat-window
+{
+    width: 180px;
+    height: 250px;
+    background: #FFF;
+    border: 1px solid orange;
+    float: right;
+    position: relative;
+    margin-left: 5px;
+}
+
+#divChats .chat-window .chat-content,
+#divChats .chat-window .users-content
+{
+    font-size:11px;
+    height: 195px;
+    overflow-y:scroll;
+}
+
+#divChats .chat-window .chat-content .username
+{
+    font-weight:bolder;
+    font-style: italic;
+}
+
+#divChats .chat-window .chat-content ul
+{
+    margin-left: 3px;
+}
+
+#divChats .chat-window .chat-content ul li
+{
+    margin-bottom: 3px;
+}
+
+#divChats .chat-window .chat-title
+{
+    top:0;
+    left:1px;
+    width:175px;
+    height:24px;
+    font-size:12px/16px;
+    background: orange;
+    margin:0;
+    padding:0;
+    line-height:22px;
+    padding-left:5px;
+    color: #FFF;
+}
+
+#divChats .chat-window .chat-btnclose
+{
+    position:absolute;
+    right:5px;
+    top:4px;
+    font-size:10px;
+    cursor:pointer;
+    color: #FFF;
+}
+
+#divChats .chat-window .chat-input,
+#divChats .chat-window .chat-buscausuario
+{
+    position: absolute;
+    bottom:0;
+    left:1px;
+    width: 178px;
+    border: 1px solid #D3D3D3;
+    padding:0;
+    margin:0;
+    height:28px;
+}
+
+#ulUsuarios li
+{
+    margin: 2px;
+    padding: 2px;
+    background: #EEEEEE;
+    cursor: pointer;
+}
+
+.contentHeader .calendario { padding-left:20px; margin-bottom:10px;}
+.contentHeader .calendario > div { float: left; }
+.contentHeader .calendario .atividades {margin-left: 20px;}
+
+.segmento_tipo.perfil-politico { margin-bottom: 0 !important; }
+.data-abertura { font-size: 12px !important; }
+.data-abertura .data { font-style: italic; }
+
+#loading { position: fixed; top: 0; left: 0; bottom: 0; right: 0; width: auto !important; height: auto !important; background-color: rgba(255, 255, 255, 0.5); } 
+
+#loading .fundoBranco { position: fixed; top: 50%; left: 50%; margin-left: -33px; margin-top: -33px; width: 66px !important; height: 66px !important; padding: 15px; background-color: #FFF; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); } 
+

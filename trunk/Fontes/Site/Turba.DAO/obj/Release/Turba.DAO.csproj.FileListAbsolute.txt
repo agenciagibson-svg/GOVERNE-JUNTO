@@ -1,0 +1,8 @@
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\bin\Release\Turba.DAO.dll.config
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\bin\Release\Turba.DAO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\bin\Release\Turba.DAO.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\bin\Release\WdCalendar.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\bin\Release\WdCalendar.pdb
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\obj\Release\Turba.DAO.csprojResolveAssemblyReference.cache
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\obj\Release\Turba.DAO.dll
+E:\projetos\Policard\governeaqui\vDesenvolvimento\Fontes\Site\Turba.DAO\obj\Release\Turba.DAO.pdb

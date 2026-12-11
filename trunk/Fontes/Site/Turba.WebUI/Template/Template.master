@@ -1,0 +1,99 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Template.master.cs" Inherits="Template_Template" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>OSUberlandia - Seu direito de agir</title>
+</head>
+<body>
+    <form runat="server">
+    <table width="700" border="0" align="center" cellpadding="0" cellspacing="0">
+        <tr>
+            <td>
+                <table width="700" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                        <td height="4" bgcolor="#1EA450">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="40" bgcolor="#1EA450">
+                            &nbsp;
+                        </td>
+                    </tr>
+                    <tr>
+                        <td bgcolor="#1EA450">
+                            <table width="600" border="0" align="center" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td width="50%">
+                                        <a id="lnkGoverne" runat="server" href="http://www.http://governe.precisatecnologia.net.br" target="_blank">
+                                            <img id="imgLogoGoverne" runat="server" src="img/logo_governe.jpg" alt="OSUberlandia"
+                                                style="display: block" /></a>
+                                    </td>
+                                    <td width="50%" align="right">
+                                        <font style="font: 24px Arial; color: #fff;"><asp:literal ID="ltrTituloEmail" runat="server"></asp:literal></font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="40" bgcolor="#1EA450">
+                            &nbsp;
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img id="imgBgHeader" runat="server" src="img/bg_header.jpg" style="display: block" />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table width="700" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                        <td width="50" valign="top">
+                            <img id="imgBgContentLeft" runat="server" src="img/bg_content-left.jpg" style="display: block" />
+                        </td>
+                        <asp:ContentPlaceHolder runat="server" ID="conteudoEmail">
+                        </asp:ContentPlaceHolder>
+                        <td width="50" align="right" valign="top">
+                            <img id="imgBgContentRight" runat="server" src="img/bg_content-right.jpg" style="display: block" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td height="50" bgcolor="#968787">
+                <table width="600" border="0" align="center" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td>
+                            <font style="font: 12px Arial; color: #d9d4d4;"><strong>OSUberlandia</strong> - Seu direito de agir</font>
+                        </td>
+                        <td align="right">
+                            <a href="#" id="lnkGoverneHome" runat="server" style="font: 12px Arial; color: #fff; text-decoration: underline;">Home</a>&nbsp;&nbsp;&nbsp;
+                            <a href="#" id="lnkGoverneCadastrar" runat="server" style="font: 12px Arial; color: #fff; text-decoration: underline;">Cadastrar</a>&nbsp;&nbsp;&nbsp;
+                            <a href="#" id="lnkGoverneComoFunciona" runat="server" style="font: 12px Arial; color: #fff; text-decoration: underline;">Como funciona</a>&nbsp;&nbsp;&nbsp;
+                            <a href="#" id="lnkGoverneContato" runat="server" style="font: 12px Arial; color: #fff; text-decoration: underline;">Contato</a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    </form>
+</body>
+</html>

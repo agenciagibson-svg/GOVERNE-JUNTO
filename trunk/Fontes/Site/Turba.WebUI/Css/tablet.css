@@ -1,0 +1,73 @@
+  
+/*  HEADER -------------------------------------------------------------------------------- */
+
+    .main-header h1 a         { margin-right:30px; }
+    .main-header .description { padding:35px 0 0 0 !important; font-size:26px; float:none; width:auto; }
+    .main-header nav ul li a  { width:16%; }
+
+    #divAvisoLoginExpirar     { display:none; }
+
+ /* HOME -------------------------------------------------------------------------------- */
+
+    section .boxEvolucao      { display:none !important; }
+    section .boxRanking       { display:none !important; }
+    section.panel nav.primary { display:none; }
+
+    section .blockBox .box                  { width:46.75%; }
+    section .blockBox .box:nth-child(3n+3)  { margin-right:2%; }
+
+    section .blockBox .box:nth-child(2n+2)  { margin-right:0; }
+
+    div.wrapSlider        { margin-left:0; margin-top:0; margin-bottom:0; width:44.4%; }
+    div.wrapSlider.right  { margin-right:2%; }
+
+    .flexslider .slides >li   { width:90%; }
+    div.wrapSlider h2         { padding-top:0 !important; }
+
+  section .miniSearch button  { margin-top:0px; margin-right:0; }
+
+
+
+ /* FILTER COLUMN -------------------------------------------------------------------------------- */
+
+    .contentHeader.wrapContent section.content.hasColumn article  { width:96%; float:none; }
+    .contentHeader.wrapContent section.filter                     { float:none; clear:both; width:96%; overflow:hidden; }
+    .contentHeader.wrapContent section.filter ul                  { overflow:hidden; }
+    .contentHeader.wrapContent section.filter ul li a             { float:left; display:block; width:29.7%; margin:0 1% 6 px 1%; }
+    .contentHeader.wrapContent section.filter article             { margin-top:40px !important; }
+
+
+ /* FILTER COLUMN -------------------------------------------------------------------------------- */
+
+    .cadastrar-solicitacao .internal-option   { width:30%; padding:10px 1.2% 10px 1.2%; }
+    .menu-passos-cadastro-solicitacao.passo1  { display:none; }
+
+    .cadastrar-solicitacao.external-box       { padding:2%; }
+
+
+    #wizard .wizard-control                 { width:190px; }
+    #wizard .wizard-control img             { float: left; }
+    #wizard .wizard-control img:first-child { margin-right:10px; }
+    #wizard .wizard-control.final           { width:310px; }
+
+
+ /* TABLE -------------------------------------------------------------------------------- */
+
+  .orderTable:first-child { display: none !important; }
+
+  .orderTable .order   { display:none !important; }
+  .orderTable .perPage { display:none !important; }
+
+  .contentHeader.wrapContent section.content article table tr th:nth-child(5) { display:none; }
+  .contentHeader.wrapContent section.content article table tr td:nth-child(5) { display:none; }
+
+  .contentHeader.wrapContent section.content article table tr th:nth-child(6) { display:none; }
+  .contentHeader.wrapContent section.content article table tr td:nth-child(6) { display:none; }
+
+  .contentHeader.wrapContent section.content article table tr th:last-child { display:block; }
+  .contentHeader.wrapContent section.content article table tr td:last-child { display:block; }
+
+
+ /* FOOTER -------------------------------------------------------------------------------- */
+    
+    .like-box-facebook { display:none; }

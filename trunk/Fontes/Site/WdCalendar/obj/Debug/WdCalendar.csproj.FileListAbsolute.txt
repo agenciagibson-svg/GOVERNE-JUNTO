@@ -1,0 +1,14 @@
+D:\Projetos\Turba\vDesenvolvimento\Fontes\Site\WdCalendar\bin\Debug\WdCalendar.dll
+D:\Projetos\Turba\vDesenvolvimento\Fontes\Site\WdCalendar\bin\Debug\WdCalendar.pdb
+D:\Projetos\Turba\vDesenvolvimento\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.dll
+D:\Projetos\Turba\vDesenvolvimento\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.pdb
+E:\projetos\Policard\governe\trunk\Fontes\Site\WdCalendar\bin\Debug\WdCalendar.dll
+E:\projetos\Policard\governe\trunk\Fontes\Site\WdCalendar\bin\Debug\WdCalendar.pdb
+E:\projetos\Policard\governe\trunk\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.dll
+E:\projetos\Policard\governe\trunk\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.pdb
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\bin\Debug\WdCalendar.dll
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\bin\Debug\WdCalendar.pdb
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.csproj.AssemblyReference.cache
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.csproj.CoreCompileInputs.cache
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.dll
+E:\projetos\GoverneJunto_Hebinho\trunk\Fontes\Site\WdCalendar\obj\Debug\WdCalendar.pdb

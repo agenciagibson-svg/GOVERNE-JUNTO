@@ -1,0 +1,60 @@
+﻿.box_calendario
+{
+    border: 1px solid #000;
+    height: 175px;
+    position: relative;
+    width: 250px;
+}
+
+.box_calendario .nome-mes-ano
+{
+    margin: 5px 0 10px 0;
+    padding: 0;
+    text-align: center;
+}
+
+.box_calendario .btn-voltar, .box_calendario .btn-avancar
+{
+    position: absolute;
+    top: 5px;
+}
+
+.box_calendario .btn-voltar
+{
+    left: 15px;
+}
+.box_calendario .btn-avancar
+{
+    right: 15px;
+}
+.box_calendario ul.nome-dia
+{
+    margin: 0;
+    padding: 0;
+}
+.box_calendario ul.nome-dia li, .box_calendario ul.dias li
+{
+    list-style: none;
+}
+
+.box_calendario ul.nome-dia li, .box_calendario ul.dias li
+{
+    float: left;
+    text-align: center;
+    width: 14.25%;
+}
+
+.box_calendario ul.nome-dia li
+{
+    cursor: default;
+}
+
+.box_calendario ul.nome-dia li.dia.selecionavel
+{
+    cursor: pointer;
+}
+
+.box_calendario ul.nome-dia li.dia.atividade
+{
+    background: #DEDEDE;
+}
