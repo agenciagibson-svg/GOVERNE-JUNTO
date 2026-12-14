@@ -1,0 +1,25 @@
+/* iPhone e iPad: posições de rodapé e topo calculadas pela tela real (ver ios.js) */
+html.iosapp{--gap:0px;--sab:env(safe-area-inset-bottom,0px)}
+html.gapfix{min-height:calc(100% + var(--gap))}
+html.gapfix body{min-height:calc(100% + var(--gap))}
+/* abertura: de borda a borda */
+html.iosapp .splash{top:0;bottom:calc(-1 * var(--gap));height:auto;min-height:0}
+html.iosapp .sp-in{padding-bottom:calc(var(--sab) + 28px)}
+/* barra de abas mais baixa, colada na área do indicador */
+html.iosapp .tabs{bottom:calc(max(var(--sab) - 10px, 12px) - var(--gap))}
+html.iosapp .ph{min-height:calc(100dvh + var(--gap));padding-bottom:calc(var(--sab) + 104px)}
+html.iosapp .ph.nb,html.iosapp .flow .ph{padding-bottom:calc(var(--sab) + 104px)}
+html.iosapp .fix{bottom:calc(-1 * var(--gap));padding-bottom:calc(max(var(--sab),14px) + 10px)}
+html.iosapp .sheet{bottom:calc(-1 * var(--gap));padding-bottom:calc(var(--sab) + 96px)}
+html.iosapp .mapc{bottom:calc(-1 * var(--gap))}
+html.iosapp .modal-bg{bottom:calc(-1 * var(--gap));padding-bottom:calc(var(--sab) + 16px)}
+html.iosapp .lightbox{bottom:calc(-1 * var(--gap))}
+@media (min-width:860px){
+  html.iosapp .ph{padding-bottom:calc(var(--sab) + 40px)}
+  html.iosapp .sheet{padding-bottom:calc(var(--sab) + 20px)}
+  html.iosapp .rail{height:calc(100vh + var(--gap))}
+}
+/* topo: no iOS novo a barra de status se adapta ao fundo, então a faixa fica clara e fosca */
+html.ios26 .sbar{background:rgba(247,245,240,.86);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4)}
+html.ios26 .splash .veil{background:linear-gradient(180deg,rgba(247,245,240,.40) 0%,rgba(247,245,240,.58) 50%,rgba(247,245,240,.88) 100%)}
+html.iosapp:not(.instalado) .sbar{display:none}
