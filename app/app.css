@@ -81,28 +81,14 @@ input:checked+.sw{background:var(--vd)}input:checked+.sw:after{transform:transla
 @media (min-width:860px){.hdlogo{visibility:hidden}}
 @media (max-width:859px){.toastbox{left:16px;right:16px;bottom:auto;top:calc(env(safe-area-inset-top) + 12px);align-items:center}}
 /* abertura */
-.splash{position:fixed;inset:0;overflow:hidden;background:#0E2A47;color:#fff}
-.splash .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center}
-.splash .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,42,71,.30) 0%,rgba(14,42,71,.20) 45%,rgba(14,42,71,.88) 78%,#0E2A47 100%)}
-.splash .band{position:absolute;left:-18%;top:-8%;width:86%;height:86%;transform:rotate(-5deg);transform-origin:top left}
-.splash .band i{position:absolute;display:block}
-.splash .b1{inset:0;background:#124A75;box-shadow:0 30px 60px rgba(0,0,0,.25)}
-.splash .b2{left:52%;right:0;top:9%;bottom:30%;background:#175E94}
-.splash .sqm{position:absolute;left:6%;top:calc(env(safe-area-inset-top) + 48px);width:92px;height:92px;background:#AF1555;transform:rotate(-5deg)}
-.splash .sqv{position:absolute;left:44%;top:63%;width:84px;height:84px;background:#539E49;transform:rotate(-5deg)}
-.splash .vs{position:absolute;right:-18px;top:calc(env(safe-area-inset-top) + 24px);display:flex;gap:6px;width:62%}
-.splash .vs svg{flex:1;max-width:76px}
-.sp-in{position:relative;height:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 96px) 24px calc(env(safe-area-inset-bottom) + 28px)}
-.sp-logo{height:44px;width:auto;align-self:flex-start;margin-left:28px}
-.sp-tags{margin:auto 0 0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding-bottom:8px;font-family:var(--disp);font-weight:800;font-stretch:75%;letter-spacing:-.01em;text-transform:uppercase;line-height:.86}
-.tg{display:inline-block;transform:rotate(-5deg);transform-origin:left bottom;padding:.14em .2em .06em}
-.tg1{background:#DFA128;color:#3D3E40;font-size:46px;margin-left:-6px}
-.tg2{background:#FFFDF7;color:#124A75;font-size:76px;margin-left:6px}
-.sp-sub{font-size:18px;font-weight:700;margin:18px 0 28px 6px;transform:rotate(-5deg);transform-origin:left;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.splash{position:fixed;inset:0;overflow:hidden;background:#F7F5F0}
+.splash .bg{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;object-position:62% center;filter:blur(5px) saturate(1.1)}
+.splash .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,245,240,.40) 0%,rgba(247,245,240,.58) 50%,rgba(247,245,240,.88) 100%)}
+.sp-in{position:relative;height:100%;max-width:520px;margin:0 auto;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 24px) 24px calc(env(safe-area-inset-bottom) + 28px)}
+.sp-mid{flex:1;display:grid;place-items:center}
+.sp-logo{width:min(64vw,260px);height:auto;filter:drop-shadow(0 10px 30px rgba(14,42,71,.18));animation:spin-in .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes spin-in{from{opacity:0;transform:scale(.92)}}
 .sp-bt{display:flex;flex-direction:column;gap:10px}
-.sp-gov{background:#fff;color:#0E2A47}.sp-gov:hover{background:#F7F5F0;color:#0E2A47}
-.sp-ln{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.sp-ln:hover{background:rgba(255,255,255,.2);color:#fff}
-@media (min-width:860px){.splash .band{width:52%;left:-6%}.splash .sqv{left:28%}.splash .vs{width:30%;right:4%}.tg1{font-size:64px}.tg2{font-size:112px}.sp-in{max-width:none;margin:0;padding-left:7%;padding-right:7%;width:min(620px,100%)}}
-@media (max-height:700px){.tg1{font-size:38px}.tg2{font-size:62px}.sp-in{padding-top:calc(env(safe-area-inset-top) + 72px)}}
-@media (max-width:859px){.splash .band{width:74%;left:-20%;height:80%}.splash .b2{left:58%;bottom:34%}.splash .sqv{display:none}.sp-logo{height:50px;margin-left:22px}.splash .sqm{width:84px;height:84px}.splash .bg{object-position:72% center}}
+.sp-ln{background:rgba(255,255,255,.72);color:#3D3E40;border:1px solid rgba(61,62,64,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.sp-ln:hover{background:#fff;color:#124A75}
+@media (min-width:860px){.sp-logo{width:300px}}
