@@ -1,7 +1,5 @@
 /* iPhone e iPad: posições de rodapé e topo calculadas pela tela real (ver ios.js) */
 html.iosapp{--gap:0px;--sab:env(safe-area-inset-bottom,0px)}
-html.gapfix{min-height:calc(100% + var(--gap))}
-html.gapfix body{min-height:calc(100% + var(--gap))}
 /* abertura: de borda a borda */
 html.iosapp .splash{top:0;bottom:calc(-1 * var(--gap));height:auto;min-height:0}
 html.iosapp .sp-in{padding-bottom:calc(var(--sab) + 28px)}
