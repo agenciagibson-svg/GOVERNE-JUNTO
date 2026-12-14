@@ -2,6 +2,9 @@
 const {rpc,esc,ST,chip,SERV,servOf,sico,PIN,dt,dia,rel,toast,modal,lightbox,compress} = GJ;
 const ua=navigator.userAgent; const isAndroid=/Android/i.test(ua)||new URLSearchParams(location.search).get('plataforma')==='android';
 document.documentElement.classList.add(isAndroid?'android':'ios');
+// sem zoom: o app tem que se comportar como app nativo
+['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault(),{passive:false}));
+document.addEventListener('touchmove',e=>{ if(e.touches.length>1&&!e.target.closest('.leaflet-container')) e.preventDefault(); },{passive:false});
 if('serviceWorker' in navigator) navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{});
 const S={token:localStorage.getItem('gj_app_token'),me:null,d:{},draft:null,maps:[]};
 const $=s=>document.querySelector(s); const app=$('#app');
@@ -20,7 +23,7 @@ const page=(on,inner,cls='')=>`<div class="lay ${cls.includes('nb')?'flow':''} $
 
 // ========== ENTRAR ==========
 function telaEntrar(modo){
-  clearMaps(); modo=modo||'inicio';
+  clearMaps(); modo=modo||'inicio'; document.documentElement.classList.toggle('abertura',modo==='inicio');
   if(modo==='inicio'){ app.innerHTML=`<div class="splash"><img class="bg" src="https://governe-junto-brandbook.vercel.app/assets/k_fecho.webp" alt=""><div class="veil"></div><div class="sp-in"><div class="sp-mid"><img class="sp-logo" src="/shared/assinatura-vertical.svg" alt="Governe Junto"></div><div class="sp-bt"><button class="btn btn-lg btn-p" data-a="govbr">Entrar com gov.br</button><div class="row"><button class="btn btn-lg sp-ln grow" data-a="entrar">Entrar com e-mail</button><button class="btn btn-lg sp-ln grow" data-a="cadastro">Criar conta</button></div></div></div></div>`; return; }
   const cad=modo==='cadastro';
   app.innerHTML=`<main class="ph" style="padding-bottom:40px">${back('#/', cad?'Criar conta':'Entrar')}<form id="fa" class="col" style="gap:14px"><div class="col" style="gap:6px;margin-bottom:6px"><img src="/shared/simbolo.svg" alt="" style="width:44px"><h1 style="font-size:30px;margin-top:8px">${cad?'Crie sua conta':'Que bom te ver'}</h1><p class="mut">${cad?'Leva menos de um minuto.':'Entre para registrar e acompanhar.'}</p></div>
@@ -42,7 +45,7 @@ async function sair(sil){ try{ if(!sil) await rpc('gj_app',{p_token:S.token,p_ac
 const R={};
 async function go(){
   if(!S.token){ const h=location.hash.slice(2); return telaEntrar(h==='entrar'||h==='cadastro'?h:'inicio'); }
-  clearMaps(); const [r,p]=location.hash.slice(2).split('/');
+  document.documentElement.classList.remove('abertura'); clearMaps(); const [r,p]=location.hash.slice(2).split('/');
   try{ const html=await (R[r||'inicio']||R.inicio)(p); app.innerHTML=html; R[(r||'inicio')+'_after']&&R[(r||'inicio')+'_after'](p); }
   catch(e){ app.innerHTML=page('',`<div class="empty">${ic('alert',28)}<b>Não deu para abrir</b><span>${esc(e.message)}</span><button class="btn btn-s" onclick="location.reload()">Tentar de novo</button></div>`); }
   window.scrollTo(0,0);

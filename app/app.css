@@ -1,4 +1,10 @@
-body{background:var(--papel);overscroll-behavior-y:none}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x pan-y;overscroll-behavior:none;height:100%}
+body{background:var(--papel);overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;min-height:100%}
+button,a,.tabs,.hd,.chip,.lbl{-webkit-user-select:none;user-select:none}
+/* iOS dá zoom ao focar campo com letra menor que 16px */
+.inp,.sel,.ta,.search input,input,select,textarea{font-size:16px}
+.sbar{position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top);background:var(--noite);z-index:600}
+.abertura .sbar{display:none}
 .ph{max-width:520px;margin:0 auto;min-height:100vh;min-height:100dvh;position:relative;padding:calc(env(safe-area-inset-top) + 18px) 20px calc(env(safe-area-inset-bottom) + 120px)}
 .ph.nb{padding-bottom:calc(env(safe-area-inset-bottom) + 110px)}
 .hd{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin-bottom:14px;gap:10px}
@@ -81,9 +87,9 @@ input:checked+.sw{background:var(--vd)}input:checked+.sw:after{transform:transla
 @media (min-width:860px){.hdlogo{visibility:hidden}}
 @media (max-width:859px){.toastbox{left:16px;right:16px;bottom:auto;top:calc(env(safe-area-inset-top) + 12px);align-items:center}}
 /* abertura */
-.splash{position:fixed;inset:0;overflow:hidden;background:#F7F5F0}
+.splash{position:fixed;left:0;right:0;top:0;bottom:0;height:100%;min-height:100dvh;overflow:hidden;background:#F7F5F0}
 .splash .bg{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;object-position:62% center;filter:blur(5px) saturate(1.1)}
-.splash .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,245,240,.40) 0%,rgba(247,245,240,.58) 50%,rgba(247,245,240,.88) 100%)}
+.splash .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,42,71,.55) 0,rgba(14,42,71,.18) 9%,rgba(14,42,71,0) 20%),linear-gradient(180deg,rgba(247,245,240,.40) 0%,rgba(247,245,240,.58) 50%,rgba(247,245,240,.88) 100%)}
 .sp-in{position:relative;height:100%;max-width:520px;margin:0 auto;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 24px) 24px calc(env(safe-area-inset-bottom) + 28px)}
 .sp-mid{flex:1;display:grid;place-items:center}
 .sp-logo{width:min(64vw,260px);height:auto;filter:drop-shadow(0 10px 30px rgba(14,42,71,.18));animation:spin-in .7s cubic-bezier(.2,.8,.2,1)}

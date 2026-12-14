@@ -108,7 +108,7 @@ R.visao = async()=>{
 
 // ===================== CAIXA =====================
 function linha(m){ const p=prazo(m.prazo_interno); const done=['respondida','avaliada','cancelada'].includes(m.status);
-  return `<div class="mrow ${S.prev===m.id?'sel':''}" data-a="prev" data-id="${m.id}" role="button" tabindex="0"><input class="ck" type="checkbox" data-a="ck" data-id="${m.id}" ${S.sel.has(m.id)?'checked':''} aria-label="Selecionar ${esc(m.protocolo)}">${sico(m,40,20,11)}
+  return `<div class="mrow ${S.prev===m.id?'atv':''}" data-a="prev" data-id="${m.id}" role="button" tabindex="0"><input class="ck" type="checkbox" data-a="ck" data-id="${m.id}" ${S.sel.has(m.id)?'checked':''} aria-label="Selecionar ${esc(m.protocolo)}">${sico(m,40,20,11)}
   <span style="display:flex;flex-direction:column;gap:3px;min-width:0"><span class="t">${esc(m.titulo)}</span><span class="s">${m.protocolo} · ${esc(m.bairro||'sem bairro')} · ${ic('users',12)} ${m.apoios} · ${rel(m.criado_em)}${m.n_anexos?` · ${ic('camera',12)} ${m.n_anexos}`:''}${m.vereadores&&m.vereadores.length?` · ${ic('landmark',12)} ${m.vereadores.length}`:''}</span></span>
   <span class="c4" style="display:flex;flex-direction:column;gap:3px"><span style="font-size:13px;font-weight:600">${esc((m.secretaria||'—').replace('Secretaria de ',''))}</span><span style="font-size:12px;font-weight:700;color:${done?'var(--mut)':p[1]}">${done?(m.nota!=null?'nota '+m.nota:'respondida'):p[0]}</span></span><span class="c5">${chip(m.status)}</span></div>`; }
 R.caixa = async()=>{
@@ -127,7 +127,7 @@ R.caixa = async()=>{
 };
 R.caixa_after = ()=>{ const b=$('#busca'); let t; b.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{S.caixa.busca=b.value;go().then(()=>{const x=$('#busca');x.focus();x.setSelectionRange(x.value.length,x.value.length)})},400)}; if(S.prev) preview(S.prev); };
 async function preview(id){
-  S.prev=id; document.querySelectorAll('.mrow').forEach(r=>r.classList.toggle('sel',r.dataset.id==id));
+  S.prev=id; document.querySelectorAll('.mrow').forEach(r=>r.classList.toggle('atv',r.dataset.id==id));
   const box=$('#prev'); if(!box) return; box.innerHTML='<div class="skel" style="height:300px"></div>';
   const m=await api('detalhe',{id}); const fotos=m.anexos.filter(a=>a.origem==='cidadao');
   box.innerHTML=`<div class="col" style="gap:14px"><div class="row wrap" style="gap:8px">${chip(m.status)}<span class="chip" style="background:${servOf(m)[2]};color:${servOf(m)[3]}">${ic(servOf(m)[0],13)}${esc(nomeServ(m))}</span><span class="mut b" style="margin-left:auto;font-size:12px">${m.protocolo}</span></div>

@@ -29,8 +29,11 @@
 .bars div:hover{background:var(--az7)}
 .bars div:hover::after{content:attr(data-t);position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--noite);color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px;white-space:nowrap}
 .hbar{height:8px;border-radius:99px;background:var(--papel)}.hbar>i{display:block;height:8px;border-radius:99px}
-.mrow{display:grid;grid-template-columns:28px 44px minmax(0,1fr) 150px 120px;gap:14px;align-items:center;width:100%;text-align:left;padding:12px 14px;border-radius:12px;border-top:1px solid var(--ln);cursor:pointer;color:var(--gr)}
-.mrow:hover{background:#FBFAF7}.mrow.sel{background:var(--az1)}
+.mrow{display:grid;grid-template-columns:28px 44px minmax(0,1fr) 150px 128px;gap:14px;align-items:center;width:100%;text-align:left;padding:12px 14px;border-radius:12px;cursor:pointer;color:var(--gr);position:relative;min-height:66px}
+.mrow+.mrow::before{content:"";position:absolute;left:14px;right:14px;top:-1px;height:1px;background:var(--ln)}
+.mrow.atv::before,.mrow.atv+.mrow::before,.mrow:hover::before,.mrow:hover+.mrow::before{display:none}
+.mrow{margin-top:1px}
+.mrow:hover{background:#FBFAF7}.mrow.atv,.mrow.atv:hover{background:var(--az1)}
 .mrow .t{font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mrow .s{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:6px;align-items:center}
 .ck{width:18px;height:18px;accent-color:var(--az)}
