@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/portal", "destination": "/api/portal" },
+    { "source": "/portal/rss.xml", "destination": "/api/feeds?t=rss" },
+    { "source": "/sitemap.xml", "destination": "/api/feeds?t=sitemap" },
+    { "source": "/portal/foto/:id", "destination": "/api/foto?id=:id" },
+    { "source": "/portal/redacao", "destination": "/portal/redacao/index.html" },
+    { "source": "/portal/:slug", "destination": "/api/noticia?slug=:slug" }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)\\.(woff2|webp|svg|jpg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }] },
+    { "source": "/portal/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }] },
+    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
+  ]
+}

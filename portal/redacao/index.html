@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Redação do Portal · Governe Junto</title><link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css">
+<style>
+body{background:#fff}.rd{width:min(1100px,100% - 40px);margin:0 auto;padding:28px 0 80px}
+.rd header{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:28px}
+.rd h1{font-size:30px}.rd h2{font-size:21px;font-weight:700;margin:34px 0 14px}
+.login{max-width:400px;margin:8vh auto;display:grid;gap:14px}.login label{display:grid;gap:6px;font-size:13px;font-weight:800}
+.it{display:grid;grid-template-columns:1fr auto;gap:10px 18px;padding:16px 0;border-top:1px solid var(--ln);align-items:center}
+.it b{font-size:17px;line-height:1.25;display:block}.it small{color:var(--mut);font-size:13.5px;font-weight:600}
+.it .ac{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.it select,.it button{min-height:40px;border-radius:10px;padding:0 12px;font-weight:700;font-size:14px;border:1px solid var(--ln2);background:#fff}
+.it button.on{background:var(--mg);color:#fff;border-color:var(--mg)}
+.cfg{display:flex;gap:14px;flex-wrap:wrap;align-items:end;background:var(--papel);border-radius:18px;padding:18px}.cfg label{display:grid;gap:6px;font-size:13px;font-weight:800}.cfg .inp{min-height:44px;width:auto}
+@media (max-width:640px){.it{grid-template-columns:1fr}.it .ac{justify-content:flex-start}}
+</style></head><body>
+<div class="rd"><header><a href="/portal"><img src="/assets/marca/assinatura-horizontal.svg" alt="Governe Junto" style="height:40px"></a><div style="display:flex;gap:12px;align-items:center"><span id="quem" style="font-weight:700"></span><button class="btn btn-s" id="sair" hidden>Sair</button></div></header>
+<form class="login" id="login"><h1>Redação do Portal</h1><p style="color:var(--mut)">Entre com a conta do CRM. Perfis com acesso: administrador, moderação e ouvidoria.</p>
+<label>E-mail<input class="inp" name="email" type="email" autocomplete="username" required></label><label>Senha<input class="inp" name="senha" type="password" autocomplete="current-password" required></label>
+<button class="btn btn-p" type="submit">Entrar</button><span id="lerr" style="color:var(--mg);font-weight:700" role="alert"></span></form>
+<main id="painel" hidden></main></div>
+<script src="/assets/site.js"></script>
+<script>
+(function(){
+var K='gj_redacao',tok=null;try{tok=sessionStorage.getItem(K)}catch(e){}
+var $=function(s){return document.querySelector(s)},esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var MSG={LOGIN_INVALIDO:'E-mail ou senha incorretos.',SEM_ACESSO_CRM:'Esta conta não tem acesso ao CRM.',SEM_PERFIL:'Seu perfil não permite esta ação.',SESSAO_INVALIDA:'Sua sessão terminou. Entre de novo.'};
+var ST={rascunho:'Em revisão',publicada:'Publicada',arquivada:'Arquivada'};
+function r(a,d){return GJS.rpc('gj_portal_redacao',{p_token:tok,p_acao:a,d:d||{}})}
+function sair(){tok=null;try{sessionStorage.removeItem(K)}catch(e){}$('#painel').hidden=true;$('#login').hidden=false;$('#sair').hidden=true;$('#quem').textContent=''}
+function carregar(){r('lista').then(function(x){$('#login').hidden=true;$('#painel').hidden=false;$('#sair').hidden=false;$('#quem').textContent=x.usuario;var c=x.config||{};
+ var rev=x.noticias.filter(function(n){return n.status==='rascunho'}).length;
+ $('#painel').innerHTML='<h1>'+x.noticias.length+' notícias · '+rev+' em revisão</h1>'+
+ '<h2>Regras de publicação</h2><form class="cfg" id="cfg"><label>Moradores para confirmar um caso<input class="inp" name="minimo" type="number" min="1" max="50" value="'+(c.minimo||5)+'"></label><label>Publicação<select class="inp" name="publicacao"><option value="automatica"'+(c.publicacao!=='revisao'?' selected':'')+'>Automática</option><option value="revisao"'+(c.publicacao==='revisao'?' selected':'')+'>Só depois de revisão</option></select></label><button class="btn btn-p">Salvar</button><span style="font-size:13.5px;color:var(--mut);max-width:44ch">Maus-tratos, reclamação personalizada e outro governo sempre passam por revisão antes de ir ao ar.</span></form>'+
+ '<h2>Notícias</h2>'+x.noticias.map(function(n){return '<div class="it" data-id="'+n.id+'"><div><small>'+esc(n.chapeu||'')+' · '+esc(n.bairro||'')+' · '+n.vozes+' moradores · '+n.registros+' registros · texto: '+esc(n.redator)+'</small><b>'+esc(n.titulo)+'</b>'+(n.status==='publicada'?'<a href="/portal/'+esc(n.slug)+'" target="_blank" style="font-size:14px;font-weight:700">Abrir no Portal</a>':'')+'</div><div class="ac"><select aria-label="Situação da notícia">'+Object.keys(ST).map(function(k){return '<option value="'+k+'"'+(n.status===k?' selected':'')+'>'+ST[k]+'</option>'}).join('')+'</select><button class="'+(n.destaque?'on':'')+'" data-d="'+(!n.destaque)+'">'+(n.destaque?'Em destaque':'Destacar')+'</button></div></div>'}).join('')+
+ '<h2>Casos em apuração (ainda sem o mínimo de moradores)</h2>'+(x.pautas.length?x.pautas.map(function(p){return '<div class="it"><div><b>'+esc(p.servico)+' · '+esc(p.bairro||'')+'</b><small>'+p.vozes+' moradores · '+p.registros+' registros</small></div></div>'}).join(''):'<p style="color:var(--mut)">Nenhum caso em apuração agora.</p>')+
+ (x.contatos.length?'<h2>Contatos recebidos pelo site</h2>'+x.contatos.map(function(c){return '<div class="it"><div><b>'+esc(c.nome)+(c.orgao?' · '+esc(c.orgao):'')+'</b><small>'+esc([c.cargo,c.email,c.telefone].filter(Boolean).join(' · '))+'</small><p style="font-size:15px;margin-top:6px">'+esc(c.mensagem||'')+'</p></div></div>'}).join(''):'');
+}).catch(function(e){if(e.message==='SESSAO_INVALIDA'||e.message==='SEM_PERFIL'){sair();$('#lerr').textContent=MSG[e.message]}else alert('Não deu para carregar. Tente de novo.')})}
+$('#login').addEventListener('submit',function(e){e.preventDefault();var f=e.target;$('#lerr').textContent='';GJS.rpc('gj_login',{p_email:f.email.value,p_senha:f.senha.value,p_app:'crm'}).then(function(x){tok=x.token;try{sessionStorage.setItem(K,tok)}catch(e){}f.reset();carregar()}).catch(function(e){$('#lerr').textContent=MSG[e.message]||'Não deu para entrar agora.'})});
+$('#sair').addEventListener('click',sair);
+$('#painel').addEventListener('change',function(e){var it=e.target.closest('.it');if(it&&e.target.tagName==='SELECT')r('status',{id:+it.dataset.id,status:e.target.value}).then(carregar).catch(carregar)});
+$('#painel').addEventListener('click',function(e){var b=e.target.closest('button[data-d]');if(b)r('destaque',{id:+b.closest('.it').dataset.id,valor:b.dataset.d==='true'}).then(carregar)});
+$('#painel').addEventListener('submit',function(e){if(e.target.id==='cfg'){e.preventDefault();r('config',{minimo:+e.target.minimo.value,publicacao:e.target.publicacao.value}).then(carregar).catch(function(x){alert(MSG[x.message]||'Não deu para salvar.')})}});
+if(tok)carregar();
+})();
+</script></body></html>
