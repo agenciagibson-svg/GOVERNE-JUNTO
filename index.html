@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Governe Junto · ambiente de teste</title>
+<link rel="icon" href="/shared/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@300..900&display=swap">
+<link rel="stylesheet" href="/shared/gj.css">
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 64px;display:flex;flex-direction:column;gap:36px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.pc{border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px;min-height:300px;position:relative;overflow:hidden;color:#fff;transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-3px);box-shadow:var(--sh2);color:#fff}
+.pc img{position:absolute;right:-60px;bottom:-60px;width:260px;opacity:.18}
+.pc h2{font-size:36px}.pc p{font-size:16px;line-height:1.5;opacity:.88;max-width:380px}
+.pc .go{margin-top:auto;align-self:flex-start;height:48px;padding:0 20px;border-radius:14px;background:#fff;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+@media (max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<img src="/shared/assinatura-horizontal.svg" alt="Governe Junto" style="height:40px;width:auto;align-self:flex-start">
+<div class="hero"><h1 style="font-size:clamp(40px,6vw,68px);letter-spacing:-.035em">Participar é governar junto.</h1><p class="mut" style="font-size:18px;line-height:1.5">Ambiente de teste do CRM do órgão e do app do cidadão. Tudo o que o cidadão registra no app chega ao CRM em segundos. Dados fictícios.</p></div>
+<div class="cards">
+<a class="pc" href="/crm/" style="background:#0E2A47"><img src="/shared/simbolo-branco.svg" alt=""><span class="chip" style="background:rgba(255,255,255,.14);color:#fff;align-self:flex-start">Para a prefeitura</span><h2>CRM do órgão</h2><p>Caixa de entrada, moderação, mapa, ordens de serviço, indicadores, gabinete e perfis de acesso.</p><span class="go" style="color:#0E2A47">Abrir o CRM →</span></a>
+<a class="pc" href="/app/" style="background:#175E94"><img src="/shared/simbolo-branco.svg" alt=""><span class="chip" style="background:rgba(255,255,255,.14);color:#fff;align-self:flex-start">Para o cidadão · iPhone, Android e tablet</span><h2>App Governe Junto</h2><p>Fotografe, registre, acompanhe e dê a nota. Abra no celular e instale na tela de início.</p><span class="go" style="color:#175E94">Abrir o app →</span></a>
+</div>
+<p class="note">Ambiente de demonstração · nomes, protocolos, vereadores e partidos são fictícios.</p>
+</div>
+</body>
+</html>
