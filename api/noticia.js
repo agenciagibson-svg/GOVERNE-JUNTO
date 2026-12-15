@@ -19,7 +19,7 @@ module.exports = async (req, res) => {
 <header class="art"><nav class="crumb" aria-label="Você está em"><a href="/portal">Portal</a>${L.ic('chev', 14)}<a href="/portal?servico=${e(n.servico)}">${e(s[1])}</a></nav>
 <h1>${e(n.titulo)}</h1><p class="lf">${e(n.linha_fina)}</p>
 <div class="meta"><span>${L.ic('clock', 16)}${e(L.diaHora(n.publicado_em))}</span><span>${L.ic('pin', 16)}${e([n.local, n.bairro, n.cidade].filter(Boolean).join(' · '))}</span>${L.sit(n.situacao)}</div></header>
-<figure class="fig"><div class="im">${L.capa(n, true)}</div><figcaption><span>${e(n.imagem ? (n.imagem_alt || '') : 'Sem foto publicada neste caso.')}</span><span>${e(n.imagem ? (n.imagem_credito || '') : '')}</span></figcaption></figure>
+<figure class="fig"><div class="im">${L.capa(n, true)}</div><figcaption><span>${e(n.imagem ? (n.imagem_alt || '') : 'Este caso não tem foto de morador publicada.')}</span><span>${e(n.imagem ? (n.imagem_credito || '') : 'Foto: Envato (imagem ilustrativa)')}</span></figcaption></figure>
 <div class="corpo">
 <div class="nums"><div><b>${n.vozes}</b><span>${n.vozes === 1 ? 'morador confirma' : 'moradores confirmam'} o problema</span></div><div><b>${n.registros}</b><span>${n.registros === 1 ? 'registro' : 'registros'} com foto ou vídeo</span></div><div><b>${e(L.dia(n.primeiro_registro || n.publicado_em))}</b><span>data do primeiro registro</span></div></div>
 ${corpo(n.corpo)}
@@ -34,6 +34,6 @@ ${(n.relacionadas || []).length ? `<section style="padding:56px 0 84px"><div cla
 </div></article>`;
     const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: n.titulo, description: n.linha_fina, datePublished: n.publicado_em, dateModified: n.atualizado_em, mainEntityOfPage: url, publisher: { '@type': 'Organization', name: 'Portal Governe Junto' } };
     L.send(res, L.page({ title: n.titulo + ' · Portal Governe Junto', desc: n.linha_fina || '', path: '/portal/' + n.slug, atual: 'portal', body, noindex: !!n.demo,
-      img: n.imagem && !n.imagem.startsWith('/portal/foto') ? n.imagem : '/og.jpg', extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` }), 's-maxage=60, stale-while-revalidate=600');
+      img: L.foto(n).startsWith('/portal/foto') ? '/og.jpg' : L.foto(n), extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` }), 's-maxage=60, stale-while-revalidate=600');
   } catch (err) { L.erro(res, err); }
 };

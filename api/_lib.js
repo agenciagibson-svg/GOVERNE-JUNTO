@@ -83,11 +83,11 @@ ${header(atual)}
 ${footer()}
 </body></html>`;
 }
-// capa: foto da notícia ou, sem foto, a cor e o ícone do serviço
+// capa: foto da notícia; sem foto de morador, uma foto ilustrativa do serviço (Envato)
+const FOTO = { buraco: 'buraco', bueiro: 'bueiro', lixo: 'capa-lixo', poda_arvore: 'capa-poda', capina: 'capina', mato_canteiro: 'mato', pragas: 'pragas', maus_tratos: 'animal', personalizada: 'praca', outro_governo: 'faixa' };
+const foto = n => n.imagem || '/portal/img/' + (FOTO[n.servico] || 'buraco') + '.webp';
 function capa(n, big) {
-  const s = sv(n.servico);
-  if (n.imagem) return `<img src="${esc(n.imagem)}" alt="${esc(n.imagem_alt || '')}" loading="${big ? 'eager' : 'lazy'}" decoding="async"${big ? ' fetchpriority="high"' : ''}>`;
-  return `<div class="cover" style="background:${s[4]};color:#fff">${ic(s[0], big ? 120 : 64, 1.3)}</div>`;
+  return `<img src="${esc(foto(n))}" alt="${esc(n.imagem ? (n.imagem_alt || '') : 'Imagem ilustrativa: ' + sv(n.servico)[1].toLowerCase())}" loading="${big ? 'eager' : 'lazy'}" decoding="async"${big ? ' fetchpriority="high"' : ''}>`;
 }
 const kick = n => `<span class="kick" style="--kc:${sv(n.servico)[3]}">${esc(n.chapeu || sv(n.servico)[1])}<em>${esc(onde(n))}</em></span>`;
 const meta = n => `<div class="meta"><span>${ic('clock', 15)}${dia(n.publicado_em)}</span><span>${ic('users', 15)}${plural(n.vozes, 'morador', 'moradores')}</span><span>${ic('file', 15)}${plural(n.registros, 'registro', 'registros')}</span></div>`;
@@ -102,4 +102,4 @@ function erro(res, e) {
   send(res, page({ title: nf ? 'Notícia não encontrada · Portal Governe Junto' : 'Portal Governe Junto', desc: '', path: '/portal', noindex: true, atual: 'portal',
     body: `<div class="wrap" style="padding:96px 0;text-align:center"><h1 class="h2">${nf ? 'Esta notícia não está mais no ar.' : 'O Portal não respondeu agora.'}</h1><p class="lead" style="margin:18px auto 28px">${nf ? 'Ela pode ter sido arquivada pela redação.' : 'Tente de novo em instantes.'}</p><a class="btn btn-p" href="/portal">Voltar ao Portal</a></div>` }), 'no-store', 'text/html; charset=utf-8', nf ? 404 : 502);
 }
-module.exports = { rpc, esc, ic, SERV, sv, SIT, sit, dia, diaHora, hoje, plural, onde, header, footer, page, capa, kick, meta, card, send, erro, APP, SITE };
+module.exports = { rpc, esc, ic, SERV, sv, SIT, sit, dia, diaHora, hoje, plural, onde, header, footer, page, capa, foto, kick, meta, card, send, erro, APP, SITE };

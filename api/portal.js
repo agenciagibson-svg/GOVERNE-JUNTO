@@ -32,12 +32,14 @@ module.exports = async (req, res) => {
 </aside>`;
     const tit = servico ? L.sv(servico)[1] : bNome ? 'Bairro ' + bNome : busca ? 'Busca: ' + busca : '';
     const body = `<div class="aviso"><div class="wrap">Ambiente de demonstração: os registros e as notícias desta edição são exemplos.</div></div>
-<div class="mast"><div class="fx" aria-hidden="true"></div><div class="wrap"><div class="l1"><h1><small>A voz de quem mora, à vista de todos</small>Portal <span>Governe Junto</span></h1><div class="ed"><b>${e(L.hoje())}</b>${e(cidade)} · atualizado em ${e(L.diaHora(painel.atualizado))}</div></div>${secs}</div></div>
+<div class="mast2"><img src="/assets/img/portal-topo.webp" alt="Mão segura um celular e fotografa uma rua da cidade" fetchpriority="high"><div class="fx" aria-hidden="true"><i style="left:50%;top:30%;width:50%;height:12%;background:#2476B5"></i><i style="left:0;top:58%;width:50%;height:12%;background:#124A75"></i><i style="left:86%;top:66%;width:26%;aspect-ratio:1;background:#DFA128"></i><i style="left:-12%;top:25%;width:24%;aspect-ratio:1;background:#AF1555"></i></div>
+<div class="wrap"><h1><span class="bk am rot">Portal Governe Junto</span><span class="bk w">O que a cidade</span><span class="bk tam">registra</span><span class="bk tw">vira notícia.</span></h1><div class="ed"><b>${e(L.hoje())}</b>${e(cidade)} · atualizado em ${e(L.diaHora(painel.atualizado))}</div></div></div>
+<div class="secbar"><div class="wrap">${secs}</div></div>
 <div class="wrap pmain">
 <form class="busca" action="/portal" method="get" role="search">${servico ? `<input type="hidden" name="servico" value="${servico}">` : ''}<label class="sr" for="q">Buscar no Portal</label><input class="inp" id="q" name="q" type="search" placeholder="Buscar por rua, bairro ou assunto" value="${e(busca)}" maxlength="60"><button class="btn btn-p" type="submit">${L.ic('search', 18)}<span>Buscar</span></button></form>
 ${tit ? `<div class="rule"><h2>${e(tit)}</h2></div><p class="meta" style="margin:-10px 0 24px">${L.plural(tot, 'notícia', 'notícias')} · <a href="/portal">limpar filtro</a></p>` : ''}
 ${filtro || pagina > 1 ? `<div class="pgrid"><div>${corpo}${pag}</div>${lado}</div>` : it.length ? corpo.replace('<div class="rule"><h2>Últimas</h2></div>', '<div class="pgrid"><div><div class="rule"><h2>Últimas</h2></div>') + pag + `</div>${lado}</div>` : corpo}
 </div>`;
-    L.send(res, L.page({ title: (tit ? tit + ' · ' : '') + 'Portal Governe Junto', desc: 'O que os moradores registram pelo aplicativo vira notícia: casos confirmados pela demanda, com foto, local e a situação no órgão.', path: '/portal', atual: 'portal', body, noindex: filtro, img: (it[0] && it[0].imagem && !it[0].imagem.startsWith('/portal/foto')) ? it[0].imagem : '/og.jpg' }));
+    L.send(res, L.page({ title: (tit ? tit + ' · ' : '') + 'Portal Governe Junto', desc: 'O que os moradores registram pelo aplicativo vira notícia: casos confirmados pela demanda, com foto, local e a situação no órgão.', path: '/portal', atual: 'portal', body, noindex: filtro, img: '/og-portal.jpg' }));
   } catch (err) { L.erro(res, err); }
 };

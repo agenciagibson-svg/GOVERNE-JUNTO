@@ -26,18 +26,38 @@
   // últimas do Portal na página inicial
   var ul=$('#ultimas');
   if(ul){var SV={buraco:'Buraco na rua',bueiro:'Bueiro entupido',lixo:'Lixo na via',poda_arvore:'Poda de árvore',capina:'Capina de terreno',mato_canteiro:'Mato em canteiro e rotatória',pragas:'Pragas e insetos',maus_tratos:'Maus-tratos a animais',personalizada:'Reclamação personalizada',outro_governo:'Outro governo'};
+    var FT={buraco:'buraco',bueiro:'bueiro',lixo:'capa-lixo',poda_arvore:'capa-poda',capina:'capina',mato_canteiro:'mato',pragas:'pragas',maus_tratos:'animal',personalizada:'praca',outro_governo:'faixa'};
     var ST={registrada:'Aguardando o órgão',encaminhada:'Encaminhada ao órgão',andamento:'Em andamento',respondida:'Respondida pelo órgão'};
     rpc('gj_portal',{p_acao:'lista',d:{limite:9}}).then(function(r){var it=(r.itens||[]).sort(function(a,b){return (b.imagem?1:0)-(a.imagem?1:0)}).slice(0,3);if(!it.length){ul.innerHTML='<p>O Portal publica o primeiro caso assim que a demanda dos moradores confirmar.</p>';return}
       ul.innerHTML=it.map(function(n){var d=new Date(n.publicado_em).toLocaleDateString('pt-BR',{day:'2-digit',month:'short'}).replace('.','');
-        return '<a class="nc" href="/portal/'+esc(n.slug)+'"><div class="ph">'+(n.imagem?'<img src="'+esc(n.imagem)+'" alt="'+esc(n.imagem_alt||'')+'" loading="lazy">':'<div class="cover" style="background:#16406B"><span class="cd" style="position:relative;font-size:26px;padding:0 20px;text-align:center">'+esc(SV[n.servico]||'')+'</span></div>')+'<span class="chip s-'+esc(n.situacao)+'"><i></i>'+(ST[n.situacao]||ST.registrada)+'</span></div><span class="kick" style="--kc:#DFA128">'+esc(n.chapeu||SV[n.servico]||'')+'<em style="color:rgba(255,255,255,.6)">'+esc(n.bairro||'')+'</em></span><h3>'+esc(n.titulo)+'</h3><div class="meta"><span>'+d+'</span><span>'+n.vozes+' moradores</span><span>'+n.registros+' registros</span></div></a>'}).join('')
+        return '<a class="nc" href="/portal/'+esc(n.slug)+'"><div class="ph">'+'<img src="'+esc(n.imagem||'/portal/img/'+(FT[n.servico]||'buraco')+'.webp')+'" alt="'+esc(n.imagem_alt||'')+'" loading="lazy">'+'<span class="chip s-'+esc(n.situacao)+'"><i></i>'+(ST[n.situacao]||ST.registrada)+'</span></div><span class="kick" style="--kc:#DFA128">'+esc(n.chapeu||SV[n.servico]||'')+'<em style="color:rgba(255,255,255,.6)">'+esc(n.bairro||'')+'</em></span><h3>'+esc(n.titulo)+'</h3><div class="meta"><span>'+d+'</span><span>'+n.vozes+' moradores</span><span>'+n.registros+' registros</span></div></a>'}).join('')
     }).catch(function(){ul.innerHTML='<p>Não deu para carregar agora. <a href="/portal" style="color:#DFA128">Abrir o Portal</a></p>'})}
 
-  // contato
+  // telas do aplicativo: a aba escolhida traz o celular para o centro
+  var abas=$$('.aba'),pal=$$('.palco img'),ordem=['home','nova','acomp','avalia'],giro=null;
+  function tela(k){var i=ordem.indexOf(k),n=ordem.length;pal.forEach(function(im){var d=(ordem.indexOf(im.dataset.k)-i+n)%n;im.dataset.p=d===0?'0':d===1?'1':d===n-1?'-1':'2'});abas.forEach(function(a){var on=a.dataset.k===k;a.classList.toggle('on',on);a.setAttribute('aria-selected',on)})}
+  if(abas.length){abas.forEach(function(a){a.addEventListener('click',function(){clearInterval(giro);tela(a.dataset.k)})});
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){var k=0;new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(giro);if(e.isIntersecting)giro=setInterval(function(){k=(k+1)%4;tela(ordem[k])},3800)})},{threshold:.4}).observe($('.palco'))}}
+
+  // contato: uma pergunta por vez
   var f=$('#f-contato');
-  if(f){f.addEventListener('submit',function(e){e.preventDefault();var m=$('.msg',f),d={};$$('[name]',f).forEach(function(i){d[i.name]=i.value.trim()});
-    if(d.nome.length<2||(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)&&d.telefone.replace(/\D/g,'').length<10)){m.style.color='var(--mg)';m.textContent='Informe o nome e um e-mail ou telefone para o retorno.';return}
-    var bt=$('button[type=submit]',f);bt.disabled=true;m.style.color='var(--mut)';m.textContent='Enviando…';
-    rpc('gj_site_contato',{d:d}).then(function(){f.reset();m.style.color='var(--vd7)';m.textContent='Recebido. A equipe retorna pelo contato informado.'}).catch(function(){m.style.color='var(--mg)';m.textContent='Não deu para enviar agora. Tente de novo em instantes.'}).then(function(){bt.disabled=false})})}
+  if(f){var qs=$$('.q',f),at=0,m=$('.msg',f),bt=$('button[type=submit]',f),vt=$('[data-volta]',f),ft=$('.feitas',f);
+    var val=function(n){return (f.elements[n].value||'').trim()};
+    var resumo=[function(){return val('nome')},function(){return [val('orgao'),val('cargo')].filter(Boolean).join(' · ')||'Não informado'},function(){return [val('telefone'),val('email')].filter(Boolean).join(' · ')},function(){return val('mensagem')||'Sem mensagem'}];
+    var rot=['Seu nome','Órgão ou cidade','Contato','Mensagem'];
+    function mostra(i){at=i;qs.forEach(function(q,k){q.classList.toggle('on',k===i)});$$('.prog i',f).forEach(function(p,k){p.classList.toggle('on',k<=i)});$('.conv-n b',f).textContent=i+1;vt.hidden=i===0;$('[data-rot]',f).textContent=i===qs.length-1?'Enviar':'Continuar';m.textContent='';
+      ft.innerHTML=resumo.slice(0,i).map(function(r,k){return '<button type="button" class="feita" data-ir="'+k+'"><span><small>'+rot[k]+'</small>'+esc(r())+'</span><em>Editar</em></button>'}).join('');
+      var c=$('.inp',qs[i]);if(c&&f.dataset.tocou)setTimeout(function(){c.focus({preventScroll:true})},60)}
+    function valida(i){if(i===0&&val('nome').length<2)return 'Diga o seu nome para continuar.';if(i===2&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email'))&&val('telefone').replace(/\D/g,'').length<10)return 'Informe um telefone com DDD ou um e-mail.';return ''}
+    $$('.chips button',f).forEach(function(c){c.addEventListener('click',function(){var on=!c.classList.contains('on');$$('.chips button',f).forEach(function(x){x.classList.remove('on')});c.classList.toggle('on',on);f.elements.cargo.value=on?c.textContent:''})});
+    ft.addEventListener('click',function(e){var b=e.target.closest('[data-ir]');if(b){f.dataset.tocou=1;mostra(+b.dataset.ir)}});
+    vt.addEventListener('click',function(){mostra(at-1)});
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();bt.click()}});
+    f.addEventListener('submit',function(e){e.preventDefault();f.dataset.tocou=1;var er=valida(at);if(er){m.textContent=er;return}
+      if(at<qs.length-1){mostra(at+1);return}
+      var d={};['nome','orgao','cargo','telefone','email','mensagem','site'].forEach(function(n){d[n]=val(n)});bt.disabled=true;m.textContent='Enviando…';
+      rpc('gj_site_contato',{d:d}).then(function(){qs.forEach(function(q){q.classList.remove('on')});ft.innerHTML='';$('.conv-ac',f).hidden=true;$('.conv-top',f).hidden=true;$('.conv-ok',f).hidden=false}).catch(function(){m.textContent='Não deu para enviar agora. Tente de novo em instantes.'}).then(function(){bt.disabled=false})});
+    mostra(0)}
 
   // copiar link da matéria
   $$('[data-copy]').forEach(function(bt){bt.addEventListener('click',function(){var t=bt.dataset.copy,ok=function(){var o=bt.innerHTML;bt.textContent='Link copiado';setTimeout(function(){bt.innerHTML=o},1800)};

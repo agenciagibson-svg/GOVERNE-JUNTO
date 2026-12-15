@@ -18,7 +18,7 @@
 <div style="background:var(--mg)" data-a><b>Cidadania</b><span>A resposta recebe uma nota de 0 a 5.</span></div>
 </section>
 
-<section class="sec" id="o-que-e"><div class="wrap duo">
+<section class="sec" id="o-que-e"><div class="wrap oq">
 <div class="sec-h" style="margin:0" data-a>
 <span class="eye">O que é</span>
 <h2 class="h2">Uma ponte entre o cidadão e o poder público.</h2>
@@ -26,9 +26,9 @@
 <p class="lead">Buraco, lixo, mato alto, bueiro entupido: quem mora na rua vê primeiro. O Governe Junto é o canal que escuta e responde.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px"><a class="btn btn-p" href="#como-funciona">Ver como funciona</a><a class="btn btn-s" href="#prefeituras">Sou da prefeitura</a></div>
 </div>
-<div class="frame" data-a><img src="/assets/img/paulista.webp" alt="Avenida movimentada de uma grande cidade vista de cima" loading="lazy" width="1800" height="1012">
-<div class="fx" style="left:-8%;top:-20%;width:46%;height:150%;background:var(--mg)"></div>
-<div style="position:absolute;left:5%;bottom:14%;transform:rotate(-6deg);transform-origin:0 100%;display:flex;flex-direction:column;align-items:flex-start;gap:.5vw;font-size:clamp(30px,4.6vw,62px)"><span class="bk wm">A cidade</span><span class="bk am">fala</span><span class="bk tw" style="padding-left:.2em">todo dia.</span></div></div>
+<div class="frame oq-f" data-a><img src="/assets/img/paulista.webp" alt="Avenida movimentada de uma grande cidade vista de cima" loading="lazy" width="1800" height="1012">
+<div class="fx" aria-hidden="true"><i style="left:50%;top:22%;width:50%;height:14%;background:#C4276A"></i><i style="left:0;top:64%;width:50%;height:14%;background:#8E0F44"></i></div>
+<p class="oq-t"><span class="bk wm">A cidade</span><span class="bk am">fala</span><span class="bk tw">todo dia.</span></p></div>
 </div></section>
 
 <section class="sec" id="como-funciona" style="background:#fff"><div class="wrap">
@@ -40,7 +40,7 @@
 <button class="stp" style="background:var(--am);color:var(--gr)" data-tel="acomp" aria-pressed="false"><span class="n">03</span><span><h3>Acompanhe</h3><p>O órgão responsável recebe e responde. O aviso chega no celular.</p></span></button>
 <button class="stp" style="background:var(--mg)" data-tel="avalia" aria-pressed="false"><span class="n">04</span><span><h3>Avalie</h3><p>A resposta recebe uma nota de 0 a 5, à vista de todos.</p></span></button>
 </div>
-<div class="tel" data-a aria-hidden="true"><img class="on" data-k="home" src="/assets/img/tel_home.webp" alt="" loading="lazy" width="640" height="784"><img data-k="nova" src="/assets/img/tel_nova.webp" alt="" loading="lazy" width="640" height="784"><img data-k="acomp" src="/assets/img/tel_acomp.webp" alt="" loading="lazy" width="640" height="784"><img data-k="avalia" src="/assets/img/tel_avalia.webp" alt="" loading="lazy" width="640" height="784"></div>
+<div class="tel" data-a aria-hidden="true"><img class="on" data-k="home" src="/assets/img/tel_home.webp" alt="" loading="lazy" width="604" height="1200"><img data-k="nova" src="/assets/img/tel_nova.webp" alt="" loading="lazy" width="604" height="1200"><img data-k="acomp" src="/assets/img/tel_acomp.webp" alt="" loading="lazy" width="604" height="1200"><img data-k="avalia" src="/assets/img/tel_avalia.webp" alt="" loading="lazy" width="604" height="1200"></div>
 </div>
 <p style="font-size:13.5px;color:var(--mut);margin-top:18px">Toque em um passo para abrir. Telas propostas, com dados de exemplo.</p>
 </div></section>
@@ -76,30 +76,35 @@
 <div style="display:flex;justify-content:center;margin-top:40px"><a class="btn btn-am" href="/portal">Abrir o Portal {{ic:arrow:18:go}}</a></div>
 </div></section>
 
-<section class="sec" id="aplicativo"><div class="wrap duo">
-<div data-a><div class="trio"><img src="/assets/img/tel_nova.webp" alt="Tela do aplicativo: escolha do serviço" loading="lazy" width="640" height="784"><img src="/assets/img/tel_home.webp" alt="Tela inicial do aplicativo Governe Junto" loading="lazy" width="640" height="784"><img src="/assets/img/tel_acomp.webp" alt="Tela do aplicativo: acompanhamento da manifestação" loading="lazy" width="640" height="784"></div></div>
-<div data-a>
-<div class="sec-h" style="margin:0"><span class="eye">Aplicativo do cidadão</span><h2 class="h2">Na mão de quem mora.</h2><p class="lead">Escolher o serviço, anexar a foto, acompanhar a resposta e dar a nota. Tudo no celular, em iPhone, Android e tablet.</p></div>
-<ul class="fts">
-<li><span class="ic">{{ic:camera:20}}</span><span><b>A prova vai junto.</b> A foto ou o vídeo feito na hora segue anexado ao registro.</span></li>
-<li><span class="ic">{{ic:users:20}}</span><span><b>Eu também.</b> O vizinho que vê o mesmo problema soma a voz em um toque.</span></li>
-<li><span class="ic">{{ic:bell:20}}</span><span><b>Aviso no celular.</b> Cada etapa chega para quem pediu.</span></li>
-</ul>
+<section class="sec" id="aplicativo"><div class="wrap">
+<div class="sec-h" data-a><span class="eye">Aplicativo do cidadão</span><h2 class="h2">Na mão de quem mora.</h2><p class="lead">Escolher o serviço, anexar a foto, acompanhar a resposta e dar a nota. Tudo no celular, em iPhone, Android e tablet.</p></div>
+<div class="appx" data-a>
+<div class="palco" aria-hidden="true"><i class="pb"></i>
+<img data-k="nova" data-p="-1" src="/assets/img/tel_nova.webp" alt="" loading="lazy" width="604" height="1200"><img data-k="home" data-p="0" src="/assets/img/tel_home.webp" alt="" loading="lazy" width="604" height="1200"><img data-k="acomp" data-p="1" src="/assets/img/tel_acomp.webp" alt="" loading="lazy" width="604" height="1200"><img data-k="avalia" data-p="2" src="/assets/img/tel_avalia.webp" alt="" loading="lazy" width="604" height="1200"></div>
+<div class="appl">
+<div class="abas" role="tablist" aria-label="Telas do aplicativo">
+<button role="tab" class="aba on" data-k="home" aria-selected="true"><span class="ic">{{ic:bell:22}}</span><span><b>Tudo em uma tela</b><small>As manifestações e cada aviso do órgão chegam para quem pediu.</small></span></button>
+<button role="tab" class="aba" data-k="nova" aria-selected="false"><span class="ic">{{ic:camera:22}}</span><span><b>A prova vai junto</b><small>Escolhe o serviço e anexa a foto ou o vídeo feito na hora.</small></span></button>
+<button role="tab" class="aba" data-k="acomp" aria-selected="false"><span class="ic">{{ic:users:22}}</span><span><b>Acompanhe e some vozes</b><small>Cada etapa fica à vista, e o vizinho apoia com “Eu também”.</small></span></button>
+<button role="tab" class="aba" data-k="avalia" aria-selected="false"><span class="ic">{{ic:chart:22}}</span><span><b>A nota é do cidadão</b><small>A resposta do órgão recebe uma nota de 0 a 5.</small></span></button>
+</div>
 <div class="nota"><b>Como foi a resposta do órgão?</b><div class="ns" role="group" aria-label="Simular a nota de 0 a 5"><button>0</button><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button></div><output aria-live="polite">Toque em uma nota para simular a avaliação.</output></div>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn btn-p" href="https://governe-junto-crm.vercel.app/app/">Abrir o app</a><a class="btn btn-s" href="https://governe-junto-crm.vercel.app/baixar/">Baixar no celular</a></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-p" href="https://governe-junto-crm.vercel.app/app/">Abrir o app {{ic:arrow:18:go}}</a><a class="btn btn-s" href="https://governe-junto-crm.vercel.app/baixar/">Baixar no celular</a></div>
+</div>
 </div>
 </div></section>
 
 <section class="sec" id="prefeituras" style="background:#fff"><div class="wrap">
-<div class="duo">
+<div class="pref">
 <div data-a><div class="sec-h" style="margin:0 0 28px"><span class="eye" style="color:var(--vd7)">Para a gestão</span><h2 class="h2">Na mesa de quem responde.</h2><p class="lead">Cada manifestação chega ao setor responsável com tipo, local e anexos. Receber, encaminhar, responder: a resposta fica registrada.</p></div>
 <div class="gan">
-<div><span class="ic" style="background:var(--az1);color:var(--az7)">{{ic:inbox:22}}</span><b>Um canal só</b><span>As manifestações chegam organizadas por tipo de serviço.</span></div>
-<div><span class="ic" style="background:var(--vd1);color:var(--vd7)">{{ic:image:22}}</span><b>Demanda com prova</b><span>Foto, vídeo e local acompanham cada registro.</span></div>
-<div><span class="ic" style="background:var(--am1);color:var(--am8)">{{ic:checks:22}}</span><b>Resposta registrada</b><span>Cada retorno do órgão fica no histórico do cidadão.</span></div>
-<div><span class="ic" style="background:var(--mg1);color:var(--mg)">{{ic:chart:22}}</span><b>Nota do cidadão</b><span>A avaliação mostra onde o atendimento pode melhorar.</span></div>
-</div></div>
-<div data-a><img src="/assets/img/lap_front.webp" alt="Notebook com a caixa de entrada do CRM do órgão" loading="lazy" width="1400" height="1057" style="filter:drop-shadow(0 30px 50px rgba(14,42,71,.18))"><div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px"><a class="btn btn-s" href="https://governe-junto-crm.vercel.app/crm/">Ver o CRM de demonstração</a></div></div>
+<div><span class="ic" style="background:var(--az1);color:var(--az7)">{{ic:inbox:22}}</span><p><b>Um canal só</b><span>As manifestações chegam organizadas por tipo de serviço.</span></p></div>
+<div><span class="ic" style="background:var(--vd1);color:var(--vd7)">{{ic:image:22}}</span><p><b>Demanda com prova</b><span>Foto, vídeo e local acompanham cada registro.</span></p></div>
+<div><span class="ic" style="background:var(--am1);color:var(--am8)">{{ic:checks:22}}</span><p><b>Resposta registrada</b><span>Cada retorno do órgão fica no histórico do cidadão.</span></p></div>
+<div><span class="ic" style="background:var(--mg1);color:var(--mg)">{{ic:chart:22}}</span><p><b>Nota do cidadão</b><span>A avaliação mostra onde o atendimento pode melhorar.</span></p></div>
+</div>
+<div style="margin-top:26px"><a class="btn btn-p" href="https://governe-junto-crm.vercel.app/crm/">Ver o CRM de demonstração {{ic:arrow:18:go}}</a></div></div>
+<div class="tabx" data-a><i class="tb1"></i><i class="tb2"></i><i class="tb3"></i><img src="/assets/img/tablet.webp" alt="Tablet com o painel do órgão: manifestações recebidas, nota média e atendimento por secretaria" loading="lazy" width="1200" height="1574"></div>
 </div>
 <div class="comecar" data-a><div style="background:var(--az)"><b>1</b><span>Reunião de alinhamento com a gestão.</span></div><div style="background:var(--noite)"><b>2</b><span>Configuração dos serviços e dos órgãos responsáveis.</span></div><div style="background:var(--mg)"><b>3</b><span>Lançamento com a campanha “Governe Junto, Brasil!”.</span></div></div>
 </div></section>
@@ -109,18 +114,19 @@
 <div class="lei"><div data-a><b>Constituição Federal, art. 37, § 3º</b><span>Prevê a participação do usuário na administração pública.</span></div><div data-a><b>Lei de Acesso à Informação (12.527/2011)</b><span>Pedido de informação: resposta em até 20 dias, prorrogáveis por mais 10.</span></div></div>
 </div></section>
 
-<section class="sec" id="contato"><div class="wrap duo" style="align-items:start">
-<div class="sec-h" style="margin:0" data-a><span class="eye" style="color:var(--mg)">Fale com a equipe</span><h2 class="h2">Leve o Governe Junto para a sua cidade.</h2><p class="lead">Conte de onde você fala. A equipe retorna para marcar a reunião de alinhamento e mostrar o ambiente funcionando.</p>
-<img src="/assets/img/senhor.webp" alt="Senhor de cabelos brancos sorri de braços cruzados em uma rua" loading="lazy" width="1500" height="844" style="border-radius:24px;margin-top:14px"></div>
-<form class="form" id="f-contato" data-a novalidate>
-<label>Nome<input class="inp" name="nome" autocomplete="name" required></label>
-<label>Órgão ou cidade<input class="inp" name="orgao" autocomplete="organization"></label>
-<label>Cargo<input class="inp" name="cargo" autocomplete="organization-title"></label>
-<label>Telefone ou WhatsApp<input class="inp" name="telefone" type="tel" autocomplete="tel" inputmode="tel"></label>
-<label class="full">E-mail<input class="inp" name="email" type="email" autocomplete="email"></label>
-<label class="full">Mensagem<textarea class="inp" name="mensagem" maxlength="2000"></textarea></label>
+<section class="sec" id="contato"><div class="wrap ctt">
+<div class="ctt-l" data-a><div class="sec-h" style="margin:0 0 26px"><span class="eye" style="color:var(--mg)">Fale com a equipe</span><h2 class="h2">Leve o Governe Junto para a sua cidade.</h2><p class="lead">Quatro perguntas rápidas. A equipe retorna para marcar a reunião de alinhamento e mostrar o ambiente funcionando.</p></div>
+<div class="frame ctt-f"><img src="/assets/img/contato.webp" alt="Homem de barba sorri em uma rua da cidade" loading="lazy" width="1500" height="1200"><div class="fx" aria-hidden="true"></div><p class="oq-t"><span class="bk w">A sua cidade</span><span class="bk am">junto.</span></p></div></div>
+<form class="conv" id="f-contato" data-a novalidate>
+<div class="conv-top"><div class="prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span class="conv-n">Pergunta <b>1</b> de 4</span></div>
+<div class="feitas" aria-live="polite"></div>
+<fieldset class="q on" data-q="0"><legend>Para começar, como você se chama?</legend><input class="inp" name="nome" autocomplete="name" placeholder="Seu nome" required></fieldset>
+<fieldset class="q" data-q="1"><legend>De qual órgão ou cidade você fala?</legend><input class="inp" name="orgao" autocomplete="organization" placeholder="Ex.: Prefeitura de Monte Carmelo"><div class="chips" data-para="cargo"><button type="button">Prefeito(a)</button><button type="button">Secretário(a)</button><button type="button">Vereador(a)</button><button type="button">Ouvidoria</button><button type="button">Comunicação</button><button type="button">Outro</button></div><input type="hidden" name="cargo"></fieldset>
+<fieldset class="q" data-q="2"><legend>Por onde a equipe fala com você?</legend><input class="inp" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Telefone ou WhatsApp"><input class="inp" name="email" type="email" autocomplete="email" placeholder="E-mail (opcional)"></fieldset>
+<fieldset class="q" data-q="3"><legend>Quer contar algo sobre a sua cidade?</legend><textarea class="inp" name="mensagem" maxlength="2000" placeholder="Opcional. Ex.: população, serviços mais pedidos, quando pretende começar."></textarea></fieldset>
 <input name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-<div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn btn-p" type="submit">Enviar {{ic:send:18}}</button><span class="msg" role="status"></span></div>
+<div class="conv-ac"><button class="btn btn-s" type="button" data-volta hidden>Voltar</button><button class="btn btn-p" type="submit"><span data-rot>Continuar</span> {{ic:arrow:18:go}}</button><span class="msg" role="status"></span></div>
+<div class="conv-ok" hidden><span class="ok-i">{{ic:check:34}}</span><h3>Recebido.</h3><p>A equipe retorna pelo contato informado.</p></div>
 </form>
 </div></section>
 
