@@ -1,8 +1,0 @@
-html{scrollbar-width:none}::-webkit-scrollbar{display:none}
-#minimap{display:none}
-body{cursor:default}
-.gj-dedo{position:fixed;left:0;top:0;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(14,42,71,.22);box-shadow:0 0 0 3px rgba(255,255,255,.95),0 10px 24px rgba(14,42,71,.28);z-index:99999;pointer-events:none;opacity:0;
-  transition:opacity .35s ease,transform .75s cubic-bezier(.65,0,.35,1),scale .16s ease}
-.gj-dedo.on{opacity:1}.gj-dedo.toca{scale:.8}
-.gj-onda{position:fixed;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;border:3px solid rgba(23,94,148,.55);z-index:99998;pointer-events:none;animation:gjOnda .65s ease-out forwards}
-@keyframes gjOnda{from{transform:scale(.6);opacity:1}to{transform:scale(2.1);opacity:0}}

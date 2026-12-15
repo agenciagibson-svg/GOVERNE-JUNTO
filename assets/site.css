@@ -156,9 +156,6 @@ button{cursor:pointer;border:0;background:none;padding:0}
 .gan b{font-family:var(--disp);font-size:20px;font-weight:700}.gan span{font-size:15.5px;color:var(--mut);line-height:1.45}
 .gan .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:6px}
 @media (max-width:560px){.gan{grid-template-columns:1fr}}
-.comecar{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:clamp(36px,5vw,64px);border-radius:24px;overflow:hidden}
-.comecar div{padding:26px;color:#fff;display:flex;flex-direction:column;gap:10px}.comecar b{font-family:var(--disp);font-size:40px;line-height:1;font-weight:800}.comecar span{font-size:17px;line-height:1.35;font-weight:600}
-@media (max-width:760px){.comecar{grid-template-columns:1fr}}
 .lei{display:grid;grid-template-columns:1fr 1fr;gap:14px}.lei div{border-radius:20px;padding:26px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);display:flex;flex-direction:column;gap:8px}
 .lei b{font-family:var(--disp);font-size:22px;line-height:1.15}.lei span{color:rgba(255,255,255,.78);font-size:16px}
 @media (max-width:760px){.lei{grid-template-columns:1fr}}
@@ -336,21 +333,10 @@ html:not(.js) .q{display:flex}
 .ap.parado .aba.on .pg{animation-play-state:paused}
 @keyframes pgAba{to{transform:scaleX(1)}}
 .sec-h.centro{align-items:center;text-align:center}.sec-h.centro .lead{margin:0 auto}.centro{text-align:center}
-.tab{position:relative;width:min(100%,980px,calc((100vh - 120px)*1.3045));aspect-ratio:1600/1227;margin:0 auto}
-.tab::before{content:"";position:absolute;inset:2% 2.5% 1%;border-radius:4.5%/6%;box-shadow:0 34px 70px rgba(14,42,71,.2)}
-.tab-tela{position:absolute;left:3.05%;top:4.25%;width:93.8%;height:91.6%;overflow:hidden;background:#F7F5F0;border-radius:1.4%/1.9%}
-.tab-tela iframe{position:absolute;left:0;top:0;width:1100px;height:824px;border:0;transform-origin:0 0;transform:scale(var(--s,.8));pointer-events:none;background:#F7F5F0}
-.tab-mold{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.tab-leg{text-align:center;font-size:13.5px;color:var(--mut);margin-top:16px}
-.gan4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(32px,4vw,48px)}
-.gan4>div{background:var(--papel);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px}
-.gan4 b{font-family:var(--disp);font-size:19px;font-weight:700}.gan4 span{font-size:15px;color:var(--mut);line-height:1.45}
-.gan4 .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:6px}
-@media (max-width:980px){.gan4{grid-template-columns:1fr 1fr}}
 @media (max-width:980px){.ap{grid-template-columns:1fr 1fr;grid-template-areas:"p p" "l r"}}
 @media (max-width:900px){.cf-r{order:-1}.cf-r img{height:400px}.ap-p img{height:460px}}
 @media (max-width:640px){.ap{grid-template-columns:1fr;grid-template-areas:"p" "l" "r";row-gap:10px}.ap .abas{gap:10px}.ap-p{margin-bottom:16px}}
-@media (max-width:520px){.gan4{grid-template-columns:1fr}.cf-r img{height:360px}.ap-p img{height:420px}}
+@media (max-width:520px){.cf-r img{height:360px}.ap-p img{height:420px}}
 /* ===== v6 · card do contato: cidade ao fundo, moça recortada e assinatura branca ===== */
 .ct-f{isolation:isolate}
 .ct-f img.ct-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 30%;transform:scale(1.04)}

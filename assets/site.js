@@ -43,13 +43,6 @@
     abas.forEach(function(a){ a.addEventListener('click',function(){ tela(ordem.indexOf(a.dataset.k)); if(!ap.classList.contains('parado')) gira(); }) });
     if('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ if(quieto) return; ap.classList.toggle('parado',!e.isIntersecting); if(e.isIntersecting){ tela(atual); gira(); } else clearInterval(giro); }) },{threshold:.35}).observe(ap); }
 
-  // tablet: o CRM de demonstração roda dentro da tela e só se mexe quando está à vista
-  var tb=$('.tab'),fr=tb&&$('.tab-tela iframe',tb),tl=tb&&$('.tab-tela',tb);
-  if(tb&&fr){ var escala=function(){ tl.style.setProperty('--s',tl.clientWidth/1100) }; escala(); if('ResizeObserver' in window) new ResizeObserver(escala).observe(tl); else addEventListener('resize',escala);
-    var visivel=false,manda=function(){ try{ fr.contentWindow.postMessage({gj:'tour',play:visivel&&!quieto},location.origin) }catch(e){} };
-    fr.addEventListener('load',function(){ setTimeout(manda,400) });
-    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting&&!fr.src) fr.src=fr.dataset.src; visivel=e.isIntersecting&&e.intersectionRatio>.3; manda(); }) },{rootMargin:'300px 0px',threshold:[0,.3,.6]}).observe(tb); else fr.src=fr.dataset.src; }
-
   // contato: uma pergunta por vez
   var f=$('#f-contato');
   if(f){var qs=$$('.q',f),at=0,m=$('.msg',f),bt=$('button[type=submit]',f),vt=$('[data-volta]',f),ft=$('.feitas',f);

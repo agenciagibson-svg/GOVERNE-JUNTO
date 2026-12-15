@@ -45,7 +45,7 @@ function header(atual) {
 <header class="top"><div class="wrap">
 <a class="logo" href="/" aria-label="Governe Junto, página inicial"><img src="/assets/marca/assinatura-horizontal.svg" alt="Governe Junto" width="102" height="36"></a>
 <nav class="nav" id="nav" aria-label="Principal">
-${a('/#como-funciona', 'Como funciona', 'como')}${a('/#servicos', 'Serviços', 'serv')}${a('/#aplicativo', 'Aplicativo', 'app')}${a('/#prefeituras', 'Para prefeituras', 'pref')}${a('/portal', 'Portal', 'portal', 'pt')}
+${a('/#como-funciona', 'Como funciona', 'como')}${a('/#servicos', 'Serviços', 'serv')}${a('/#aplicativo', 'Aplicativo', 'app')}${a('/#contato', 'Para prefeituras', 'pref')}${a('/portal', 'Portal', 'portal', 'pt')}
 </nav>
 <a class="btn btn-p cta-top" href="${APP}/app/">Abrir o app</a>
 <button class="burger" aria-label="Abrir o menu" aria-expanded="false" aria-controls="nav">${ic('menu', 22)}</button>
@@ -55,13 +55,13 @@ function footer() {
   return `<footer class="foot"><div class="wrap">
 <div class="g">
 <div><img src="/assets/marca/assinatura-horizontal-branca.svg" alt="Governe Junto" width="136" height="48" style="height:48px;width:auto;margin-bottom:16px"><p style="max-width:34ch">Participar é governar junto. A plataforma que liga quem mora na cidade a quem cuida dela.</p></div>
-<div><h4>Plataforma</h4><a href="/#como-funciona">Como funciona</a><a href="/#servicos">Serviços</a><a href="/#aplicativo">Aplicativo do cidadão</a><a href="/#prefeituras">Para prefeituras</a><a href="/#base-legal">Base legal</a></div>
+<div><h4>Plataforma</h4><a href="/#como-funciona">Como funciona</a><a href="/#servicos">Serviços</a><a href="/#aplicativo">Aplicativo do cidadão</a><a href="/#contato">Para prefeituras</a><a href="/#base-legal">Base legal</a></div>
 <div><h4>Portal</h4><a href="/portal">Últimas notícias</a><a href="/portal?servico=buraco">Buraco na rua</a><a href="/portal?servico=lixo">Lixo na via</a><a href="/portal?servico=pragas">Pragas e insetos</a><a href="/portal/rss.xml">RSS</a></div>
-<div><h4>Acesso</h4><a href="${APP}/app/">App do cidadão</a><a href="${APP}/baixar/">Baixar no celular</a><a href="${APP}/crm/">CRM do órgão</a><a href="/portal/redacao/">Redação do Portal</a><a href="/#contato">Fale com a equipe</a></div>
+<div><h4>Acesso</h4><a href="${APP}/app/">App do cidadão</a><a href="${APP}/baixar/">Baixar no celular</a><a href="/#contato">Fale com a equipe</a></div>
 </div>
 <div class="low"><span>© 2026 Governe Junto</span><span>Ambiente de demonstração: nomes, protocolos, registros e notícias são exemplos.</span></div>
 </div></footer>
-<script src="/assets/site.js?v=7" defer></script>`;
+<script src="/assets/site.js?v=8" defer></script>`;
 }
 function page({ title, desc, path = '/', img = '/og.jpg', body, noindex = false, atual = '', extra = '' }) {
   const url = SITE + path, og = img.startsWith('http') ? img : SITE + img;
@@ -76,7 +76,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}<link rel="canonical" 
 <link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="application/rss+xml" title="Portal Governe Junto" href="/portal/rss.xml">
-<link rel="stylesheet" href="/assets/site.css?v=7"><script>document.documentElement.classList.add('js')</script>${extra}
+<link rel="stylesheet" href="/assets/site.css?v=8"><script>document.documentElement.classList.add('js')</script>${extra}
 </head><body>
 ${header(atual)}
 <main id="conteudo">${body}</main>
