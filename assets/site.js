@@ -15,8 +15,8 @@
     $$('[data-a]').forEach(function(el){if(!el.closest('.in'))io.observe(el)})}else{$$('[data-a]').forEach(function(el){el.classList.add('in')})}
 
   // quatro passos
-  var stps=$$('.stp');
-  stps.forEach(function(s){function on(){stps.forEach(function(x){var a=x===s;x.classList.toggle('on',a);x.setAttribute('aria-pressed',a)});$$('.tel img').forEach(function(i){i.classList.toggle('on',i.dataset.k===s.dataset.tel)})}
+  var stps=$$('.cfc');
+  stps.forEach(function(s){function on(){stps.forEach(function(x){var a=x===s;x.classList.toggle('on',a);x.setAttribute('aria-pressed',a)});$$('.cf-r img').forEach(function(i){i.classList.toggle('on',i.dataset.k===s.dataset.tel)})}
     s.addEventListener('click',on);s.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover) and (min-width:901px)').matches)on()})});
 
   // nota de 0 a 5
@@ -34,10 +34,10 @@
     }).catch(function(){ul.innerHTML='<p>Não deu para carregar agora. <a href="/portal" style="color:#DFA128">Abrir o Portal</a></p>'})}
 
   // telas do aplicativo: a aba escolhida traz o celular para o centro
-  var abas=$$('.aba'),pal=$$('.palco img'),ordem=['home','nova','acomp','avalia'],giro=null;
+  var abas=$$('.aba'),pal=$$('.ap-p img'),ordem=['home','nova','acomp','avalia'],giro=null;
   function tela(k){var i=ordem.indexOf(k),n=ordem.length;pal.forEach(function(im){var d=(ordem.indexOf(im.dataset.k)-i+n)%n;im.dataset.p=d===0?'0':d===1?'1':d===n-1?'-1':'2'});abas.forEach(function(a){var on=a.dataset.k===k;a.classList.toggle('on',on);a.setAttribute('aria-selected',on)})}
   if(abas.length){abas.forEach(function(a){a.addEventListener('click',function(){clearInterval(giro);tela(a.dataset.k)})});
-    if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){var k=0;new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(giro);if(e.isIntersecting)giro=setInterval(function(){k=(k+1)%4;tela(ordem[k])},3800)})},{threshold:.4}).observe($('.palco'))}}
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){var k=0;new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(giro);if(e.isIntersecting)giro=setInterval(function(){k=(k+1)%4;tela(ordem[k])},3800)})},{threshold:.4}).observe($('.ap-p'))}}
 
   // contato: uma pergunta por vez
   var f=$('#f-contato');
@@ -46,7 +46,7 @@
     var resumo=[function(){return val('nome')},function(){return [val('orgao'),val('cargo')].filter(Boolean).join(' · ')||'Não informado'},function(){return [val('telefone'),val('email')].filter(Boolean).join(' · ')},function(){return val('mensagem')||'Sem mensagem'}];
     var rot=['Seu nome','Órgão ou cidade','Contato','Mensagem'];
     function mostra(i){at=i;qs.forEach(function(q,k){q.classList.toggle('on',k===i)});$$('.prog i',f).forEach(function(p,k){p.classList.toggle('on',k<=i)});$('.conv-n b',f).textContent=i+1;vt.hidden=i===0;$('[data-rot]',f).textContent=i===qs.length-1?'Enviar':'Continuar';m.textContent='';
-      ft.innerHTML=resumo.slice(0,i).map(function(r,k){return '<button type="button" class="feita" data-ir="'+k+'"><span><small>'+rot[k]+'</small>'+esc(r())+'</span><em>Editar</em></button>'}).join('');
+      ft.innerHTML=resumo.slice(0,i).map(function(r,k){return '<button type="button" class="feita" data-ir="'+k+'" title="'+rot[k]+'"><span>'+esc(r())+'</span><em>Editar</em></button>'}).join('');
       var c=$('.inp',qs[i]);if(c&&f.dataset.tocou)setTimeout(function(){c.focus({preventScroll:true})},60)}
     function valida(i){if(i===0&&val('nome').length<2)return 'Diga o seu nome para continuar.';if(i===2&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email'))&&val('telefone').replace(/\D/g,'').length<10)return 'Informe um telefone com DDD ou um e-mail.';return ''}
     $$('.chips button',f).forEach(function(c){c.addEventListener('click',function(){var on=!c.classList.contains('on');$$('.chips button',f).forEach(function(x){x.classList.remove('on')});c.classList.toggle('on',on);f.elements.cargo.value=on?c.textContent:''})});

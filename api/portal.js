@@ -32,7 +32,7 @@ module.exports = async (req, res) => {
 </aside>`;
     const tit = servico ? L.sv(servico)[1] : bNome ? 'Bairro ' + bNome : busca ? 'Busca: ' + busca : '';
     const body = `<div class="aviso"><div class="wrap">Ambiente de demonstração: os registros e as notícias desta edição são exemplos.</div></div>
-<div class="mast2"><img src="/assets/img/portal-topo.webp" alt="Mão segura um celular e fotografa uma rua da cidade" fetchpriority="high"><div class="fx" aria-hidden="true"><i style="left:50%;top:30%;width:50%;height:12%;background:#2476B5"></i><i style="left:0;top:58%;width:50%;height:12%;background:#124A75"></i><i style="left:86%;top:66%;width:26%;aspect-ratio:1;background:#DFA128"></i><i style="left:-12%;top:25%;width:24%;aspect-ratio:1;background:#AF1555"></i></div>
+<div class="mast2"><img src="/assets/img/portal-topo.webp" alt="Mulher jovem sorri em uma rua de casas coloridas" fetchpriority="high"><div class="fx" aria-hidden="true"><i style="left:50%;top:30%;width:50%;height:12%;background:#2476B5"></i><i style="left:0;top:58%;width:50%;height:12%;background:#124A75"></i><i style="left:86%;top:66%;width:26%;aspect-ratio:1;background:#DFA128"></i><i style="left:-12%;top:25%;width:24%;aspect-ratio:1;background:#AF1555"></i></div>
 <div class="wrap"><h1><span class="bk am rot">Portal Governe Junto</span><span class="bk w">O que a cidade</span><span class="bk tam">registra</span><span class="bk tw">vira notícia.</span></h1><div class="ed"><b>${e(L.hoje())}</b>${e(cidade)} · atualizado em ${e(L.diaHora(painel.atualizado))}</div></div></div>
 <div class="secbar"><div class="wrap">${secs}</div></div>
 <div class="wrap pmain">
