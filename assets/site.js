@@ -33,11 +33,22 @@
         return '<a class="nc" href="/portal/'+esc(n.slug)+'"><div class="ph">'+'<img src="'+esc(n.imagem||'/portal/img/'+(FT[n.servico]||'buraco')+'.webp')+'" alt="'+esc(n.imagem_alt||'')+'" loading="lazy">'+'<span class="chip s-'+esc(n.situacao)+'"><i></i>'+(ST[n.situacao]||ST.registrada)+'</span></div><span class="kick" style="--kc:#DFA128">'+esc(n.chapeu||SV[n.servico]||'')+'<em style="color:rgba(255,255,255,.6)">'+esc(n.bairro||'')+'</em></span><h3>'+esc(n.titulo)+'</h3><div class="meta"><span>'+d+'</span><span>'+n.vozes+' moradores</span><span>'+n.registros+' registros</span></div></a>'}).join('')
     }).catch(function(){ul.innerHTML='<p>Não deu para carregar agora. <a href="/portal" style="color:#DFA128">Abrir o Portal</a></p>'})}
 
-  // telas do aplicativo: a aba escolhida traz o celular para o centro
-  var abas=$$('.aba'),pal=$$('.ap-p img'),ordem=['home','nova','acomp','avalia'],giro=null;
-  function tela(k){var i=ordem.indexOf(k),n=ordem.length;pal.forEach(function(im){var d=(ordem.indexOf(im.dataset.k)-i+n)%n;im.dataset.p=d===0?'0':d===1?'1':d===n-1?'-1':'2'});abas.forEach(function(a){var on=a.dataset.k===k;a.classList.toggle('on',on);a.setAttribute('aria-selected',on)})}
-  if(abas.length){abas.forEach(function(a){a.addEventListener('click',function(){clearInterval(giro);tela(a.dataset.k)})});
-    if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){var k=0;new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(giro);if(e.isIntersecting)giro=setInterval(function(){k=(k+1)%4;tela(ordem[k])},3800)})},{threshold:.4}).observe($('.ap-p'))}}
+  // aplicativo: um celular por vez, trocando sozinho; a aba mostra o tempo até a próxima tela
+  var ap=$('.ap'),abas=$$('.aba'),cels=$$('.ap-p img'),ordem=['home','nova','acomp','avalia'],atual=0,giro=null,TEMPO=4500,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function tela(i){ i=(i+ordem.length)%ordem.length; var k=ordem[i];
+    cels.forEach(function(im){ var on=im.dataset.k===k; if(im.classList.contains('on')&&!on){ im.classList.remove('on'); im.classList.add('sai'); setTimeout(function(){ im.classList.remove('sai') },800); } else if(on){ im.classList.remove('sai'); im.classList.add('on'); } });
+    abas.forEach(function(a){ var on=a.dataset.k===k; a.classList.remove('on'); a.setAttribute('aria-selected',on); if(on){ void a.offsetWidth; a.classList.add('on'); } }); atual=i; }
+  function gira(){ clearInterval(giro); if(!quieto) giro=setInterval(function(){ tela(atual+1) },TEMPO); }
+  if(ap&&abas.length){ ap.style.setProperty('--tempo',TEMPO+'ms'); if(quieto) ap.classList.add('parado');
+    abas.forEach(function(a){ a.addEventListener('click',function(){ tela(ordem.indexOf(a.dataset.k)); if(!ap.classList.contains('parado')) gira(); }) });
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ if(quieto) return; ap.classList.toggle('parado',!e.isIntersecting); if(e.isIntersecting){ tela(atual); gira(); } else clearInterval(giro); }) },{threshold:.35}).observe(ap); }
+
+  // tablet: o CRM de demonstração roda dentro da tela e só se mexe quando está à vista
+  var tb=$('.tab'),fr=tb&&$('.tab-tela iframe',tb),tl=tb&&$('.tab-tela',tb);
+  if(tb&&fr){ var escala=function(){ tl.style.setProperty('--s',tl.clientWidth/1100) }; escala(); if('ResizeObserver' in window) new ResizeObserver(escala).observe(tl); else addEventListener('resize',escala);
+    var visivel=false,manda=function(){ try{ fr.contentWindow.postMessage({gj:'tour',play:visivel&&!quieto},location.origin) }catch(e){} };
+    fr.addEventListener('load',function(){ setTimeout(manda,400) });
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting&&!fr.src) fr.src=fr.dataset.src; visivel=e.isIntersecting&&e.intersectionRatio>.3; manda(); }) },{rootMargin:'300px 0px',threshold:[0,.3,.6]}).observe(tb); else fr.src=fr.dataset.src; }
 
   // contato: uma pergunta por vez
   var f=$('#f-contato');
