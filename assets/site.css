@@ -351,3 +351,10 @@ html:not(.js) .q{display:flex}
 @media (max-width:900px){.cf-r{order:-1}.cf-r img{height:400px}.ap-p img{height:460px}}
 @media (max-width:640px){.ap{grid-template-columns:1fr;grid-template-areas:"p" "l" "r";row-gap:10px}.ap .abas{gap:10px}.ap-p{margin-bottom:16px}}
 @media (max-width:520px){.gan4{grid-template-columns:1fr}.cf-r img{height:360px}.ap-p img{height:420px}}
+/* ===== v6 · card do contato: cidade ao fundo, moça recortada e assinatura branca ===== */
+.ct-f{isolation:isolate}
+.ct-f img.ct-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 30%;transform:scale(1.04)}
+.ct-tinta{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,42,71,.04) 0%,rgba(14,42,71,.14) 36%,rgba(14,42,71,.74) 70%,rgba(14,42,71,.88) 100%),linear-gradient(180deg,rgba(14,42,71,0) 58%,rgba(14,42,71,.5) 100%)}
+.ct-f img.ct-pessoa{position:absolute;inset:auto auto -15% 3%;height:113%;width:auto;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(8,22,40,.35))}
+.ct-f img.ct-logo{position:absolute;inset:50% 7% auto auto;width:27%;height:auto;transform:translateY(-50%);object-fit:contain}
+@media (max-width:520px){.ct-f img.ct-logo{width:30%;right:6%}}

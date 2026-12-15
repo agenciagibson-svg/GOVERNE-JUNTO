@@ -61,7 +61,7 @@ function footer() {
 </div>
 <div class="low"><span>© 2026 Governe Junto</span><span>Ambiente de demonstração: nomes, protocolos, registros e notícias são exemplos.</span></div>
 </div></footer>
-<script src="/assets/site.js?v=5" defer></script>`;
+<script src="/assets/site.js?v=6" defer></script>`;
 }
 function page({ title, desc, path = '/', img = '/og.jpg', body, noindex = false, atual = '', extra = '' }) {
   const url = SITE + path, og = img.startsWith('http') ? img : SITE + img;
@@ -76,7 +76,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}<link rel="canonical" 
 <link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="application/rss+xml" title="Portal Governe Junto" href="/portal/rss.xml">
-<link rel="stylesheet" href="/assets/site.css?v=5"><script>document.documentElement.classList.add('js')</script>${extra}
+<link rel="stylesheet" href="/assets/site.css?v=6"><script>document.documentElement.classList.add('js')</script>${extra}
 </head><body>
 ${header(atual)}
 <main id="conteudo">${body}</main>
